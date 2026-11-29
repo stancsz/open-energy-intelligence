@@ -1,0 +1,5 @@
+API,LEASE_NAME,COUNTY,OPERATOR,LAT83,LONG83,RELIAB,PERMIT_NUMBER,SEQUENCE_NUMBER
+SYN-API-001,Smoke Creek 1,Reeves,Example Energy,31.2,-103.6,3,,
+SYN-BAD-001,Missing Coordinates,Reeves,Example Energy,,,2,,
+SYN-BAD-002,Invalid Latitude,Reeves,Example Energy,95,-103,2,,
+,Smoke Permit,Reeves,Example Energy,31.3,-103.4,4,12345,02

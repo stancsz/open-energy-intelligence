@@ -1,0 +1,52 @@
+.bbox-entry {
+  display: flex;
+  gap: 5px;
+  width: 100%;
+  margin-top: 2px;
+}
+
+.bbox-input {
+  min-width: 0;
+  flex: 1;
+  height: 31px;
+  padding: 0 6px;
+  border: 1px solid #e1e3dc;
+  border-radius: 5px;
+  background: #fffefa;
+  color: #42574b;
+  font-size: 8px;
+}
+
+.bbox-input:focus {
+  outline: 2px solid #b8d1bb66;
+  border-color: #87a992;
+}
+
+.bbox-apply {
+  flex: none;
+  border: 1px solid #dce6db;
+  border-radius: 5px;
+  padding: 0 7px;
+  background: #eef3eb;
+  color: #476653;
+  font-size: 9px;
+  font-weight: 650;
+}
+
+.bbox-apply:hover {
+  background: #e2ecdf;
+}
+
+.bbox-error {
+  margin: 5px 0 0;
+  color: #a14d3a;
+  font-size: 8px;
+  line-height: 1.4;
+}
+
+@media (max-width: 760px) {
+  .bbox-entry,
+  .bbox-error {
+    grid-column: span 2;
+  }
+}

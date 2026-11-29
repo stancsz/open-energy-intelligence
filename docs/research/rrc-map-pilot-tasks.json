@@ -1,0 +1,176 @@
+{
+  "protocol": "RRC public GIS well-location layer exact-source technical check; not a human time/correctness pilot",
+  "source_url": "https://www.rrc.texas.gov/resource-center/research/gis-viewer/",
+  "source_layer": "RRC Public Viewer MapServer layer 1 / Well Locations",
+  "source_snapshot_sha256": "23a7d95f1f4d2975f7a745e16fda695f1da099b36eaa3ecf21f4b620ac2a7567",
+  "source_retrieved_at_utc": "2026-11-29T16:35:52Z",
+  "source_snapshot_features": 167,
+  "task_count": 12,
+  "development_count": 8,
+  "technical_holdout_count": 4,
+  "task_definition": "WGS84 bounding box; enumerate every well-location point and export the source fields. Bounds leave a gap between cells and were selected away from known 0.3 m service-edge tolerance behavior.",
+  "limitations": [
+    "This checks field mapping, dataset scoping, spatial selection and export against one fixed source response.",
+    "It is not a manual portal comparison, a user task, a timing result, or evidence for operator/county/permit/production coverage.",
+    "Task boxes were prepared after the app was implemented, so the technical_holdout label is not a blinded acceptance holdout."
+  ],
+  "tasks": [
+    {
+      "task_id": "RRC-MAP-01",
+      "cell_id": "01",
+      "set": "development",
+      "bbox_wgs84": [
+        -101.9695,
+        31.9905,
+        -101.9605,
+        31.9995
+      ],
+      "prompt": "From the fixed RRC well-location snapshot, return every point in this box. Report the count and export UNIQID, API, well number, reliability, latitude and longitude.",
+      "source_record_count": 3
+    },
+    {
+      "task_id": "RRC-MAP-02",
+      "cell_id": "03",
+      "set": "development",
+      "bbox_wgs84": [
+        -101.9495,
+        31.9905,
+        -101.9405,
+        31.9995
+      ],
+      "prompt": "From the fixed RRC well-location snapshot, return every point in this box. Report the count and export UNIQID, API, well number, reliability, latitude and longitude.",
+      "source_record_count": 4
+    },
+    {
+      "task_id": "RRC-MAP-03",
+      "cell_id": "04",
+      "set": "development",
+      "bbox_wgs84": [
+        -101.9395,
+        31.9905,
+        -101.9305,
+        31.9995
+      ],
+      "prompt": "From the fixed RRC well-location snapshot, return every point in this box. Report the count and export UNIQID, API, well number, reliability, latitude and longitude.",
+      "source_record_count": 6
+    },
+    {
+      "task_id": "RRC-MAP-04",
+      "cell_id": "05",
+      "set": "development",
+      "bbox_wgs84": [
+        -101.9695,
+        32.0005,
+        -101.9605,
+        32.0095
+      ],
+      "prompt": "From the fixed RRC well-location snapshot, return every point in this box. Report the count and export UNIQID, API, well number, reliability, latitude and longitude.",
+      "source_record_count": 5
+    },
+    {
+      "task_id": "RRC-MAP-05",
+      "cell_id": "08",
+      "set": "development",
+      "bbox_wgs84": [
+        -101.9395,
+        32.0005,
+        -101.9305,
+        32.0095
+      ],
+      "prompt": "From the fixed RRC well-location snapshot, return every point in this box. Report the count and export UNIQID, API, well number, reliability, latitude and longitude.",
+      "source_record_count": 4
+    },
+    {
+      "task_id": "RRC-MAP-06",
+      "cell_id": "09",
+      "set": "development",
+      "bbox_wgs84": [
+        -101.9695,
+        32.0105,
+        -101.9605,
+        32.0195
+      ],
+      "prompt": "From the fixed RRC well-location snapshot, return every point in this box. Report the count and export UNIQID, API, well number, reliability, latitude and longitude.",
+      "source_record_count": 4
+    },
+    {
+      "task_id": "RRC-MAP-07",
+      "cell_id": "10",
+      "set": "development",
+      "bbox_wgs84": [
+        -101.9595,
+        32.0105,
+        -101.9505,
+        32.0195
+      ],
+      "prompt": "From the fixed RRC well-location snapshot, return every point in this box. Report the count and export UNIQID, API, well number, reliability, latitude and longitude.",
+      "source_record_count": 2
+    },
+    {
+      "task_id": "RRC-MAP-08",
+      "cell_id": "11",
+      "set": "development",
+      "bbox_wgs84": [
+        -101.9495,
+        32.0105,
+        -101.9405,
+        32.0195
+      ],
+      "prompt": "From the fixed RRC well-location snapshot, return every point in this box. Report the count and export UNIQID, API, well number, reliability, latitude and longitude.",
+      "source_record_count": 23
+    },
+    {
+      "task_id": "RRC-MAP-09",
+      "cell_id": "13",
+      "set": "technical_holdout",
+      "bbox_wgs84": [
+        -101.9695,
+        32.0205,
+        -101.9605,
+        32.0295
+      ],
+      "prompt": "From the fixed RRC well-location snapshot, return every point in this box. Report the count and export UNIQID, API, well number, reliability, latitude and longitude.",
+      "source_record_count": 7
+    },
+    {
+      "task_id": "RRC-MAP-10",
+      "cell_id": "14",
+      "set": "technical_holdout",
+      "bbox_wgs84": [
+        -101.9595,
+        32.0205,
+        -101.9505,
+        32.0295
+      ],
+      "prompt": "From the fixed RRC well-location snapshot, return every point in this box. Report the count and export UNIQID, API, well number, reliability, latitude and longitude.",
+      "source_record_count": 6
+    },
+    {
+      "task_id": "RRC-MAP-11",
+      "cell_id": "15",
+      "set": "technical_holdout",
+      "bbox_wgs84": [
+        -101.9495,
+        32.0205,
+        -101.9405,
+        32.0295
+      ],
+      "prompt": "From the fixed RRC well-location snapshot, return every point in this box. Report the count and export UNIQID, API, well number, reliability, latitude and longitude.",
+      "source_record_count": 3
+    },
+    {
+      "task_id": "RRC-MAP-12",
+      "cell_id": "16",
+      "set": "technical_holdout",
+      "bbox_wgs84": [
+        -101.9395,
+        32.0205,
+        -101.9305,
+        32.0295
+      ],
+      "prompt": "From the fixed RRC well-location snapshot, return every point in this box. Report the count and export UNIQID, API, well number, reliability, latitude and longitude.",
+      "source_record_count": 2
+    }
+  ],
+  "task_selected_record_count": 69
+}

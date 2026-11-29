@@ -1,0 +1,13 @@
+task_id,source_count,app_count,export_count,csv_export_count,source_vs_filter,source_vs_export,source_vs_csv_export,field_match_count,geometry_match_count,pass
+RRC-MAP-01,3,3,3,3,True,True,True,3,3,True
+RRC-MAP-02,4,4,4,4,True,True,True,4,4,True
+RRC-MAP-03,6,6,6,6,True,True,True,6,6,True
+RRC-MAP-04,5,5,5,5,True,True,True,5,5,True
+RRC-MAP-05,4,4,4,4,True,True,True,4,4,True
+RRC-MAP-06,4,4,4,4,True,True,True,4,4,True
+RRC-MAP-07,2,2,2,2,True,True,True,2,2,True
+RRC-MAP-08,23,23,23,23,True,True,True,23,23,True
+RRC-MAP-09,7,7,7,7,True,True,True,7,7,True
+RRC-MAP-10,6,6,6,6,True,True,True,6,6,True
+RRC-MAP-11,3,3,3,3,True,True,True,3,3,True
+RRC-MAP-12,2,2,2,2,True,True,True,2,2,True
