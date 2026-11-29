@@ -24,7 +24,7 @@ Checked locally on 2026-11-29. This file separates shipped source code from beha
 | RRC fixed-width permit import | Not implemented | Convert an authorized file to CSV or GeoJSON; do not infer an undocumented parser mapping. |
 | RRC reuse / redistribution terms | Unresolved after policy review | The RRC site policy permits noncommercial copying subject to unaltered/non-misleading use unless an individual item says otherwise; its GIS FAQ says digital map data are for RRC internal use. No clear permission to transform or redistribute this dataset was found. Source label remains public-record-terms-unverified; no RRC file is in Git. |
 | 12 matched public-portal tasks | Human pilot not run | No rights-cleared operator/county/permit snapshot, human timing data or prospective holdout result exists. The map exactness check does not satisfy this gate. A run sheet and blank results template are ready; no speed, complete coverage or commercial parity claim is supported. |
-| Public source repository / hosted application | Source published; app not hosted | Public code repository: https://github.com/stancsz/open-energy-intelligence. Hosted quality-gates workflow passed on source commit 195a68c (run 46289568141). The local app is not deployed. No RRC source data are included. |
+| Public source repository / hosted application | Source published; app not hosted | Public code repository: https://github.com/stancsz/open-energy-intelligence. Hosted quality-gates passed on commit 34a583e (run 46289805893) with checkout/setup-node v7 and no Node 20 runtime warning. The local app is not deployed. No RRC source data are included. |
 
 ## Verification log
 
@@ -33,7 +33,7 @@ Update this table only with observed command output. A source build is not a Com
 | Check | Result |
 |---|---|
 | Catalog CSV parsing | 95 unique product/support/workflow rows parsed after the evidence and rights columns were added. |
-| Import failure paths and hosted CI | Local backend tests include invalid coordinates, duplicate source keys, malformed GeoJSON, non-point features and rejected RRC responses. The CI workflow passed backend tests and frontend build on the published source commit; the app itself is not deployed. |
+| Import failure paths and hosted CI | Local backend tests include invalid coordinates, duplicate source keys, malformed GeoJSON, non-point features and rejected RRC responses. The workflow passed backend tests, npm audit and frontend build on commit 34a583e (run 46289805893); the app itself is not deployed. |
 | Backend unit tests | `.venv\\Scripts\\python.exe -m pytest backend\\tests -q` passed: 20 tests, including small-area query limits, transfer-limit rejection, RRC unique-key handling and dataset-scoped filtering. |
 | RRC bounded-reader live smoke | `python -m backend.app.rrc_source --bbox=-101.95,32.01,-101.94,32.02 --output <outside-repo>.geojson` retrieved 27 features. GeoJSON SHA-256 `591e88dac1da9cbd41aebbc3cf7704f51db524682b2ac7e9723ed8f62d1f6b96`; manifest recorded UTC retrieval time and query parameters. |
 | Real RRC source mapping audit | Passed only for the bounded GIS well-location layer: 27/27 source IDs and retained fields/coordinates matched. County download and permit/API file mappings remain unverified. |
