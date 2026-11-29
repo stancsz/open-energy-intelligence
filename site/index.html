@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Open-source energy intelligence for independent oil and gas teams.">
+  <title>OpenEnergy Intelligence</title>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header class="wrap masthead">
+    <a class="brand" href="index.html">OpenEnergy Intelligence</a>
+    <nav aria-label="Site navigation">
+      <a href="https://github.com/stancsz/open-energy-intelligence">GitHub</a>
+      <a href="zh.html" hreflang="zh-CN" lang="zh-CN">简体中文</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <h1>Energy intelligence small teams can afford</h1>
+        <p>Enterprise subscriptions can strain budgets. When one vendor controls access to the data and workflows you rely on, switching is costly. OpenEnergy Intelligence gives independent teams an open-source starting point for screening wells and exporting results with their sources.</p>
+        <a class="button" href="#demo">Try the local example</a>
+      </div>
+      <figure><img src="assets/west-texas-concept.png" width="1536" height="1024" alt="An onshore oil well pad in a West Texas landscape"><figcaption>AI-generated concept illustration</figcaption></figure>
+    </section>
+    <section class="capabilities" aria-label="Product capabilities">
+      <article><h2>Well and area screening</h2><p>Import your own point data and narrow the list by county, operator or map bounds.</p></article>
+      <article><h2>Traceable results</h2><p>Inspect original fields and source details, then export the shortlist as CSV or GeoJSON.</p></article>
+      <article><h2>Your choice of AI</h2><p>Our roadmap starts by testing a shared tool interface in two AI clients and measuring the cost of a successful task.</p></article>
+    </section>
+    <section id="demo" class="example">
+      <div>
+        <h2>Screen wells in Andrews County</h2>
+        <ol>
+          <li>Clone the repository and open it in a terminal with Docker running.</li>
+          <li>Run <code>docker compose up --build</code>.</li>
+          <li>Open the local workspace, load the synthetic demo, choose Andrews under County, and export CSV.</li>
+        </ol>
+        <p>The demo imports 12 synthetic records. The CSV should contain two wells, SYN-TX-001 and SYN-TX-002. Each is marked synthetic and links back to its source fields in the app.</p>
+        <a href="https://github.com/stancsz/open-energy-intelligence/blob/main/README.md">Read the setup guide</a>
+      </div>
+      <figure><a href="assets/andrews-screening.png"><img src="assets/andrews-screening.png" width="1440" height="1000" loading="lazy" alt="Local app showing two Andrews County wells and the source inspector"></a><figcaption>Local prototype · Synthetic records</figcaption></figure>
+    </section>
+    <section class="status">
+      <h2>What we are testing next</h2>
+      <p>The local screening and export path has been exercised with synthetic data. We plan to run the same workflow from two AI clients, compare it with manual screening, and measure the cost of each successful task before setting a price target.</p>
+    </section>
+  </main>
+  <footer class="wrap"><a href="https://github.com/stancsz/open-energy-intelligence/issues">Report an issue</a><a href="https://github.com/stancsz/open-energy-intelligence">Source code</a></footer>
+</body>
+</html>

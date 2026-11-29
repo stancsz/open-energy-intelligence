@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="面向中小油气公司的开源能源情报工具。">
+  <title>OpenEnergy Intelligence · 开源能源情报</title>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header class="wrap masthead">
+    <a class="brand" href="zh.html">OpenEnergy Intelligence</a>
+    <nav aria-label="网站导航">
+      <a href="https://github.com/stancsz/open-energy-intelligence">GitHub</a>
+      <a href="index.html" hreflang="en" lang="en">English</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <h1>让中小油气公司也用得起能源情报</h1>
+        <p>企业级平台的订阅费可能超出预算。数据访问和日常流程一旦绑在同一家供应商的平台上，换工具就费时费钱。OpenEnergy Intelligence 为中小油气公司提供一个开源起点，可以筛选井位并导出带来源的结果。</p>
+        <a class="button" href="#demo">试用本地示例</a>
+      </div>
+      <figure><img src="assets/west-texas-concept.png" width="1536" height="1024" alt="西德州景观中的陆上井场"><figcaption>AI 生成的井场概念图</figcaption></figure>
+    </section>
+    <section class="capabilities" aria-label="产品能力">
+      <article><h2>井位与区域筛选</h2><p>导入自己的点位数据，按地区、运营商或地图范围缩小清单。</p></article>
+      <article><h2>来源可复核</h2><p>打开井位查看原始字段和数据出处，再把筛选结果导出为 CSV 或 GeoJSON。</p></article>
+      <article><h2>接入你选的 AI</h2><p>路线图优先验证两种 AI 客户端能否调用同一套开放工具，并记录每次成功交付的成本。</p></article>
+    </section>
+    <section id="demo" class="example">
+      <div>
+        <h2>筛选 Andrews 县的井位</h2>
+        <ol>
+          <li>克隆仓库，启动 Docker，然后在仓库目录打开终端。</li>
+          <li>运行 <code>docker compose up --build</code>。</li>
+          <li>打开本地工作区，载入合成示例，在 County 里选 Andrews，然后导出 CSV。</li>
+        </ol>
+        <p>示例导入 12 条合成记录。CSV 应包含两口井，编号为 SYN-TX-001 和 SYN-TX-002，均标记为合成数据。可以在工作区回查原始字段。</p>
+        <a href="https://github.com/stancsz/open-energy-intelligence/blob/main/README.zh-CN.md">阅读启动指南</a>
+      </div>
+      <figure><a href="assets/andrews-screening.png"><img src="assets/andrews-screening.png" width="1440" height="1000" loading="lazy" alt="本地工作区显示 Andrews 县的两条井位和来源详情"></a><figcaption>本地原型 · 合成记录</figcaption></figure>
+    </section>
+    <section class="status">
+      <h2>接下来要验证什么</h2>
+      <p>本地筛选和导出已用合成数据跑通。下一步会在两个 AI 客户端里跑同一流程，与手工筛选对照，并测量每次成功交付的成本，再定价格目标。</p>
+    </section>
+  </main>
+  <footer class="wrap"><a href="https://github.com/stancsz/open-energy-intelligence/issues">反馈问题</a><a href="https://github.com/stancsz/open-energy-intelligence">源代码</a></footer>
+</body>
+</html>
