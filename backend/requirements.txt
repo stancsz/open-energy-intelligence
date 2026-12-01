@@ -4,3 +4,4 @@ psycopg[binary]>=3.2,<4
 python-multipart>=0.0.20,<1
 pyshp>=2.3,<3
 pyproj>=3.7,<4
+pypdf>=7,<8

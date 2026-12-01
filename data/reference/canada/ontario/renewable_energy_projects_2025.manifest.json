@@ -1,0 +1,92 @@
+{
+  "family": "ontario_renewables",
+  "dataset": "Renewable Energy Approval Projects",
+  "publisher": "Government of Ontario",
+  "license": "Open Government Licence - Ontario",
+  "license_url": "https://www.ontario.ca/page/open-government-licence-ontario",
+  "attribution": "Contains information licensed under the Open Government Licence - Ontario; Renewable Energy Approval Projects, English 2025 extract.",
+  "catalog_record": "https://open.canada.ca/data/en/dataset/9d3cf9bc-4aad-4177-9698-95f79349b551",
+  "catalog_modified": "2026-04-17T15:42:46.271954",
+  "source_url": "https://files.ontario.ca/moe_mapping/downloads/4Other/REA/Renewable_Energy_Projects_2025_EN.csv",
+  "source_cache_file": "data/reference/downloads/ontario_renewable_energy_projects_2025_en.csv",
+  "source_sha256": "bd43731ef87227ac84768594456f5e6ffffd672c70a1d70d4c28a959f75f80c3",
+  "source_bytes": 68368,
+  "source_last_modified": null,
+  "source_vintage_note": "Raw source bytes are preserved in the Git-ignored downloads cache; the tracked table preserves source rows and fields, is encoded as UTF-8, and adds a derived source_key column for Data Registry import.",
+  "scope": "The 2025 English project table of Ontario Renewable Energy Approval projects, including project type, approval identifiers, location, region and application status.",
+  "workflow_mapping": "Permit and approved-project context for renewable project siting, development pipeline review, and source-cited project comparison.",
+  "key_fields": [
+    "MOE approval number"
+  ],
+  "derived_source_key": {
+    "field": "source_key",
+    "configured_key_fields": [
+      "MOE approval number"
+    ],
+    "fallback_rows_without_complete_key_fields": 0,
+    "duplicate_key_groups": 1,
+    "rows_with_duplicate_configured_key": 28,
+    "method": "published composite key fields; duplicate composites append a SHA-256 row digest; exact repeated rows append a 1-based occurrence ordinal"
+  },
+  "registry_import": {
+    "entity_type": "renewable_energy_approval_project",
+    "source_key_field": "source_key",
+    "name_field": "Project name",
+    "status": "artifact-only; database import has not been run"
+  },
+  "fields": [
+    "Project name",
+    "Project description",
+    "Project type",
+    "MOE approval number",
+    "Project approval type",
+    "Location",
+    "MOE region",
+    "Application status",
+    "EBR number",
+    "source_key"
+  ],
+  "csv_validation": {
+    "source_fields": [
+      "Project name",
+      "Project description",
+      "Project type",
+      "MOE approval number",
+      "Project approval type",
+      "Proponent name",
+      "Proponent website",
+      "Location",
+      "MOE region",
+      "Application status",
+      "EBR number"
+    ],
+    "encoding_used_for_validation": "utf-8-sig",
+    "empty_unnamed_source_columns_removed": [],
+    "nonempty_unnamed_source_columns_renamed": [],
+    "applied_to_tracked_output": false,
+    "included_source_fields": [
+      "Project name",
+      "Project description",
+      "Project type",
+      "MOE approval number",
+      "Project approval type",
+      "Location",
+      "MOE region",
+      "Application status",
+      "EBR number"
+    ],
+    "derived_source_key_added": true,
+    "tracked_output_encoding": "UTF-8"
+  },
+  "record_count": 226,
+  "limitations": [
+    "The supplied CSV is a 2025 snapshot, not a live application tracker or complete project-interconnection queue.",
+    "Proponent name and website fields are excluded from the tracked extract because the Ontario licence excludes personal and third-party information.",
+    "Location is published as a municipality or county description; this file contains no project coordinates or parcel boundaries."
+  ],
+  "output_file": "canada/ontario/renewable_energy_projects_2025.csv",
+  "output_bytes": 49229,
+  "output_sha256": "4268354a8b4d784d2747ee1fe4d9686402b9862f0db50f0aa443a8d849819d7f",
+  "retrieved_at_utc": "2026-11-30T01:21:38+00:00",
+  "source_row_count": 226
+}

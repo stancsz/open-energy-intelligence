@@ -1,0 +1,61 @@
+{
+  "family": "eia_pipeline_projects",
+  "dataset": "EIA U.S. natural gas pipeline projects, Texas-including tracker rows (October 2026)",
+  "publisher": "U.S. Energy Information Administration",
+  "license": "U.S. government work; EIA information products are public domain. Third-party protected items and EIA marks are excluded.",
+  "license_url": "https://www.eia.gov/about/copyrights_reuse.php",
+  "attribution": "Source: U.S. Energy Information Administration (October 2026); EIA U.S. natural gas pipeline projects, Texas-including tracker rows (October 2026).",
+  "source_url": "https://www.eia.gov/naturalgas/pipelines/EIA-NaturalGasPipelineProjectsOct2026.xlsx",
+  "source_page": "https://www.eia.gov/naturalgas/data.php",
+  "source_file": "eia_natural_gas_pipeline_projects_october_2026.xlsx",
+  "source_sha256": "678dc2c26eb7af7104bf53f1a7697ad7cd9569a90876547d963e4427e57c89c4",
+  "source_bytes": 1169334,
+  "source_worksheet": "Natural Gas Pipeline Projects",
+  "source_worksheets": [
+    "Natural Gas Pipeline Projects"
+  ],
+  "retrieved_at_utc": "2026-11-30T02:06:58+00:00",
+  "retrieval": "used existing cached source workbook",
+  "scope": "State(s) contains TX as a complete comma-separated state token; retain all published statuses.",
+  "record_count": 43,
+  "source_fields": [
+    "Last Updated Date",
+    "Project Name",
+    "Pipeline Operator Name",
+    "Project Type",
+    "Status",
+    "Completed Date",
+    "Year In Service Date",
+    "State(s)",
+    "Beg_State",
+    "End_State",
+    "Beg_Region",
+    "End_Region",
+    "Cost (millions)",
+    "Miles",
+    "Additional Capacity (MMcf/d)",
+    "Pipeline Diameter (Inches)",
+    "Pipeline Type",
+    "Authority",
+    "Docket/Permit  Number",
+    "Crosses State Border",
+    "Notes",
+    "Demand Served",
+    "Website"
+  ],
+  "source_key_basis": "source worksheet row number in the hash-pinned October 2026 snapshot",
+  "output_file": "us/eia_natural_gas_pipeline_projects_texas_october_2026.csv",
+  "output_sha256": "e9fd48f6defba41a9b0aaa954c7977463ed15f430a1695845a48515d1a2295d4",
+  "output_bytes": 29766,
+  "registry_import": {
+    "entity_type": "natural_gas_pipeline_project",
+    "source_key_field": "source_key",
+    "name_field": "Project Name",
+    "status": "ready for documented-rights Registry import"
+  },
+  "limitations": [
+    "This is the Texas-including subset of EIA's published project tracker, not a complete facility-level pipeline network.",
+    "The records summarize projects and statuses from EIA's cited source materials; they are not verified construction progress, throughput, rights-of-way, ownership, or in-service measurements.",
+    "No project geometry is supplied; state and region values are textual screening context only."
+  ]
+}

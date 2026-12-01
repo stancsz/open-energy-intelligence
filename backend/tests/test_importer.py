@@ -68,7 +68,33 @@ def test_geojson_point_and_nonpoint_rows():
     ]}
     rows = list(iter_input_rows("points.geojson", json.dumps(data).encode()))
     assert normalize_asset(rows[0]).source_key == "w-1"
-    assert rows[1].values["__parse_error"].startswith("only GeoJSON Point")
+    assert rows[1].values["__parse_error"].startswith("supported GeoJSON geometry types")
+
+
+def test_geojson_line_and_multiline_features_preserve_source_geometry():
+    data = {"type": "FeatureCollection", "features": [
+        {"type": "Feature", "id": "pipe-1", "properties": {"record_type": "pipeline"},
+         "geometry": {"type": "LineString", "coordinates": [[-108.2, 52.4], [-108.1, 52.5]]}},
+        {"type": "Feature", "id": "pipe-2", "properties": {"record_type": "pipeline"},
+         "geometry": {"type": "MultiLineString", "coordinates": [[[-108.2, 52.4], [-108.1, 52.5]], [[-108.0, 52.6], [-107.9, 52.7]]] }},
+    ]}
+    rows = list(iter_input_rows("pipelines.geojson", json.dumps(data).encode()))
+    line = normalize_asset(rows[0])
+    multiline = normalize_asset(rows[1])
+
+    assert line.source_key == "pipe-1"
+    assert line.geometry == {"type": "LineString", "coordinates": [[-108.2, 52.4], [-108.1, 52.5]]}
+    assert line.latitude is None and line.longitude is None
+    assert multiline.geometry["type"] == "MultiLineString"
+    assert multiline.geometry["coordinates"][1][0] == [-108.0, 52.6]
+
+
+def test_geojson_line_rejects_bad_coordinates_as_row_validation_error():
+    data = {"type": "Feature", "id": "bad-line", "properties": {},
+            "geometry": {"type": "LineString", "coordinates": [[-108.2, 52.4], ["bad", 52.5]]}}
+    row = next(iter_input_rows("bad-line.geojson", json.dumps(data).encode()))
+    with pytest.raises(RowValidationError, match="invalid longitude"):
+        normalize_asset(row)
 
 
 def test_malformed_geojson_features_are_reported_as_rows():

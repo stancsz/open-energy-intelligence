@@ -1,0 +1,35 @@
+{
+  "dataset": "OpenEI U.S. Utility Rate Database approved-rate index",
+  "publisher": "National Renewable Energy Laboratory / OpenEI",
+  "license": "Creative Commons Attribution 4.0 International (CC BY 4.0). This index omits tariff schedule fields from the full source export.",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Zimny-Schmitt, Daniel, and Jay Huggins. Utility Rate Database (URDB). National Renewable Energy Laboratory (NREL), Open Energy Data Initiative (OEDI).",
+  "source_page": "https://data.openei.org/submissions/5",
+  "source_file_url": "https://openei.org/apps/USURDB/download/usurdb.csv.gz",
+  "source_file": "openei_usurdb_approved_rates.csv.gz",
+  "source_sha256": "f50585494e6c78d3949a6aad51c69382fb6ba3638f2b9224335fe805e44b623e",
+  "scope": "All U.S. approved-rate rows in the bulk CSV at retrieval time; the extract contains an index for search and registry import, not the nested tariff calculation structures.",
+  "catalog_record_last_updated": "2025-10-07 as displayed by OEDI when checked on 2026-11-29.",
+  "important_limits": [
+    "The full bulk file carries tariff schedule and tier fields; this compact index does not calculate bills or project economics.",
+    "The bulk CSV has no state or service-territory field. Do not infer a tariff service area from utility name or EIA utility ID, and do not map these rows without a verified territory source.",
+    "Blank end dates and update dates are retained as source values; this extract does not label a rate as currently effective.",
+    "The OpenEI API requires a free API key; the public approved-rate bulk CSV used here did not require one."
+  ],
+  "counts": {
+    "rows": 58920,
+    "distinct_nonblank_eia_utility_ids": 2843,
+    "rows_without_eia_utility_id": 0,
+    "rows_by_sector": {
+      "(blank)": 11,
+      "Commercial": 27978,
+      "Industrial": 10752,
+      "Lighting": 6344,
+      "Residential": 13835
+    }
+  },
+  "record_count": 58920,
+  "generated_at_utc": "2026-11-29T23:57:57+00:00",
+  "output_file": "openei_urdb_approved_rate_index.csv",
+  "output_sha256": "0e70d363f9830d40f762de126206d0d2a701cd3f3b2dfd3c77b17905b1a8d8e8"
+}

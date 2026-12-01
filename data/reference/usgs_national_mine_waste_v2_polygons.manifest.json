@@ -1,0 +1,30 @@
+{
+  "dataset": "USGS National Mine Waste Inventory, version 2.0 polygon snapshot",
+  "publisher": "U.S. Geological Survey",
+  "license": "Creative Commons CC0 1.0 Universal, as marked on the USGS release.",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attribution": "U.S. Geological Survey, 2026, National Mine Waste Inventory (ver. 2.0, October 2026), https://doi.org/10.5066/P148EEUA.",
+  "source_page": "https://www.usgs.gov/data/national-mine-waste-inventory",
+  "source_file_url": "https://energy.usgs.gov/arcgis/rest/services/MRData/National_Mine_Waste_Inventory/MapServer/1/query?where=1%3D1&outFields=*&outSR=4326&returnGeometry=true&f=geojson",
+  "source_file": "usgs_national_mine_waste_v2_polygons.geojson",
+  "source_sha256": "371e6e0083467a053d7894021631cea230c6a22bd219778e69328a8f743a1cfb",
+  "source_layer": "MRData/National_Mine_Waste_Inventory/MapServer/1 (Waste_Polygons)",
+  "source_query": "where=1=1; outFields=*; outSR=4326; returnGeometry=true; f=geojson",
+  "scope": "All polygon features returned by the USGS Mine Waste Inventory v2 layer at retrieval time; the captured 2026-11-29 service count was 764.",
+  "coordinate_system": "EPSG:4326 requested with outSR=4326; coordinates validated against longitude/latitude bounds.",
+  "feature_key": "Ftr_ID",
+  "geometry_types": {
+    "MultiPolygon": 1,
+    "Polygon": 763
+  },
+  "record_count": 764,
+  "coordinate_position_count": 89615,
+  "retrieved_at_utc": "2026-11-29T23:57:57+00:00",
+  "output_file": "usgs_national_mine_waste_v2_polygons.geojson",
+  "output_sha256": "371e6e0083467a053d7894021631cea230c6a22bd219778e69328a8f743a1cfb",
+  "important_limits": [
+    "This is a partial national inventory assembled from public sources, not a complete mine or mine-waste census.",
+    "The release includes listed U.S. states and features with approximately 2,000 square meters or larger extent; the published v2 state list does not include Texas.",
+    "Feature geometry and attributes support environmental/minerals screening only; they do not establish ownership, liability, title, reserves, or economic recovery."
+  ]
+}

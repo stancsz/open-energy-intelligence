@@ -1,0 +1,110 @@
+{
+  "family": "bc_pipeline_segments",
+  "dataset": "Pipeline Segments (Permitted)",
+  "publisher": "BC Energy Regulator",
+  "license": "BC Energy Regulator Open Data Licence",
+  "license_url": "https://www.bc-er.ca/files/gis/BCER-Open-Data-Licence.pdf",
+  "attribution": "Contains information licensed under the BC Energy Regulator Open Data Licence.",
+  "catalog_record": "https://data-bc-er.opendata.arcgis.com/datasets/359b7e14fafa4abc84ff873bc55015fb_0/explore",
+  "service_item_url": "https://www.arcgis.com/sharing/rest/content/items/359b7e14fafa4abc84ff873bc55015fb?f=json",
+  "source_url": "https://geoweb-ags.bc-er.ca/arcgis/rest/services/PASR/PASR_PL_SEGMENT_LN/MapServer/0",
+  "source_query": {
+    "id_query": {
+      "where": "1=1",
+      "geometry": "-120.9,56.1,-120.7,56.3",
+      "geometryType": "esriGeometryEnvelope",
+      "inSR": "4326",
+      "spatialRel": "esriSpatialRelIntersects",
+      "returnIdsOnly": "true",
+      "f": "json"
+    },
+    "features_query": {
+      "objectIds": "13150194,13147155,13151359,13146801,13146921,13146607,13150701,13150702,13147825,13151370,13150150,13150206,13146847,13146846,13151447,13151353,13151356,13151368,13151369,13151378,13151379,13150218,13148587,13150212,13145969,13146071,13150220,13146845,13150197,13147124,13150210,13149228,13147164,13149844,13150216,13151204,13150213,13147163,13151522,13147510,13147828,13147125,13151372,13151176,13151175,13151177,13151376,13146843,13150221,13150207,13151352,13151355,13149800,13150647,13150149,13149861,13150217,13147165,13147162,13147161,13150554,13150556,13145965,13147154,13151366,13151373,13150205,13150219,13150739,13150214,13151357,13150209,13147159,13151358,13151360,13146155,13150557,13147827,13151226,13145966,13151173,13151377,13150154,13146849,13151449,13151350,13150211,13147007,13147216,13151203,13147157,13150555,13151252,13145967,13150699,13151367,13151380,13150195,13145971,13145968,13146072,13151374,13151375,13146844,13150199,13149227,13151351,13149845,13151354,13146802,13151361,13147158,13146922,13150700,13148588,13147826,13150612,13151381,13151371,13151174,13145970,13150148,13146848,13150196,13151523",
+      "outFields": "OBJECTID,PROJECT_NUMBER,SEGMENT_NUMBER,LINE_TYPE,LINE_TYPE_DESC,PHYSICAL_PIPE_LENGTH,STATUS,APPLICATION_DETERMINATION_NUM,ACTIVITY_APPROVAL_DATE,ACTIVITY_CANCEL_DATE,AUTHORITY_TYPE,DATA_SOURCE",
+      "outSR": "4326",
+      "returnGeometry": "true",
+      "orderByFields": "OBJECTID ASC",
+      "resultRecordCount": "2000",
+      "f": "json"
+    }
+  },
+  "source_cache_file": "data/reference/downloads/bc_pipeline_segments_fort_st_john_raw.json",
+  "source_sha256": "1e48d4cc5d8435545077c63a26a11d230a6578020cc92758f90ffef35acb179e",
+  "source_bytes": 411231,
+  "source_last_modified": null,
+  "service_metadata": {
+    "item_access": "public",
+    "layer_name": "Pipeline Segments",
+    "native_spatial_reference": {
+      "wkid": 102190,
+      "latestWkid": 3005,
+      "xyTolerance": 0.001,
+      "zTolerance": 2,
+      "mTolerance": 0.001,
+      "falseX": -13239300,
+      "falseY": -8610100,
+      "xyUnits": 316279566.2266049,
+      "falseZ": 0,
+      "zUnits": 1,
+      "falseM": -100000,
+      "mUnits": 10000
+    },
+    "editing_info": null,
+    "max_record_count": 2000
+  },
+  "query_bbox_wgs84": [
+    -120.9,
+    56.1,
+    -120.7,
+    56.3
+  ],
+  "coordinate_system": "EPSG:4326 requested with outSR=4326; all returned coordinates were range-checked.",
+  "dataset_total_count_at_acquisition": 6210,
+  "record_count": 125,
+  "key_fields": [
+    "OBJECTID"
+  ],
+  "derived_source_key": {
+    "field": "source_key",
+    "configured_key_fields": [
+      "OBJECTID"
+    ],
+    "fallback_rows_without_complete_key_fields": 0,
+    "duplicate_key_groups": 0,
+    "rows_with_duplicate_configured_key": 0,
+    "method": "published key fields are ordered as listed in key_fields; short composites remain readable, longer composites use a 64-bit SHA-256 key; duplicate composites append a row digest, and exact repeated rows append a 1-based occurrence ordinal"
+  },
+  "registry_import": {
+    "entity_type": "pipeline_segment",
+    "source_key_field": "source_key",
+    "name_field": "PROJECT_NUMBER",
+    "status": "artifact-only; database import has not been run"
+  },
+  "fields": [
+    "OBJECTID",
+    "PROJECT_NUMBER",
+    "SEGMENT_NUMBER",
+    "LINE_TYPE",
+    "LINE_TYPE_DESC",
+    "PHYSICAL_PIPE_LENGTH",
+    "STATUS",
+    "APPLICATION_DETERMINATION_NUM",
+    "ACTIVITY_APPROVAL_DATE",
+    "ACTIVITY_CANCEL_DATE",
+    "AUTHORITY_TYPE",
+    "DATA_SOURCE",
+    "source_key"
+  ],
+  "workflow_mapping": "Permitted pipeline-centreline sample for spatial midstream network context and reviewed proximity screening.",
+  "limitations": [
+    "This is a 0.2-degree WGS84 line sample around Fort St. John, not a province-wide pipeline network.",
+    "The service returned 6,210 total rows when acquired and updates nightly; current geometry and status may change.",
+    "The layer is limited to approved pipeline centre-lines collected on or after July 11, 2016 and falling within mapped right-of-way areas.",
+    "This is not a live nomination, throughput, capacity, tariff, ownership, easement, integrity, or parcel-access record.",
+    "Proponent and legacy file-number attributes were omitted; the licence does not grant rights to personal information."
+  ],
+  "output_file": "canada/bc/pipeline_segments_fort_st_john_sample.geojson",
+  "output_bytes": 411307,
+  "output_sha256": "9e1d7af4856ea2402f8140c0ef4665c377dbfdd16421cf88c8500d95865e8be3",
+  "retrieved_at_utc": "2026-11-30T01:41:40+00:00"
+}

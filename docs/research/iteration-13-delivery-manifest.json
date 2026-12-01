@@ -1,0 +1,108 @@
+{
+  "schema": "openenergy-iteration13-delivery-manifest-v1",
+  "delivery_revision": "iter13-delivery-r2",
+  "plan_revision": "iter13-plan-r3",
+  "created_at_utc": "2026-11-30T10:21:02.770571+00:00",
+  "base_git_head": "f618b6427729304445cbd48077f3b8af3a52a3f7",
+  "working_tree_state": "dirty; this is a hash-bound local delivery over the existing working tree, not a commit or publication",
+  "accepted_plan_review": "advisor R10 ACCEPT; exact plan evidence and digest linked in this manifest",
+  "registry": {
+    "datasets_before": 71,
+    "records_before": 501541,
+    "datasets_added": 20,
+    "records_added": 123008,
+    "records_rejected": 0,
+    "datasets_after": 91,
+    "records_after": 624549,
+    "full_readbacks_per_dataset": 2,
+    "readback_status": "pass"
+  },
+  "cache": {
+    "folder": "data/reference/downloads/iteration13",
+    "physical_bytes_including_retained_ui_screenshots": 19092493,
+    "cap_bytes": 20971520,
+    "headroom_bytes": 1879027,
+    "file_count": 66,
+    "retained_ui_screenshots": 8
+  },
+  "final_checks": {
+    "api_database_health": "pass",
+    "registry_searches": "pass",
+    "git_diff_check": "pass (exit 0; working-tree line-ending warnings only)",
+    "delivery_document_links": "pass (23 local links resolved; 0 broken)",
+    "general_test_suite": "not run per plan step 10",
+    "final_verification_receipt_links": "pass (3 local links resolved; 0 broken)"
+  },
+  "artifacts": [
+    {
+      "path": "docs/plans/open-data-expansion-iteration-13.md",
+      "bytes": 16551,
+      "sha256": "251e9c568902f7fb82caa382acbb38d47fba187efe62b0b885f2a210b2681adc"
+    },
+    {
+      "path": "docs/research/iteration-13-plan-review-evidence.md",
+      "bytes": 11310,
+      "sha256": "2f7131ace061a039af17c18fe2e260cfa81c42c5ffb0b98cffc4c3e4f33baabd"
+    },
+    {
+      "path": "docs/research/iteration-13-r3-local-verification-digest.md",
+      "bytes": 3062,
+      "sha256": "18f1445cf5414e4b9a39c2bdac2a7c052821a1e6bfe266c6ea6044af01aca423"
+    },
+    {
+      "path": "docs/research/iteration-13-output-gates.csv",
+      "bytes": 20109,
+      "sha256": "8bc2c0845eacb28fb8c596cd2019953133eadd0e8ca7729a2fa26906f54313e9"
+    },
+    {
+      "path": "docs/research/iteration-13-import-status.json",
+      "bytes": 933,
+      "sha256": "3b5924bfc654ca1db485399150bbf03bf9eba0bf00f29111c2f7156123a08be6"
+    },
+    {
+      "path": "docs/research/iteration-13-import-results.json",
+      "bytes": 31291,
+      "sha256": "769a30d26f2d8968d7c63092e30f76d5565f863806aa9b27dad4180de7c854f6"
+    },
+    {
+      "path": "docs/research/iteration-13-import-results.csv",
+      "bytes": 9129,
+      "sha256": "d2ea5ea54d13e5244db91bbb2ae0734d1ccc32d5500fd3c7ce2485acd181e0a3"
+    },
+    {
+      "path": "docs/research/iteration-13-registry-readback.json",
+      "bytes": 28690,
+      "sha256": "be8e7f587c0517ab83e3d407c0d07a5dcb93be292215a1f7e1e7f6b7295b63f3"
+    },
+    {
+      "path": "docs/research/iteration-13-additional-application-fit-scan-2026-11-30.md",
+      "bytes": 8721,
+      "sha256": "d78b692ad53e43d707d6b84906bd31020736300a89034e43c45ab888cba7f7fe"
+    },
+    {
+      "path": "docs/research/iteration-13-delivery-evidence.md",
+      "bytes": 9322,
+      "sha256": "1ce8a634d379c7e32c9d1894bef022f622cc98c4cd6df9f24a094a3a7cdb99ec"
+    },
+    {
+      "path": "scripts/import_iteration13_registry.py",
+      "bytes": 16121,
+      "sha256": "3f49536d97ea3724f5b8578751b4b4ec5cfa863a8f2bcdceb2b6a48d5ef25364"
+    },
+    {
+      "path": "scripts/verify_iteration13_registry.py",
+      "bytes": 10439,
+      "sha256": "364edd89023f84705e82ad3a851c91a25aef143704531ee4afa3df40839ce0d6"
+    },
+    {
+      "path": "backend/app/registry.py",
+      "bytes": 10022,
+      "sha256": "7a8ff38d98edb6fcd689769890e26537bcab83cda19b613e78f12cc01916fca6"
+    },
+    {
+      "path": "docs/research/iteration-13-final-verification-receipt.md",
+      "bytes": 1928,
+      "sha256": "01455444260d61d220e7d2d856e673a252d1419da90ad4efb8ae11e3a1082e20"
+    }
+  ]
+}

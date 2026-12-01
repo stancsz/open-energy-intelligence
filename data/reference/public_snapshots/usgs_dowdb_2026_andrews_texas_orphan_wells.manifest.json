@@ -1,0 +1,38 @@
+{
+  "source_page": "https://www.usgs.gov/data/united-states-documented-orphaned-well-database-2026",
+  "api_documentation": "https://energy.usgs.gov/dowdb/api-doc/",
+  "api_endpoint": "https://energy.usgs.gov/api/dowdb/v1/wells",
+  "release_doi": "10.5066/P13FHBYG",
+  "rights_state": "documented",
+  "terms_label": "CC0 1.0 Universal (USGS DOWDB 2026)",
+  "terms_note": "USGS DOWDB 2026 release metadata marks this work CC0 1.0 Universal; original row fields are retained.",
+  "retrieved_at_utc": "2026-11-30T00:21:43+00:00",
+  "query": {
+    "state": "Texas",
+    "bbox_wgs84": [
+      -102.72,
+      32.32,
+      -102.64,
+      32.4
+    ],
+    "max_records": 1000
+  },
+  "record_count": 27,
+  "features_with_point_geometry": 27,
+  "source_data_file_dates": [
+    "2025-06-01"
+  ],
+  "source_response_sha256": "24c25817947fc2996e3270ac9381ab7afbd7fbe0692448999d9db950b9c0dfe4",
+  "geojson_sha256": "64ea15ff53434b45add5cf26d709852e3e956059d9a1d38239eb110540451aac",
+  "response_pages": [
+    {
+      "offset": 0,
+      "requested_limit": 250,
+      "returned_records": 27,
+      "response_bytes": 13464,
+      "response_sha256": "47045ca345d8f2ba6099bb45752de7750565f8a86813bce821c72397d47621bb",
+      "request_url": "https://energy.usgs.gov/api/dowdb/v1/wells?state=eq.Texas&longitude=gte.-102.72000000&longitude=lte.-102.64000000&latitude=gte.32.32000000&latitude=lte.32.40000000&select=record_key%2Cprimary_identifier_type%2Cprimary_identifier%2Csecondary_identifier%2Cstate%2Ccounty%2Cwell_name%2Cwell_number%2Ctype%2Cstatus%2Clatitude%2Clongitude%2Csource%2Cdata_file_date%2Csurface_owner_fed_dept%2Csurface_fed_agency%2Csubsurface_owner_fed%2Csubsurface_fed_rights&order=record_key.asc&limit=250&offset=0"
+    }
+  ],
+  "important_limit": "This documented-orphan-well population and task do not represent the Texas RRC 12+4 pilot; no distinct operator or permit field is provided by the documented API schema."
+}

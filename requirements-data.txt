@@ -1,0 +1,6 @@
+# Optional dependencies used by scripts/acquire_open_energy_reference_data.py
+# and scripts/prepare_iteration13_open_data.py for public energy data.
+openpyxl>=3.1,<4
+xlrd>=2.0.1,<3  # Parse EIA daily XLS benchmark-price workbooks.
+pyshp>=2.4,<3  # Read USGS and regulator shapefile archives.
+pyproj>=3.7,<4  # Record and apply explicit source-CRS transformations.

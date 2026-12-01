@@ -1,0 +1,188 @@
+{
+  "checked_at_utc": "2026-11-30",
+  "source_release": {
+    "title": "Energy Geochemistry Database (ver. 2.0, September 2026)",
+    "doi": "https://doi.org/10.5066/P1WNUHWO",
+    "revision_history": "Revised April 2026 and republished September 2026",
+    "analysis_data_cutoff": "2023-12-31",
+    "official_release_url": "https://www.usgs.gov/data/energy-geochemistry-database-ver-20-september-2026",
+    "rights": "CC0 1.0 Universal",
+    "rights_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "official_page_reported_counts": {
+    "samples": 111791,
+    "analyses": 3619149,
+    "source_url": "https://www.usgs.gov/data/energy-geochemistry-database-ver-20-september-2026"
+  },
+  "downloaded_archives": {
+    "csv": {
+      "file": "data/reference/downloads/usgs_egdb_v2_csv.zip",
+      "bytes": 34886565,
+      "sha256": "cf07eeede8d8fed82088950bb762ff236f27a83cfd7659492a6e5c5e8d4aeb29",
+      "sciencebase_md5": "253fc4a4073434c0d0a49eca18c564a5",
+      "source_item": "https://www.sciencebase.gov/catalog/item/68a8a28fd4be026335793f26"
+    },
+    "dictionary": {
+      "file": "data/reference/downloads/usgs_egdb_v2_data_dictionary_csv.zip",
+      "bytes": 34358,
+      "sha256": "2e069ee0b43f2a24f6fe9fdb8426ada1ea18b48b412702e1b4dc57636f84753f",
+      "sciencebase_md5": "8c4691fbf6a26e71f0c700efb4174d4d",
+      "source_item": "https://www.sciencebase.gov/catalog/item/68a8a28fd4be026335793f26"
+    },
+    "csv_archive_crc": "pass",
+    "dictionary_archive_crc": "pass"
+  },
+  "source_members": [
+    "EnergyGeoChemDB-CSV Files/",
+    "EnergyGeoChemDB-CSV Files/Analysis_OrderIDs 00003-99043.csv",
+    "EnergyGeoChemDB-CSV Files/Analysis_OrderIDs A89-BH83.csv",
+    "EnergyGeoChemDB-CSV Files/Analysis_OrderIDs BJ01-ERP-00410.csv",
+    "EnergyGeoChemDB-CSV Files/Analysis_OrderIDs E0709005-E240102.csv",
+    "EnergyGeoChemDB-CSV Files/Analysis_OrderIDs F384-X1812.csv",
+    "EnergyGeoChemDB-CSV Files/Samples.csv",
+    "EnergyGeoChemDB-CSV Files/The EnergyGeoChemDB-csv README.txt"
+  ],
+  "sample_columns": [
+    "OrderID",
+    "SampleNumber",
+    "FieldID",
+    "Matrix",
+    "SampleDelineation",
+    "Comments",
+    "LatLon_Qualifier",
+    "Latitude",
+    "Longitude",
+    "Site",
+    "WELLN",
+    "API",
+    "FIELDN",
+    "FORMN",
+    "AGE",
+    "BED",
+    "BEDTH",
+    "ELEV",
+    "ELEVF",
+    "TOPDEPTH",
+    "TOPF",
+    "BOTDEPTH",
+    "BOTF",
+    "TD",
+    "TDF",
+    "LITHO1",
+    "LITHPCT1",
+    "LITHO2",
+    "LITHPCT2",
+    "LITHO3",
+    "LITHPCT3",
+    "RANK",
+    "SECTR",
+    "COUNTY",
+    "STATE/Province",
+    "COUNTRY",
+    "Publications"
+  ],
+  "actual_downloaded_counts": {
+    "samples_member_rows_including_one_blank_row": 116777,
+    "blank_all_empty_sample_rows": 1,
+    "blank_sample_row_csv_record_numbers_including_header": [
+      109559
+    ],
+    "blank_sample_row_physical_end_line_numbers": [
+      109604
+    ],
+    "valid_sample_rows": 116776,
+    "unique_sample_composite_keys": 116776,
+    "analysis_rows": 3771996,
+    "unique_analysis_composite_keys": 117150,
+    "distinct_analysis_keys_absent_from_samples": 1122,
+    "analysis_rows_with_blank_keys": 0,
+    "sample_rows_with_partial_or_missing_keys": 0,
+    "sample_rows_with_field_width_anomaly": 0,
+    "analysis_rows_with_field_width_anomaly": 0,
+    "analysis_rows_with_mixed_utf8_cp1252_bytes": 382,
+    "analysis_cp1252_fallback_bytes": 551,
+    "analysis_cp1252_byte_counts": {
+      "0x93": 168,
+      "0x94": 168,
+      "0xB0": 34,
+      "0xB5": 176,
+      "0xC5": 5
+    },
+    "texas_analysis_rows_with_mixed_utf8_cp1252_bytes": 23,
+    "texas_analysis_cp1252_fallback_bytes": 46,
+    "text_decode_policy": "Samples decoded as CP1252. Analysis decoded as UTF-8 with surrogateescape; invalid byte values were all valid CP1252 bytes and must be mapped through CP1252 before UTF-8 output. No U+FFFD replacement."
+  },
+  "page_minus_downloaded_file_counts": {
+    "page_samples_minus_valid_sample_rows": -4985,
+    "page_analyses_minus_analysis_rows": -152847
+  },
+  "texas_selection": {
+    "field": "Samples.STATE/Province",
+    "rule": "strip().casefold() == \"texas\"",
+    "samples": 6164,
+    "unique_composite_keys": 6164,
+    "samples_with_at_least_one_analysis": 6129,
+    "samples_without_analysis": 35,
+    "analysis_rows": 114320,
+    "analysis_distinct_sample_keys": 6129,
+    "analysis_join_failures": 0,
+    "composite_key": [
+      "OrderID",
+      "SampleNumber"
+    ],
+    "national_analysis_keys_without_sample_state": "unassignable by this join; do not classify as non-Texas or include without a Samples record"
+  },
+  "analysis_partition_counts": {
+    "EnergyGeoChemDB-CSV Files/Analysis_OrderIDs 00003-99043.csv": {
+      "rows": 919169,
+      "texas_selected_rows": 68694,
+      "field_width_anomalies": 0,
+      "rows_with_cp1252_fallback": 0,
+      "cp1252_fallback_bytes": 0
+    },
+    "EnergyGeoChemDB-CSV Files/Analysis_OrderIDs A89-BH83.csv": {
+      "rows": 950500,
+      "texas_selected_rows": 2468,
+      "field_width_anomalies": 0,
+      "rows_with_cp1252_fallback": 0,
+      "cp1252_fallback_bytes": 0
+    },
+    "EnergyGeoChemDB-CSV Files/Analysis_OrderIDs BJ01-ERP-00410.csv": {
+      "rows": 864517,
+      "texas_selected_rows": 15059,
+      "field_width_anomalies": 0,
+      "rows_with_cp1252_fallback": 124,
+      "cp1252_fallback_bytes": 248
+    },
+    "EnergyGeoChemDB-CSV Files/Analysis_OrderIDs E0709005-E240102.csv": {
+      "rows": 418273,
+      "texas_selected_rows": 16701,
+      "field_width_anomalies": 0,
+      "rows_with_cp1252_fallback": 230,
+      "cp1252_fallback_bytes": 247
+    },
+    "EnergyGeoChemDB-CSV Files/Analysis_OrderIDs F384-X1812.csv": {
+      "rows": 619537,
+      "texas_selected_rows": 11398,
+      "field_width_anomalies": 0,
+      "rows_with_cp1252_fallback": 28,
+      "cp1252_fallback_bytes": 56
+    }
+  },
+  "dictionary_csv_row_counts_excluding_headers": {
+    "DataDictionary_Analysis.csv": 80,
+    "DataDictionary_LatLonQualifier.csv": 43,
+    "DataDictionary_Matrix.csv": 23,
+    "DataDictionary_NonNumeric Result Definitions.csv": 586,
+    "DataDictionary_Parameter.csv": 1447,
+    "DataDictionary_Rank.csv": 20,
+    "DataDictionary_Table_Fields.csv": 52
+  },
+  "reconciliation_rules": {
+    "sample_row_rule": "Skip only an all-empty logical CSV record; the only one is Samples.csv CSV row 109559 including the header row, ending at physical line 109604 because preceding quoted fields contain embedded newlines. A partially empty composite key, duplicate key, or wrong-width row is a hard failure.",
+    "texas_state_rule": "Samples.STATE/Province.strip().casefold() == \"texas\".",
+    "analysis_row_rule": "Select analysis rows only when the exact (OrderID, SampleNumber) key exists in the unique Texas Samples key set; require every selected row to map to exactly one Texas sample.",
+    "unmatched_analysis_key_rule": "The 1,122 distinct national analysis keys with no Samples row are unassignable by this join; do not infer their state or include them in Texas output.",
+    "decode_rule": "Strictly preserve UTF-8 text and map only surrogateescaped invalid bytes via CP1252; fail on unmapped bytes. Do not replace or drop text."
+  }
+}

@@ -31,8 +31,9 @@ class ParsedAsset:
     operator: str | None
     county: str | None
     status: str | None
-    latitude: float
-    longitude: float
+    latitude: float | None
+    longitude: float | None
+    geometry: dict[str, Any]
     location_datum: str
     location_reliability: str | None
     location_granularity: str
@@ -43,7 +44,7 @@ class ParsedAsset:
 class InputRow:
     row_number: int
     values: dict[str, Any]
-    geometry: tuple[float, float] | None = None  # longitude, latitude
+    geometry: tuple[float, float] | dict[str, Any] | None = None  # point pair or GeoJSON geometry
     geometry_crs: str | None = None
 
 
@@ -101,11 +102,48 @@ def _transform(lon: float, lat: float, source_crs: str) -> tuple[float, float]:
     return float(out_lon), float(out_lat)
 
 
+def _position(value: Any, source_crs: str) -> list[float]:
+    if not isinstance(value, (list, tuple)) or len(value) < 2:
+        raise RowValidationError("geometry position must contain longitude and latitude")
+    lon, lat = _transform(_to_float(value[0], "longitude"), _to_float(value[1], "latitude"), source_crs)
+    dimensions = [_to_float(item, "geometry dimension") for item in value[2:]]
+    return [lon, lat, *dimensions]
+
+
+def _line(value: Any, source_crs: str) -> list[list[float]]:
+    if not isinstance(value, list) or len(value) < 2:
+        raise RowValidationError("LineString must contain at least two positions")
+    return [_position(position, source_crs) for position in value]
+
+
+def _normalize_geometry(value: dict[str, Any], source_crs: str) -> dict[str, Any]:
+    geometry_type = value.get("type")
+    coordinates = value.get("coordinates")
+    if geometry_type == "Point":
+        return {"type": "Point", "coordinates": _position(coordinates, source_crs)}
+    if geometry_type == "LineString":
+        return {"type": "LineString", "coordinates": _line(coordinates, source_crs)}
+    if geometry_type == "MultiLineString":
+        if not isinstance(coordinates, list) or not coordinates:
+            raise RowValidationError("MultiLineString must contain at least one line")
+        return {"type": "MultiLineString", "coordinates": [_line(line, source_crs) for line in coordinates]}
+    raise RowValidationError("supported GeoJSON geometry types: Point, LineString, MultiLineString")
+
+
 def normalize_asset(row: InputRow, csv_crs: str = "EPSG:4326") -> ParsedAsset:
     values = row.values
-    if row.geometry is not None:
+    if isinstance(row.geometry, dict):
+        crs = row.geometry_crs or "EPSG:4326"
+        geometry = _normalize_geometry(row.geometry, crs)
+        if geometry["type"] == "Point":
+            longitude, latitude = geometry["coordinates"][:2]
+        else:
+            latitude = longitude = None
+    elif row.geometry is not None:
         lon, lat = row.geometry
         crs = row.geometry_crs or "EPSG:4326"
+        longitude, latitude = _transform(_to_float(lon, "longitude"), _to_float(lat, "latitude"), crs)
+        geometry = {"type": "Point", "coordinates": [longitude, latitude]}
     else:
         lat_value, lon_value = _get(values, "latitude"), _get(values, "longitude")
         if lat_value is None or lon_value is None:
@@ -113,7 +151,8 @@ def normalize_asset(row: InputRow, csv_crs: str = "EPSG:4326") -> ParsedAsset:
         lat, lon = _to_float(lat_value, "latitude"), _to_float(lon_value, "longitude")
         has_83 = _key("lat83") in {_key(k) for k in values} and _key("long83") in {_key(k) for k in values}
         crs = "EPSG:4269" if has_83 else csv_crs
-    lon, lat = _transform(_to_float(lon, "longitude"), _to_float(lat, "latitude"), crs)
+        longitude, latitude = _transform(lon, lat, crs)
+        geometry = {"type": "Point", "coordinates": [longitude, latitude]}
 
     key_value = _get(values, "source_key")
     if key_value is None and "__feature_id" in values:
@@ -138,8 +177,9 @@ def normalize_asset(row: InputRow, csv_crs: str = "EPSG:4326") -> ParsedAsset:
         operator=_text(_get(values, "operator")),
         county=_text(_get(values, "county")),
         status=_text(_get(values, "status")),
-        latitude=lat,
-        longitude=lon,
+        latitude=latitude,
+        longitude=longitude,
+        geometry=geometry,
         location_datum=str(crs),
         location_reliability=_text(_get(values, "location_reliability")),
         location_granularity=str(_get(values, "location_granularity") or "record_point"),
@@ -221,16 +261,10 @@ def _geojson_rows(content: bytes) -> Iterator[InputRow]:
         if not isinstance(geometry, dict):
             yield InputRow(number, {**props, "__parse_error": "feature geometry must be an object or null"})
             continue
-        if geometry.get("type") != "Point" or not isinstance(geometry.get("coordinates"), list) or len(geometry["coordinates"]) < 2:
-            yield InputRow(number, {**props, "__parse_error": "only GeoJSON Point features are supported"})
+        if geometry.get("type") not in {"Point", "LineString", "MultiLineString"}:
+            yield InputRow(number, {**props, "__parse_error": "supported GeoJSON geometry types: Point, LineString, MultiLineString"})
             continue
-        coords = geometry["coordinates"]
-        try:
-            point = (float(coords[0]), float(coords[1]))
-        except (TypeError, ValueError):
-            yield InputRow(number, {**props, "__parse_error": "point coordinates must be numeric"})
-            continue
-        yield InputRow(number, props, point, "EPSG:4326")
+        yield InputRow(number, props, geometry, "EPSG:4326")
 
 
 def _shapefile_rows(content: bytes) -> Iterator[InputRow]:

@@ -1,0 +1,76 @@
+{
+  "family": "production",
+  "dataset": "Estimated Crude Oil Production by Province",
+  "publisher": "Canada Energy Regulator",
+  "license": "Open Government Licence - Canada",
+  "license_url": "https://open.canada.ca/en/open-government-licence-canada",
+  "attribution": "Canada Energy Regulator, Estimated Crude Oil Production by Province.",
+  "catalog_record": "https://open.canada.ca/data/en/dataset/f83f252c-bb16-439d-8441-5a4157b924fd",
+  "catalog_modified": "2026-04-09T16:51:02.611074",
+  "source_url": "https://www.cer-rec.gc.ca/open/energy/estimated-monthly-production-of-crude-oil-by-province.csv",
+  "source_cache_file": "data/reference/downloads/cer_estimated_crude_oil_by_province.csv",
+  "source_sha256": "7cf2ab882843f8922eb12c7f945fc8f69fee7411eeb215f55fa2cdc8801cadb5",
+  "source_bytes": 605124,
+  "source_last_modified": null,
+  "source_vintage_note": "Raw source bytes are preserved in the Git-ignored downloads cache; the tracked table preserves source rows and fields, is encoded as UTF-8, and adds a derived source_key column for Data Registry import.",
+  "scope": "Full monthly estimated crude-oil production table by province, date, unit, and product type.",
+  "workflow_mapping": "Supplies provincial actual-series candidates for production-history-backtest after an explicit forecast and source period are selected.",
+  "key_fields": [
+    "Date",
+    "Region",
+    "Type",
+    "Unit"
+  ],
+  "derived_source_key": {
+    "field": "source_key",
+    "configured_key_fields": [
+      "Date",
+      "Region",
+      "Type",
+      "Unit"
+    ],
+    "fallback_rows_without_complete_key_fields": 0,
+    "duplicate_key_groups": 0,
+    "rows_with_duplicate_configured_key": 0,
+    "method": "published key fields are ordered as listed in key_fields; short composites remain readable, longer composites use a 64-bit SHA-256 key; duplicate composites append a row digest, and exact repeated rows append a 1-based occurrence ordinal"
+  },
+  "registry_import": {
+    "entity_type": "production_series_observation",
+    "source_key_field": "source_key",
+    "name_field": "Region",
+    "status": "artifact-only; database import has not been run"
+  },
+  "fields": [
+    "Date",
+    "Unit",
+    "Region",
+    "Type",
+    "Value",
+    "source_key"
+  ],
+  "csv_validation": {
+    "source_fields": [
+      "Date",
+      "Unit",
+      "Region",
+      "Type",
+      "Value"
+    ],
+    "encoding_used_for_validation": "utf-8-sig",
+    "empty_unnamed_source_columns_removed": [],
+    "nonempty_unnamed_source_columns_renamed": [],
+    "applied_to_tracked_output": false,
+    "derived_source_key_added": true,
+    "tracked_output_encoding": "UTF-8"
+  },
+  "record_count": 12000,
+  "limitations": [
+    "CER estimates based on provincial statistics; values are not operator-, lease-, or well-level production.",
+    "Not a price forecast, reserve estimate, or independently audited measurement."
+  ],
+  "output_file": "canada/cer/estimated_crude_oil_by_province.csv",
+  "output_bytes": 821134,
+  "output_sha256": "10f009b562b4c6ee492135cb951da956d24d4863caf67ae74fdcca9f4d25924e",
+  "retrieved_at_utc": "2026-11-30T01:24:36+00:00",
+  "source_row_count": 12000
+}

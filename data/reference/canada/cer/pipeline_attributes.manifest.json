@@ -1,0 +1,90 @@
+{
+  "family": "midstream",
+  "dataset": "Major Canadian Oil and Natural Gas Pipelines: Key Attributes",
+  "publisher": "Canada Energy Regulator",
+  "license": "Open Government Licence - Canada",
+  "license_url": "https://open.canada.ca/en/open-government-licence-canada",
+  "attribution": "Canada Energy Regulator, Major Canadian Oil and Natural Gas Pipelines: Key Attributes.",
+  "catalog_record": "https://open.canada.ca/data/en/dataset/16282d1a-383f-4b9e-b703-a3ee21e59dc5",
+  "catalog_modified": "2026-02-17T20:09:04.171023",
+  "source_url": "https://www.cer-rec.gc.ca/open/energy/pipeline-attributes.csv",
+  "source_cache_file": "data/reference/downloads/cer_pipeline_attributes.csv",
+  "source_sha256": "dd1c21e4fbaa1bae182b7ab4de59f5a63b43aaa59c9908ed5b12b5f21f9e0e3f",
+  "source_bytes": 20404,
+  "source_last_modified": null,
+  "source_vintage_note": "Raw source bytes are preserved in the Git-ignored downloads cache; the tracked table preserves source rows and fields, is encoded as UTF-8, and adds a derived source_key column for Data Registry import.",
+  "scope": "Full source table of major CER-regulated pipeline system attributes, commodities, locations and links.",
+  "workflow_mapping": "Pipeline context lookup for midstream-netback inputs and source references.",
+  "key_fields": [
+    "Pipeline name"
+  ],
+  "derived_source_key": {
+    "field": "source_key",
+    "configured_key_fields": [
+      "Pipeline name"
+    ],
+    "fallback_rows_without_complete_key_fields": 0,
+    "duplicate_key_groups": 0,
+    "rows_with_duplicate_configured_key": 0,
+    "method": "published key fields are ordered as listed in key_fields; short composites remain readable, longer composites use a 64-bit SHA-256 key; duplicate composites append a row digest, and exact repeated rows append a 1-based occurrence ordinal"
+  },
+  "registry_import": {
+    "entity_type": "pipeline",
+    "source_key_field": "source_key",
+    "name_field": "Pipeline name",
+    "status": "artifact-only; database import has not been run"
+  },
+  "fields": [
+    "Pipeline name",
+    "CER-regulated company",
+    "Parent company",
+    "Group for financial regulation",
+    "Commenced operations",
+    "Location",
+    "CER-regulated pipeline length (km)",
+    "Transported commodity",
+    "Pipeline capacity",
+    "Major interconnected pipelines",
+    "Website",
+    "Map",
+    "Regulatory documents for facility applications",
+    "Regulatory documents for toll & tariff applications",
+    "CER Pipeline Profile",
+    "source_key"
+  ],
+  "csv_validation": {
+    "source_fields": [
+      "Pipeline name",
+      "CER-regulated company",
+      "Parent company",
+      "Group for financial regulation",
+      "Commenced operations",
+      "Location",
+      "CER-regulated pipeline length (km)",
+      "Transported commodity",
+      "Pipeline capacity",
+      "Major interconnected pipelines",
+      "Website",
+      "Map",
+      "Regulatory documents for facility applications",
+      "Regulatory documents for toll & tariff applications",
+      "CER Pipeline Profile"
+    ],
+    "encoding_used_for_validation": "cp1252",
+    "empty_unnamed_source_columns_removed": [],
+    "nonempty_unnamed_source_columns_renamed": [],
+    "applied_to_tracked_output": false,
+    "derived_source_key_added": true,
+    "tracked_output_encoding": "UTF-8"
+  },
+  "record_count": 26,
+  "limitations": [
+    "System summaries do not provide parcel-level access or contract/tariff terms.",
+    "Use together with the source-specific throughput dictionary; do not infer pipeline topology from this table."
+  ],
+  "output_file": "canada/cer/pipeline_attributes.csv",
+  "output_bytes": 20910,
+  "output_sha256": "09d74901f068855c0e93d6c7fd2e901cca2192bc710d4cda82941a134762063d",
+  "retrieved_at_utc": "2026-11-30T01:24:38+00:00",
+  "source_row_count": 26
+}

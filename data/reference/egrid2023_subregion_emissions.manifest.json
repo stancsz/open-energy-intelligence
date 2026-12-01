@@ -1,0 +1,33 @@
+{
+  "dataset": "EPA eGRID2023 subregion annual emissions and rates, revision 2",
+  "publisher": "U.S. Environmental Protection Agency",
+  "license": "Public domain; EPA states eGRID is available for commercial and noncommercial use.",
+  "attribution": "U.S. Environmental Protection Agency (EPA). (2025). Emissions & Generation Resource Integrated Database (eGRID), 2023. Office of Atmospheric Protection, Clean Air and Power Division.",
+  "source_page": "https://www.epa.gov/egrid/detailed-data",
+  "source_file_url": "https://www.epa.gov/system/files/documents/2025-06/egrid2023_data_rev2.xlsx",
+  "source_file": "epa_egrid2023_rev2.xlsx",
+  "source_sha256": "895cd81dd8662406189ad8adf5a2578dcb362cdb5cff7cca81b10ee6bd2447c6",
+  "source_worksheet": "SRL23",
+  "source_fields": {
+    "YEAR": "data_year",
+    "SUBRGN": "subregion_code",
+    "SRNAME": "subregion_name",
+    "SRNGENAN": "annual_net_generation_mwh",
+    "SRCO2AN": "annual_co2_emissions_tons",
+    "SRCO2EQA": "annual_co2e_emissions_tons",
+    "SRCO2RTA": "annual_co2_output_rate_lb_per_mwh",
+    "SRC2ERTA": "annual_co2e_output_rate_lb_per_mwh"
+  },
+  "units": {
+    "annual_net_generation_mwh": "MWh",
+    "annual_co2_emissions_tons": "short tons CO2",
+    "annual_co2e_emissions_tons": "short tons CO2e",
+    "annual_co2_output_rate_lb_per_mwh": "lb CO2/MWh",
+    "annual_co2e_output_rate_lb_per_mwh": "lb CO2e/MWh"
+  },
+  "important_limit": "Annual eGRID subregion average output rates for data year 2023; not marginal emissions, a real-time factor, or a location-specific plant factor.",
+  "record_count": 27,
+  "generated_at_utc": "2026-11-29T23:57:50+00:00",
+  "output_file": "egrid2023_subregion_emissions.csv",
+  "output_sha256": "9e55fc14d81ce7f5c446325cee82b6c773c9152247860dbb63544045fd8f2422"
+}

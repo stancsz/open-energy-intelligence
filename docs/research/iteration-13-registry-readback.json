@@ -1,0 +1,636 @@
+{
+  "schema": "openenergy-iteration13-registry-readback-v1",
+  "plan_revision": "iter13-plan-r3",
+  "started_at_utc": "2026-11-30T09:32:49.195273+00:00",
+  "completed_at_utc": "2026-11-30T09:33:26.204508+00:00",
+  "api_base": "http://127.0.0.1:4173",
+  "registry_dataset_count_after_import": 91,
+  "candidate_dataset_count": 20,
+  "candidate_row_count": 123008,
+  "readbacks_per_dataset": 2,
+  "pagination_limit": 1000,
+  "rejected_rows": 0,
+  "dataset_results": [
+    {
+      "name": "USGS Permian Woodford-Barnett 2025 — Tbl_AllocEcoSystems",
+      "dataset_id": "594f92be-f02f-48ab-88d7-27e8383f21f2",
+      "entity_count": 9,
+      "logical_sha256": "0d3698253fa2a6be8de9a47c942650709b1879d8750d317217b612ed04c61c43",
+      "source_url": "https://www.sciencebase.gov/catalog/item/694ab444d4be023a64292c12",
+      "rights_state": "documented",
+      "terms_label": "USGS CC0 1.0 for this data release; attribute USGS and the DOI.; source: U.S. Geological Survey",
+      "data_as_of": "2026-01-14",
+      "readbacks": [
+        {
+          "pass": 1,
+          "pages": 1,
+          "rows": 9,
+          "ordered_source_keys_sha256": "0c97e532b8b48fe2c21b33c362691b494f3b8e34eeede30a49137d9d0d56687e",
+          "ordered_full_record_hashes_sha256": "65d21013116fd24de2e7e2e4f4038ac8db53d5a195bfa520a9dd3361b5ad624f",
+          "metadata_matches": true,
+          "unique_keys": 9
+        },
+        {
+          "pass": 2,
+          "pages": 1,
+          "rows": 9,
+          "ordered_source_keys_sha256": "0c97e532b8b48fe2c21b33c362691b494f3b8e34eeede30a49137d9d0d56687e",
+          "ordered_full_record_hashes_sha256": "65d21013116fd24de2e7e2e4f4038ac8db53d5a195bfa520a9dd3361b5ad624f",
+          "metadata_matches": true,
+          "unique_keys": 9
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "USGS Permian Woodford-Barnett 2025 — Tbl_AllocFederalLands",
+      "dataset_id": "9f96d5ee-f8da-481c-8c86-fe1a22e73b15",
+      "entity_count": 9,
+      "logical_sha256": "09e5e8874d66fa026395825b0909b80e016d378795f26b2f57c91555d6390047",
+      "source_url": "https://www.sciencebase.gov/catalog/item/694ab444d4be023a64292c12",
+      "rights_state": "documented",
+      "terms_label": "USGS CC0 1.0 for this data release; attribute USGS and the DOI.; source: U.S. Geological Survey",
+      "data_as_of": "2026-01-14",
+      "readbacks": [
+        {
+          "pass": 1,
+          "pages": 1,
+          "rows": 9,
+          "ordered_source_keys_sha256": "0c97e532b8b48fe2c21b33c362691b494f3b8e34eeede30a49137d9d0d56687e",
+          "ordered_full_record_hashes_sha256": "4e4c0b5dab552c5910cd7d04e36f31b126c0ffce489d1677b8edb15e40af552f",
+          "metadata_matches": true,
+          "unique_keys": 9
+        },
+        {
+          "pass": 2,
+          "pages": 1,
+          "rows": 9,
+          "ordered_source_keys_sha256": "0c97e532b8b48fe2c21b33c362691b494f3b8e34eeede30a49137d9d0d56687e",
+          "ordered_full_record_hashes_sha256": "4e4c0b5dab552c5910cd7d04e36f31b126c0ffce489d1677b8edb15e40af552f",
+          "metadata_matches": true,
+          "unique_keys": 9
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "USGS Permian Woodford-Barnett 2025 — Tbl_AllocLandEntities",
+      "dataset_id": "086ee2d3-b870-40bb-b44d-3c1c690664c9",
+      "entity_count": 9,
+      "logical_sha256": "c647675f20d29f9bf0ce19c62bb14d57c58d0fe54a4c541dd13013d98187f850",
+      "source_url": "https://www.sciencebase.gov/catalog/item/694ab444d4be023a64292c12",
+      "rights_state": "documented",
+      "terms_label": "USGS CC0 1.0 for this data release; attribute USGS and the DOI.; source: U.S. Geological Survey",
+      "data_as_of": "2026-01-14",
+      "readbacks": [
+        {
+          "pass": 1,
+          "pages": 1,
+          "rows": 9,
+          "ordered_source_keys_sha256": "0c97e532b8b48fe2c21b33c362691b494f3b8e34eeede30a49137d9d0d56687e",
+          "ordered_full_record_hashes_sha256": "143a6d64f3af326030b51f979c04f27466035de213cc007cbbefd153318d0f95",
+          "metadata_matches": true,
+          "unique_keys": 9
+        },
+        {
+          "pass": 2,
+          "pages": 1,
+          "rows": 9,
+          "ordered_source_keys_sha256": "0c97e532b8b48fe2c21b33c362691b494f3b8e34eeede30a49137d9d0d56687e",
+          "ordered_full_record_hashes_sha256": "143a6d64f3af326030b51f979c04f27466035de213cc007cbbefd153318d0f95",
+          "metadata_matches": true,
+          "unique_keys": 9
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "USGS Permian Woodford-Barnett 2025 — Tbl_AllocProvinces",
+      "dataset_id": "931be6b8-74e5-4edd-8b9a-487bff58dc89",
+      "entity_count": 9,
+      "logical_sha256": "38d9757caf362fb208c98ed8f587684b7452dea351028876dec0d5149b3bffd2",
+      "source_url": "https://www.sciencebase.gov/catalog/item/694ab444d4be023a64292c12",
+      "rights_state": "documented",
+      "terms_label": "USGS CC0 1.0 for this data release; attribute USGS and the DOI.; source: U.S. Geological Survey",
+      "data_as_of": "2026-01-14",
+      "readbacks": [
+        {
+          "pass": 1,
+          "pages": 1,
+          "rows": 9,
+          "ordered_source_keys_sha256": "0c97e532b8b48fe2c21b33c362691b494f3b8e34eeede30a49137d9d0d56687e",
+          "ordered_full_record_hashes_sha256": "944064f1b71eac91ceb3d3fe8bfddbc11d5677f4d7f847c11018278da988b75b",
+          "metadata_matches": true,
+          "unique_keys": 9
+        },
+        {
+          "pass": 2,
+          "pages": 1,
+          "rows": 9,
+          "ordered_source_keys_sha256": "0c97e532b8b48fe2c21b33c362691b494f3b8e34eeede30a49137d9d0d56687e",
+          "ordered_full_record_hashes_sha256": "944064f1b71eac91ceb3d3fe8bfddbc11d5677f4d7f847c11018278da988b75b",
+          "metadata_matches": true,
+          "unique_keys": 9
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "USGS Permian Woodford-Barnett 2025 — Tbl_AllocStates",
+      "dataset_id": "a1a3ca87-8b0c-4c5b-a848-a62b7404f525",
+      "entity_count": 9,
+      "logical_sha256": "920ec70d23eb02af72e78da52c92e654c00458c72607a189e3f7ce44d85d6cf8",
+      "source_url": "https://www.sciencebase.gov/catalog/item/694ab444d4be023a64292c12",
+      "rights_state": "documented",
+      "terms_label": "USGS CC0 1.0 for this data release; attribute USGS and the DOI.; source: U.S. Geological Survey",
+      "data_as_of": "2026-01-14",
+      "readbacks": [
+        {
+          "pass": 1,
+          "pages": 1,
+          "rows": 9,
+          "ordered_source_keys_sha256": "0c97e532b8b48fe2c21b33c362691b494f3b8e34eeede30a49137d9d0d56687e",
+          "ordered_full_record_hashes_sha256": "db78a1d958add3b74c64ccc6eff1636678ebf24acddc6922afce821db07ccc74",
+          "metadata_matches": true,
+          "unique_keys": 9
+        },
+        {
+          "pass": 2,
+          "pages": 1,
+          "rows": 9,
+          "ordered_source_keys_sha256": "0c97e532b8b48fe2c21b33c362691b494f3b8e34eeede30a49137d9d0d56687e",
+          "ordered_full_record_hashes_sha256": "db78a1d958add3b74c64ccc6eff1636678ebf24acddc6922afce821db07ccc74",
+          "metadata_matches": true,
+          "unique_keys": 9
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "USGS Permian Woodford-Barnett 2025 — Tbl_ConvContInput",
+      "dataset_id": "87c689c4-d06a-4898-b4d7-da7ea1fbf3b3",
+      "entity_count": 9,
+      "logical_sha256": "d236cdc1d99f07ff865d956384d0c42f2846ea4072f618284be83dd909d2fe35",
+      "source_url": "https://www.sciencebase.gov/catalog/item/694ab444d4be023a64292c12",
+      "rights_state": "documented",
+      "terms_label": "USGS CC0 1.0 for this data release; attribute USGS and the DOI.; source: U.S. Geological Survey",
+      "data_as_of": "2026-01-14",
+      "readbacks": [
+        {
+          "pass": 1,
+          "pages": 1,
+          "rows": 9,
+          "ordered_source_keys_sha256": "ea54496eaf44ca70ff64b4d6cd5d435e83fe501ee8f505eefbe4953dc3c37165",
+          "ordered_full_record_hashes_sha256": "d05012fba7b3bd06ca3fc7d4194d038eff7700857489ab25a09f39c5fa5984cf",
+          "metadata_matches": true,
+          "unique_keys": 9
+        },
+        {
+          "pass": 2,
+          "pages": 1,
+          "rows": 9,
+          "ordered_source_keys_sha256": "ea54496eaf44ca70ff64b4d6cd5d435e83fe501ee8f505eefbe4953dc3c37165",
+          "ordered_full_record_hashes_sha256": "d05012fba7b3bd06ca3fc7d4194d038eff7700857489ab25a09f39c5fa5984cf",
+          "metadata_matches": true,
+          "unique_keys": 9
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "USGS Permian Woodford-Barnett 2025 — Tbl_FS_Continuous_Input",
+      "dataset_id": "6a325238-e0ad-4125-b4ad-aa1c89ab4cdc",
+      "entity_count": 8,
+      "logical_sha256": "35cdfab93e37716e76a44b9f5bbcece27420e618d98c0ae0e0f8d50838437370",
+      "source_url": "https://www.sciencebase.gov/catalog/item/694ab444d4be023a64292c12",
+      "rights_state": "documented",
+      "terms_label": "USGS CC0 1.0 for this data release; attribute USGS and the DOI.; source: U.S. Geological Survey",
+      "data_as_of": "2026-01-14",
+      "readbacks": [
+        {
+          "pass": 1,
+          "pages": 1,
+          "rows": 8,
+          "ordered_source_keys_sha256": "a337c5e0a96f99f26661c3f4c55b880b0d97e6d465918d0a5bb77e9c58c56690",
+          "ordered_full_record_hashes_sha256": "8e0dc14839e6f645cc9e9eb3137f3f36efd06cda08a8b050bcda5ecf3e0edb3f",
+          "metadata_matches": true,
+          "unique_keys": 8
+        },
+        {
+          "pass": 2,
+          "pages": 1,
+          "rows": 8,
+          "ordered_source_keys_sha256": "a337c5e0a96f99f26661c3f4c55b880b0d97e6d465918d0a5bb77e9c58c56690",
+          "ordered_full_record_hashes_sha256": "8e0dc14839e6f645cc9e9eb3137f3f36efd06cda08a8b050bcda5ecf3e0edb3f",
+          "metadata_matches": true,
+          "unique_keys": 8
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "USGS Permian Woodford-Barnett 2025 — Tbl_FS_Conventional_Input",
+      "dataset_id": "a2093a1e-1f5c-4c47-9dbc-bfd2bf60caea",
+      "entity_count": 1,
+      "logical_sha256": "99529469814c55493939441b9693f0e90fb0c081bd7ca566ddc1425596bd9e79",
+      "source_url": "https://www.sciencebase.gov/catalog/item/694ab444d4be023a64292c12",
+      "rights_state": "documented",
+      "terms_label": "USGS CC0 1.0 for this data release; attribute USGS and the DOI.; source: U.S. Geological Survey",
+      "data_as_of": "2026-01-14",
+      "readbacks": [
+        {
+          "pass": 1,
+          "pages": 1,
+          "rows": 1,
+          "ordered_source_keys_sha256": "e589a04926077e3dbece26b735f5616325e75c4229ea4d25ad740719ec1d96ad",
+          "ordered_full_record_hashes_sha256": "39d99bae9192437470436d81430f337872d1beadaa61a38cfeca1142fbfc25c0",
+          "metadata_matches": true,
+          "unique_keys": 1
+        },
+        {
+          "pass": 2,
+          "pages": 1,
+          "rows": 1,
+          "ordered_source_keys_sha256": "e589a04926077e3dbece26b735f5616325e75c4229ea4d25ad740719ec1d96ad",
+          "ordered_full_record_hashes_sha256": "39d99bae9192437470436d81430f337872d1beadaa61a38cfeca1142fbfc25c0",
+          "metadata_matches": true,
+          "unique_keys": 1
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "USGS Permian Woodford-Barnett 2025 — Tbl_FS_Results",
+      "dataset_id": "220dead7-d1b3-49b7-b89c-344dabd38255",
+      "entity_count": 9,
+      "logical_sha256": "7572a968aaa88f742687072569a2ee44073fdf237888edfc3a4d4a2c9d5263dc",
+      "source_url": "https://www.sciencebase.gov/catalog/item/694ab444d4be023a64292c12",
+      "rights_state": "documented",
+      "terms_label": "USGS CC0 1.0 for this data release; attribute USGS and the DOI.; source: U.S. Geological Survey",
+      "data_as_of": "2026-01-14",
+      "readbacks": [
+        {
+          "pass": 1,
+          "pages": 1,
+          "rows": 9,
+          "ordered_source_keys_sha256": "ea54496eaf44ca70ff64b4d6cd5d435e83fe501ee8f505eefbe4953dc3c37165",
+          "ordered_full_record_hashes_sha256": "ac51f19fb4389c071c7c91643387f3637b513d2e760d16859762dc8e3ab65205",
+          "metadata_matches": true,
+          "unique_keys": 9
+        },
+        {
+          "pass": 2,
+          "pages": 1,
+          "rows": 9,
+          "ordered_source_keys_sha256": "ea54496eaf44ca70ff64b4d6cd5d435e83fe501ee8f505eefbe4953dc3c37165",
+          "ordered_full_record_hashes_sha256": "ac51f19fb4389c071c7c91643387f3637b513d2e760d16859762dc8e3ab65205",
+          "metadata_matches": true,
+          "unique_keys": 9
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "USGS Permian Woodford-Barnett 2025 assessment units",
+      "dataset_id": "fbe9bf7e-26ea-4a9c-bc7f-33efe5e57f40",
+      "entity_count": 9,
+      "logical_sha256": "36e279361ec7eee2524884885cac2aba4438e2ca5d84b724e630dc29cb2478ec",
+      "source_url": "https://www.sciencebase.gov/catalog/item/694ab444d4be023a64292c12",
+      "rights_state": "documented",
+      "terms_label": "USGS CC0 1.0 for this data release; attribute USGS and the DOI.; source: U.S. Geological Survey",
+      "data_as_of": "2026-01-14",
+      "readbacks": [
+        {
+          "pass": 1,
+          "pages": 1,
+          "rows": 9,
+          "ordered_source_keys_sha256": "ea54496eaf44ca70ff64b4d6cd5d435e83fe501ee8f505eefbe4953dc3c37165",
+          "ordered_full_record_hashes_sha256": "290a7b1953974d2604ef4d24ee9d29df86a7330748263284e4a61ddb8e3c8721",
+          "metadata_matches": true,
+          "unique_keys": 9
+        },
+        {
+          "pass": 2,
+          "pages": 1,
+          "rows": 9,
+          "ordered_source_keys_sha256": "ea54496eaf44ca70ff64b4d6cd5d435e83fe501ee8f505eefbe4953dc3c37165",
+          "ordered_full_record_hashes_sha256": "290a7b1953974d2604ef4d24ee9d29df86a7330748263284e4a61ddb8e3c8721",
+          "metadata_matches": true,
+          "unique_keys": 9
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "EIA Natural Gas Gross Withdrawals and Production — monthly series",
+      "dataset_id": "b8f1c6c5-c27e-4c1e-b635-75a5ea6894de",
+      "entity_count": 19724,
+      "logical_sha256": "12c8d3e06d4444260ea1a5aa1607f37730420fe495c9bd61c2c88965ec2a44b9",
+      "source_url": "https://www.eia.gov/dnav/ng/ng_prod_sum_a_EPG0_FGW_mmcf_m.htm",
+      "rights_state": "documented",
+      "terms_label": "EIA public information product; acknowledge source and retrieval date; omit separately protected material and logos.; source: U.S. Energy Information Administration",
+      "data_as_of": "2026-08-15",
+      "readbacks": [
+        {
+          "pass": 1,
+          "pages": 20,
+          "rows": 19724,
+          "ordered_source_keys_sha256": "0283629bd3843a6d37d78958a549dda6003c0ed01c0b97d947bba07e8f779ccd",
+          "ordered_full_record_hashes_sha256": "37d346f7dbd56696819f9f4680f4b595075b11f2ec48bad7bd1fba38ea019fd7",
+          "metadata_matches": true,
+          "unique_keys": 19724
+        },
+        {
+          "pass": 2,
+          "pages": 20,
+          "rows": 19724,
+          "ordered_source_keys_sha256": "0283629bd3843a6d37d78958a549dda6003c0ed01c0b97d947bba07e8f779ccd",
+          "ordered_full_record_hashes_sha256": "37d346f7dbd56696819f9f4680f4b595075b11f2ec48bad7bd1fba38ea019fd7",
+          "metadata_matches": true,
+          "unique_keys": 19724
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "EIA U.S. natural-gas pipeline capacity — January 2026 — edge",
+      "dataset_id": "2ebb8af4-0d52-4edc-84d8-ba609e12e736",
+      "entity_count": 8607,
+      "logical_sha256": "8067ca2f8a26b892d82a5cb36cb14b70312bd1fd08612a5648bcc0f50893bd36",
+      "source_url": "https://www.eia.gov/naturalgas/data.php",
+      "rights_state": "documented",
+      "terms_label": "EIA public information product; acknowledge source and retrieval date; omit separately protected material and logos.; source: U.S. Energy Information Administration",
+      "data_as_of": "2025-12-31",
+      "readbacks": [
+        {
+          "pass": 1,
+          "pages": 9,
+          "rows": 8607,
+          "ordered_source_keys_sha256": "37283a0f447c64d3c805b332f093fb0097e9f9d6eb8a3e8349ca772622ca2fa2",
+          "ordered_full_record_hashes_sha256": "0d294ed3f4587ddff7a754266b2560bdd71bb7b83353acc7e0f619bd7148ecdf",
+          "metadata_matches": true,
+          "unique_keys": 8607
+        },
+        {
+          "pass": 2,
+          "pages": 9,
+          "rows": 8607,
+          "ordered_source_keys_sha256": "37283a0f447c64d3c805b332f093fb0097e9f9d6eb8a3e8349ca772622ca2fa2",
+          "ordered_full_record_hashes_sha256": "0d294ed3f4587ddff7a754266b2560bdd71bb7b83353acc7e0f619bd7148ecdf",
+          "metadata_matches": true,
+          "unique_keys": 8607
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "EIA U.S. natural-gas pipeline capacity — January 2026 — maximum_capacity_summary",
+      "dataset_id": "0f559e3b-b434-44fb-8800-1379e9bbdc26",
+      "entity_count": 1691,
+      "logical_sha256": "c7c5c379f1c1e9b119579ace063d761aca906bb59572cbe58fbd8a85d4c76e1c",
+      "source_url": "https://www.eia.gov/naturalgas/data.php",
+      "rights_state": "documented",
+      "terms_label": "EIA public information product; acknowledge source and retrieval date; omit separately protected material and logos.; source: U.S. Energy Information Administration",
+      "data_as_of": "2025-12-31",
+      "readbacks": [
+        {
+          "pass": 1,
+          "pages": 2,
+          "rows": 1691,
+          "ordered_source_keys_sha256": "f6aed7a9a00943d0dda434048569840680ab1d2a237f6ce15b965cd55db7d1fe",
+          "ordered_full_record_hashes_sha256": "3a181d4c79c414bfab9d29bf9d42e9ac5a1975fc69e5fac64e6533eda9eae9a9",
+          "metadata_matches": true,
+          "unique_keys": 1691
+        },
+        {
+          "pass": 2,
+          "pages": 2,
+          "rows": 1691,
+          "ordered_source_keys_sha256": "f6aed7a9a00943d0dda434048569840680ab1d2a237f6ce15b965cd55db7d1fe",
+          "ordered_full_record_hashes_sha256": "3a181d4c79c414bfab9d29bf9d42e9ac5a1975fc69e5fac64e6533eda9eae9a9",
+          "metadata_matches": true,
+          "unique_keys": 1691
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "CER Pipeline Throughput and Capacity — Foothills",
+      "dataset_id": "63514d65-60a5-43c8-8d9f-9355b2455e52",
+      "entity_count": 15156,
+      "logical_sha256": "b41e29ccc7f087bfd008e7393ea0ee699a66d39f3e8a6ddcb12c79dd426951a6",
+      "source_url": "https://open.canada.ca/data/en/dataset/dc343c43-a592-4a27-8ee7-c77df56afb34",
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - Canada; attribute Canada Energy Regulator and identify the source dataset.; source: Canada Energy Regulator",
+      "data_as_of": "2026-09-30",
+      "readbacks": [
+        {
+          "pass": 1,
+          "pages": 16,
+          "rows": 15156,
+          "ordered_source_keys_sha256": "276414c602006903a87f9d952b50c60637934fd5cb0855560030ab6d60c292b6",
+          "ordered_full_record_hashes_sha256": "4b10e5d1d4a5b97a9c8af6eb0b745ab3d896aec583d945de4b6a101d0fab78ac",
+          "metadata_matches": true,
+          "unique_keys": 15156
+        },
+        {
+          "pass": 2,
+          "pages": 16,
+          "rows": 15156,
+          "ordered_source_keys_sha256": "276414c602006903a87f9d952b50c60637934fd5cb0855560030ab6d60c292b6",
+          "ordered_full_record_hashes_sha256": "4b10e5d1d4a5b97a9c8af6eb0b745ab3d896aec583d945de4b6a101d0fab78ac",
+          "metadata_matches": true,
+          "unique_keys": 15156
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "CER Pipeline Throughput and Capacity — Alliance",
+      "dataset_id": "f41c77e9-5322-4d42-a45c-016200655766",
+      "entity_count": 15156,
+      "logical_sha256": "c4679870ab272afbab784660bed20ca929c5994f8be8974a36b5803f7ea3526b",
+      "source_url": "https://open.canada.ca/data/en/dataset/dc343c43-a592-4a27-8ee7-c77df56afb34",
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - Canada; attribute Canada Energy Regulator and identify the source dataset.; source: Canada Energy Regulator",
+      "data_as_of": "2026-09-30",
+      "readbacks": [
+        {
+          "pass": 1,
+          "pages": 16,
+          "rows": 15156,
+          "ordered_source_keys_sha256": "3775996b1a8ed3e91182f2868ebe4be3a6a8abca31b2ea39ed2ebf21c8c8a426",
+          "ordered_full_record_hashes_sha256": "7b63dfa17c6300b7c4098cfebe2790b2174b0fe0550c9df4f50d8ba5b88d2354",
+          "metadata_matches": true,
+          "unique_keys": 15156
+        },
+        {
+          "pass": 2,
+          "pages": 16,
+          "rows": 15156,
+          "ordered_source_keys_sha256": "3775996b1a8ed3e91182f2868ebe4be3a6a8abca31b2ea39ed2ebf21c8c8a426",
+          "ordered_full_record_hashes_sha256": "7b63dfa17c6300b7c4098cfebe2790b2174b0fe0550c9df4f50d8ba5b88d2354",
+          "metadata_matches": true,
+          "unique_keys": 15156
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "CER Pipeline Throughput and Capacity — Trans Quebec & Maritimes (TQM)",
+      "dataset_id": "df2d3a73-8ed6-4507-a832-f1d953650313",
+      "entity_count": 15156,
+      "logical_sha256": "2d87e4d7b52b65514dea6f0bc6f46b78631cde101ada6c7e0628aff2d6a9ee26",
+      "source_url": "https://open.canada.ca/data/en/dataset/dc343c43-a592-4a27-8ee7-c77df56afb34",
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - Canada; attribute Canada Energy Regulator and identify the source dataset.; source: Canada Energy Regulator",
+      "data_as_of": "2026-09-30",
+      "readbacks": [
+        {
+          "pass": 1,
+          "pages": 16,
+          "rows": 15156,
+          "ordered_source_keys_sha256": "fe395fa258bcdc357d75158d8dd170fe9d1d505685a66fa017d128d211b81dd0",
+          "ordered_full_record_hashes_sha256": "d34bf621c8c0d07d7f9b4166ec62250c6b21eb42cb57670b09eae5f1ad99d48a",
+          "metadata_matches": true,
+          "unique_keys": 15156
+        },
+        {
+          "pass": 2,
+          "pages": 16,
+          "rows": 15156,
+          "ordered_source_keys_sha256": "fe395fa258bcdc357d75158d8dd170fe9d1d505685a66fa017d128d211b81dd0",
+          "ordered_full_record_hashes_sha256": "d34bf621c8c0d07d7f9b4166ec62250c6b21eb42cb57670b09eae5f1ad99d48a",
+          "metadata_matches": true,
+          "unique_keys": 15156
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "CER Major Canadian Oil and Natural Gas Pipelines — Financial Information",
+      "dataset_id": "a6b2fc23-1dd2-40fb-bb62-a07e52c9b6c1",
+      "entity_count": 1034,
+      "logical_sha256": "988057a61132fd96fa1bcce6f33dd25894d9db187af3aa7c2ab730c96532017c",
+      "source_url": "https://open.canada.ca/data/en/dataset/85eaed08-de08-41f5-ac2b-16a046b7158e",
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - Canada; attribute Canada Energy Regulator and identify the source dataset.; source: Canada Energy Regulator",
+      "data_as_of": "2025-12-31",
+      "readbacks": [
+        {
+          "pass": 1,
+          "pages": 2,
+          "rows": 1034,
+          "ordered_source_keys_sha256": "e3c9cbac71b730202e84d97f9a46233a0e1d03dad5a985d1321a376eb5fd1f4f",
+          "ordered_full_record_hashes_sha256": "097a9fe6046c0a854904e000b882a2d99a76cdba536ac7b71cf7020ba0ec5021",
+          "metadata_matches": true,
+          "unique_keys": 1034
+        },
+        {
+          "pass": 2,
+          "pages": 2,
+          "rows": 1034,
+          "ordered_source_keys_sha256": "e3c9cbac71b730202e84d97f9a46233a0e1d03dad5a985d1321a376eb5fd1f4f",
+          "ordered_full_record_hashes_sha256": "097a9fe6046c0a854904e000b882a2d99a76cdba536ac7b71cf7020ba0ec5021",
+          "metadata_matches": true,
+          "unique_keys": 1034
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "CER Major Canadian Natural Gas and Oil Pipeline Tolls — TQM",
+      "dataset_id": "0d056fc3-d6fb-48b6-913b-b068bd7c8bf8",
+      "entity_count": 5607,
+      "logical_sha256": "c9bcbe362e6e9c4eb7a96b94f6f7260f88727de8e6a51df7cbe7201a72fa138f",
+      "source_url": "https://open.canada.ca/data/en/dataset/e00172b8-35c2-4651-a8c5-13ab30bd7236",
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - Canada; attribute Canada Energy Regulator and identify the source dataset.; source: Canada Energy Regulator",
+      "data_as_of": "2026-05-08",
+      "readbacks": [
+        {
+          "pass": 1,
+          "pages": 6,
+          "rows": 5607,
+          "ordered_source_keys_sha256": "f53494d8f11571cc1dfe067c6d621a11bdfdd40116f2ae938f0ded7b1749e516",
+          "ordered_full_record_hashes_sha256": "e334100c9fea366d94370c2c744eeaca2e4fe952365af5b7e4f980b9ed217a73",
+          "metadata_matches": true,
+          "unique_keys": 5607
+        },
+        {
+          "pass": 2,
+          "pages": 6,
+          "rows": 5607,
+          "ordered_source_keys_sha256": "f53494d8f11571cc1dfe067c6d621a11bdfdd40116f2ae938f0ded7b1749e516",
+          "ordered_full_record_hashes_sha256": "e334100c9fea366d94370c2c744eeaca2e4fe952365af5b7e4f980b9ed217a73",
+          "metadata_matches": true,
+          "unique_keys": 5607
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "CER Major Canadian Natural Gas and Oil Pipeline Tolls — Foothills",
+      "dataset_id": "89c70c81-8d35-470c-b949-8883970677af",
+      "entity_count": 26348,
+      "logical_sha256": "1e27f7c35a8f049abd82d62f7ac8dc7906d2e0313aded229a1831f4e409323d5",
+      "source_url": "https://open.canada.ca/data/en/dataset/e00172b8-35c2-4651-a8c5-13ab30bd7236",
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - Canada; attribute Canada Energy Regulator and identify the source dataset.; source: Canada Energy Regulator",
+      "data_as_of": "2026-01-12",
+      "readbacks": [
+        {
+          "pass": 1,
+          "pages": 27,
+          "rows": 26348,
+          "ordered_source_keys_sha256": "73184fecfcf0e51d3d37acaf8f1ca8b7d6490359f5d03701822e4481543ad706",
+          "ordered_full_record_hashes_sha256": "e8dcb347091de754b5d15d3bca5d09d16cfe6107e5d4f4ab38e0d5e89d22a5db",
+          "metadata_matches": true,
+          "unique_keys": 26348
+        },
+        {
+          "pass": 2,
+          "pages": 27,
+          "rows": 26348,
+          "ordered_source_keys_sha256": "73184fecfcf0e51d3d37acaf8f1ca8b7d6490359f5d03701822e4481543ad706",
+          "ordered_full_record_hashes_sha256": "e8dcb347091de754b5d15d3bca5d09d16cfe6107e5d4f4ab38e0d5e89d22a5db",
+          "metadata_matches": true,
+          "unique_keys": 26348
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "Statistics Canada Table 25-10-0086-01 — Monthly Canadian Natural Gas Supply and Disposition (core flow measures)",
+      "dataset_id": "459e3629-59c0-4838-b404-b3d5007bb41c",
+      "entity_count": 14448,
+      "logical_sha256": "d89129dcc43219a0d14a3998d0116350884040aebe9fbea21bb1987ec74453bd",
+      "source_url": "https://open.canada.ca/data/en/dataset/88ccb957-f9a5-4865-8d81-c07ecbd6d0be",
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - Canada; attribute Statistics Canada and identify Table 25-10-0086-01.; source: Statistics Canada",
+      "data_as_of": "2026-09-30",
+      "readbacks": [
+        {
+          "pass": 1,
+          "pages": 15,
+          "rows": 14448,
+          "ordered_source_keys_sha256": "786e7a3b6b437ec57ee9f3b59fd79c0427b3fca3c1ec1970b05f073d0445ce77",
+          "ordered_full_record_hashes_sha256": "2630fa2b89b7570c8b634f0f1ad249fa2b5e696d824336d2451e322f21210d80",
+          "metadata_matches": true,
+          "unique_keys": 14448
+        },
+        {
+          "pass": 2,
+          "pages": 15,
+          "rows": 14448,
+          "ordered_source_keys_sha256": "786e7a3b6b437ec57ee9f3b59fd79c0427b3fca3c1ec1970b05f073d0445ce77",
+          "ordered_full_record_hashes_sha256": "2630fa2b89b7570c8b634f0f1ad249fa2b5e696d824336d2451e322f21210d80",
+          "metadata_matches": true,
+          "unique_keys": 14448
+        }
+      ],
+      "status": "pass"
+    }
+  ],
+  "status": "pass"
+}

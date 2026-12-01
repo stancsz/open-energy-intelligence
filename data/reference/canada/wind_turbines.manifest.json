@@ -1,0 +1,425 @@
+{
+  "family": "canada_wind",
+  "dataset": "Canadian Wind Turbine Database",
+  "publisher": "Natural Resources Canada",
+  "license": "Open Government Licence - Canada",
+  "license_url": "https://open.canada.ca/en/open-government-licence-canada",
+  "attribution": "Natural Resources Canada, Canadian Wind Turbine Database.",
+  "catalog_record": "https://open.canada.ca/data/en/dataset/79fdad93-9025-49ad-ba16-c26d718cc070",
+  "catalog_modified": "2026-04-24T13:00:54.516898",
+  "catalog_resource_url": "https://maps-cartes.services.geo.ca/server_serveur/rest/services/NRCan/wind_turbine_database2_en/MapServer",
+  "source_url": "https://maps-cartes.services.geo.ca/server_serveur/rest/services/NRCan/wind_turbine_database2_en/MapServer",
+  "source_cache_file": "data/reference/downloads/nrcan_canadian_wind_turbine_database_response.json",
+  "source_sha256": "3ad04ab5cfc66ebd6d94a0bf7eeb3cc1c6cc4fed47ad8c52d34388822954fc9e",
+  "source_bytes": 4592710,
+  "source_vintage_note": "The catalog entry was modified 2026-04-24 and reports the Wild Rose 2 commissioning date as 2025-09-16.",
+  "source_layers": [
+    {
+      "layer_id": 0,
+      "province_or_territory": "Alberta",
+      "record_count": 1778,
+      "last_edit_date_epoch_ms": null,
+      "native_spatial_reference": {
+        "wkid": 3978,
+        "latestWkid": 3978
+      },
+      "fields": [
+        "Commissioning",
+        "Hub_Height_m",
+        "Latitude",
+        "Longitude",
+        "Manufacturer",
+        "Model",
+        "Notes",
+        "Number_of_Turbines_in_Project",
+        "OBJECTID",
+        "Project_Name",
+        "Province_Territory",
+        "Rotor_Diameter_m",
+        "Total_Project_Capacity_MW",
+        "Turbine_Identifier",
+        "Turbine_Number",
+        "Turbine_Rated_Capacity_kW"
+      ]
+    },
+    {
+      "layer_id": 1,
+      "province_or_territory": "British Columbia",
+      "record_count": 300,
+      "last_edit_date_epoch_ms": null,
+      "native_spatial_reference": {
+        "wkid": 3978,
+        "latestWkid": 3978
+      },
+      "fields": [
+        "Commissioning",
+        "Hub_Height_m",
+        "Latitude",
+        "Longitude",
+        "Manufacturer",
+        "Model",
+        "Notes",
+        "Number_of_Turbines_in_Project",
+        "OBJECTID",
+        "Project_Name",
+        "Province_Territory",
+        "Rotor_Diameter_m",
+        "Total_Project_Capacity_MW",
+        "Turbine_Identifier",
+        "Turbine_Number",
+        "Turbine_Rated_Capacity_kW"
+      ]
+    },
+    {
+      "layer_id": 2,
+      "province_or_territory": "Manitoba",
+      "record_count": 133,
+      "last_edit_date_epoch_ms": null,
+      "native_spatial_reference": {
+        "wkid": 3978,
+        "latestWkid": 3978
+      },
+      "fields": [
+        "Commissioning",
+        "Hub_Height_m",
+        "Latitude",
+        "Longitude",
+        "Manufacturer",
+        "Model",
+        "Notes",
+        "Number_of_Turbines_in_Project",
+        "OBJECTID",
+        "Project_Name",
+        "Province_Territory",
+        "Rotor_Diameter_m",
+        "Total_Project_Capacity_MW",
+        "Turbine_Identifier",
+        "Turbine_Number",
+        "Turbine_Rated_Capacity_kW"
+      ]
+    },
+    {
+      "layer_id": 3,
+      "province_or_territory": "New Brunswick",
+      "record_count": 146,
+      "last_edit_date_epoch_ms": null,
+      "native_spatial_reference": {
+        "wkid": 3978,
+        "latestWkid": 3978
+      },
+      "fields": [
+        "Commissioning",
+        "Hub_Height_m",
+        "Latitude",
+        "Longitude",
+        "Manufacturer",
+        "Model",
+        "Notes",
+        "Number_of_Turbines_in_Project",
+        "OBJECTID",
+        "Project_Name",
+        "Province_Territory",
+        "Rotor_Diameter_m",
+        "Total_Project_Capacity_MW",
+        "Turbine_Identifier",
+        "Turbine_Number",
+        "Turbine_Rated_Capacity_kW"
+      ]
+    },
+    {
+      "layer_id": 4,
+      "province_or_territory": "Newfoundland and Labrador",
+      "record_count": 27,
+      "last_edit_date_epoch_ms": null,
+      "native_spatial_reference": {
+        "wkid": 3978,
+        "latestWkid": 3978
+      },
+      "fields": [
+        "Commissioning",
+        "Hub_Height_m",
+        "Latitude",
+        "Longitude",
+        "Manufacturer",
+        "Model",
+        "Notes",
+        "Number_of_Turbines_in_Project",
+        "OBJECTID",
+        "Project_Name",
+        "Province_Territory",
+        "Rotor_Diameter_m",
+        "Total_Project_Capacity_MW",
+        "Turbine_Identifier",
+        "Turbine_Number",
+        "Turbine_Rated_Capacity_kW"
+      ]
+    },
+    {
+      "layer_id": 5,
+      "province_or_territory": "Northwest Territories",
+      "record_count": 5,
+      "last_edit_date_epoch_ms": null,
+      "native_spatial_reference": {
+        "wkid": 3978,
+        "latestWkid": 3978
+      },
+      "fields": [
+        "Commissioning",
+        "Hub_Height_m",
+        "Latitude",
+        "Longitude",
+        "Manufacturer",
+        "Model",
+        "Notes",
+        "Number_of_Turbines_in_Project",
+        "OBJECTID",
+        "Project_Name",
+        "Province_Territory",
+        "Rotor_Diameter_m",
+        "Total_Project_Capacity_MW",
+        "Turbine_Identifier",
+        "Turbine_Number",
+        "Turbine_Rated_Capacity_kW"
+      ]
+    },
+    {
+      "layer_id": 6,
+      "province_or_territory": "Nova Scotia",
+      "record_count": 347,
+      "last_edit_date_epoch_ms": null,
+      "native_spatial_reference": {
+        "wkid": 3978,
+        "latestWkid": 3978
+      },
+      "fields": [
+        "Commissioning",
+        "Hub_Height_m",
+        "Latitude",
+        "Longitude",
+        "Manufacturer",
+        "Model",
+        "Notes",
+        "Number_of_Turbines_in_Project",
+        "OBJECTID",
+        "Project_Name",
+        "Province_Territory",
+        "Rotor_Diameter_m",
+        "Total_Project_Capacity_MW",
+        "Turbine_Identifier",
+        "Turbine_Number",
+        "Turbine_Rated_Capacity_kW"
+      ]
+    },
+    {
+      "layer_id": 7,
+      "province_or_territory": "Ontario",
+      "record_count": 2712,
+      "last_edit_date_epoch_ms": null,
+      "native_spatial_reference": {
+        "wkid": 3978,
+        "latestWkid": 3978
+      },
+      "fields": [
+        "Commissioning",
+        "Hub_Height_m",
+        "Latitude",
+        "Longitude",
+        "Manufacturer",
+        "Model",
+        "Notes",
+        "Number_of_Turbines_in_Project",
+        "OBJECTID",
+        "Project_Name",
+        "Province_Territory",
+        "Rotor_Diameter_m",
+        "Total_Project_Capacity_MW",
+        "Turbine_Identifier",
+        "Turbine_Number",
+        "Turbine_Rated_Capacity_kW"
+      ]
+    },
+    {
+      "layer_id": 8,
+      "province_or_territory": "Prince Edward Island",
+      "record_count": 104,
+      "last_edit_date_epoch_ms": null,
+      "native_spatial_reference": {
+        "wkid": 3978,
+        "latestWkid": 3978
+      },
+      "fields": [
+        "Commissioning",
+        "Hub_Height_m",
+        "Latitude",
+        "Longitude",
+        "Manufacturer",
+        "Model",
+        "Notes",
+        "Number_of_Turbines_in_Project",
+        "OBJECTID",
+        "Project_Name",
+        "Province_Territory",
+        "Rotor_Diameter_m",
+        "Total_Project_Capacity_MW",
+        "Turbine_Identifier",
+        "Turbine_Number",
+        "Turbine_Rated_Capacity_kW"
+      ]
+    },
+    {
+      "layer_id": 9,
+      "province_or_territory": "Quebec",
+      "record_count": 2005,
+      "last_edit_date_epoch_ms": null,
+      "native_spatial_reference": {
+        "wkid": 3978,
+        "latestWkid": 3978
+      },
+      "fields": [
+        "Commissioning",
+        "Hub_Height_m",
+        "Latitude",
+        "Longitude",
+        "Manufacturer",
+        "Model",
+        "Notes",
+        "Number_of_Turbines_in_Project",
+        "OBJECTID",
+        "Project_Name",
+        "Province_Territory",
+        "Rotor_Diameter_m",
+        "Total_Project_Capacity_MW",
+        "Turbine_Identifier",
+        "Turbine_Number",
+        "Turbine_Rated_Capacity_kW"
+      ]
+    },
+    {
+      "layer_id": 10,
+      "province_or_territory": "Saskatchewan",
+      "record_count": 277,
+      "last_edit_date_epoch_ms": null,
+      "native_spatial_reference": {
+        "wkid": 3978,
+        "latestWkid": 3978
+      },
+      "fields": [
+        "Commissioning",
+        "Hub_Height_m",
+        "Latitude",
+        "Longitude",
+        "Manufacturer",
+        "Model",
+        "Notes",
+        "Number_of_Turbines_in_Project",
+        "OBJECTID",
+        "Project_Name",
+        "Province_Territory",
+        "Rotor_Diameter_m",
+        "Total_Project_Capacity_MW",
+        "Turbine_Identifier",
+        "Turbine_Number",
+        "Turbine_Rated_Capacity_kW"
+      ]
+    },
+    {
+      "layer_id": 11,
+      "province_or_territory": "Yukon",
+      "record_count": 7,
+      "last_edit_date_epoch_ms": null,
+      "native_spatial_reference": {
+        "wkid": 3978,
+        "latestWkid": 3978
+      },
+      "fields": [
+        "Commissioning",
+        "Hub_Height_m",
+        "Latitude",
+        "Longitude",
+        "Manufacturer",
+        "Model",
+        "Notes",
+        "Number_of_Turbines_in_Project",
+        "OBJECTID",
+        "Project_Name",
+        "Province_Territory",
+        "Rotor_Diameter_m",
+        "Total_Project_Capacity_MW",
+        "Turbine_Identifier",
+        "Turbine_Number",
+        "Turbine_Rated_Capacity_kW"
+      ]
+    }
+  ],
+  "source_row_count": 7841,
+  "record_count": 7841,
+  "source_fields": [
+    "Commissioning",
+    "Hub_Height_m",
+    "Latitude",
+    "Longitude",
+    "Manufacturer",
+    "Model",
+    "Notes",
+    "Number_of_Turbines_in_Project",
+    "OBJECTID",
+    "Project_Name",
+    "Province_Territory",
+    "Rotor_Diameter_m",
+    "Total_Project_Capacity_MW",
+    "Turbine_Identifier",
+    "Turbine_Number",
+    "Turbine_Rated_Capacity_kW"
+  ],
+  "fields": [
+    "Commissioning",
+    "Hub_Height_m",
+    "Latitude",
+    "Longitude",
+    "Manufacturer",
+    "Model",
+    "Notes",
+    "Number_of_Turbines_in_Project",
+    "OBJECTID",
+    "Project_Name",
+    "Province_Territory",
+    "Rotor_Diameter_m",
+    "Total_Project_Capacity_MW",
+    "Turbine_Identifier",
+    "Turbine_Number",
+    "Turbine_Rated_Capacity_kW",
+    "source_key"
+  ],
+  "key_fields": [
+    "Province_Territory",
+    "OBJECTID"
+  ],
+  "derived_source_key": {
+    "field": "source_key",
+    "configured_key_fields": [
+      "Province_Territory",
+      "OBJECTID"
+    ],
+    "fallback_rows_without_complete_key_fields": 0,
+    "duplicate_key_groups": 0,
+    "rows_with_duplicate_configured_key": 0,
+    "method": "published composite key fields; duplicate composites append a SHA-256 row digest; exact repeated rows append a 1-based occurrence ordinal"
+  },
+  "registry_import": {
+    "entity_type": "wind_turbine",
+    "source_key_field": "source_key",
+    "name_field": "Turbine_Identifier",
+    "status": "artifact-only; database import has not been run"
+  },
+  "coordinate_system": "EPSG:4326 requested with outSR=4326; all returned point coordinates were range-checked.",
+  "workflow_mapping": "Installed wind-asset reference for Canadian renewable project and site-screen review; source IDs remain within this source and are not developer numbering.",
+  "limitations": [
+    "Contains installed turbines only; it is not a proposed-project, interconnection-queue, wind-resource, or land-control dataset.",
+    "NRCan notes that its turbine numbering is not intended to match developer asset numbering.",
+    "Project-level capacity is sourced from public information and can differ from the sum of turbine ratings because of derating and other factors."
+  ],
+  "output_file": "canada/wind_turbines.geojson",
+  "output_bytes": 4587853,
+  "output_sha256": "bbef459f0b30fbaa3e14d2453751fbe9f5f63c2a4efae96570d00fe6d840ccf2",
+  "retrieved_at_utc": "2026-11-30T01:21:37+00:00"
+}

@@ -1,0 +1,129 @@
+{
+  "family": "alberta_agreements",
+  "dataset": "Petroleum and Natural Gas Agreement",
+  "publisher": "Alberta Energy and Minerals, Government of Alberta",
+  "license": "Open Government Licence - Alberta",
+  "license_url": "https://open.alberta.ca/licence",
+  "attribution": "Contains information licensed under the Open Government Licence - Alberta.",
+  "catalog_record": "https://open.canada.ca/data/en/dataset/0cd8aae3-f499-4227-90bb-a26fe377ea88",
+  "catalog_modified": "2026-03-04T16:11:11.413946",
+  "catalog_resource_url": null,
+  "source_url": "https://geospatial.alberta.ca/titan/rest/services/energy/mineral_agreement/MapServer/8",
+  "source_query": {
+    "where": "1=1",
+    "geometry": "-116.66,54.32,-116.42,54.5",
+    "geometryType": "esriGeometryEnvelope",
+    "inSR": "4326",
+    "spatialRel": "esriSpatialRelIntersects",
+    "outFields": "*",
+    "outSR": "4326",
+    "returnGeometry": "true",
+    "orderByFields": "OBJECTID ASC",
+    "resultRecordCount": "2000",
+    "f": "geojson"
+  },
+  "source_cache_file": "data/reference/downloads/petroleum_natural_gas_agreements_fox_creek_sample.geojson",
+  "source_sha256": "cb1829afef610de482006114a001f889cf335d490cf9548887fd22bd198e24d4",
+  "source_bytes": 365505,
+  "service_metadata": {
+    "name": "Petroleum and Natural Gas Agreement",
+    "geometry_type": "esriGeometryPolygon",
+    "native_spatial_reference": {
+      "wkt2": "PROJCRS[\"NAD_1983_10TM\",BASEGEOGCRS[\"GCS_North_American_1983\",DATUM[\"D_North_American_1983\",ELLIPSOID[\"GRS_1980\",6378137.0,298.257222101,LENGTHUNIT[\"Meter\",1.0]]],PRIMEM[\"Greenwich\",0.0,ANGLEUNIT[\"Degree\",0.0174532925199433]],CS[ellipsoidal,2],ANGLEUNIT[\"Degree\",0.0174532925199433]],CONVERSION[\"Transverse_Mercator\",METHOD[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",500000.0,LENGTHUNIT[\"Meter\",1.0]],PARAMETER[\"False_Northing\",0.0,LENGTHUNIT[\"Meter\",1.0]],PARAMETER[\"Central_Meridian\",-115.0,ANGLEUNIT[\"Degree\",0.0174532925199433]],PARAMETER[\"Scale_Factor\",0.9992,SCALEUNIT[\"Unity\",1.0]],PARAMETER[\"Latitude_Of_Origin\",0.0,ANGLEUNIT[\"Degree\",0.0174532925199433]]],CS[Cartesian,2],AXIS[\"Easting (X)\",east,ORDER[1]],AXIS[\"Northing (Y)\",north,ORDER[2]],LENGTHUNIT[\"Meter\",1.0]]",
+      "wkt": "PROJCS[\"NAD_1983_10TM\",GEOGCS[\"GCS_North_American_1983\",DATUM[\"D_North_American_1983\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",500000.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-115.0],PARAMETER[\"Scale_Factor\",0.9992],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]]",
+      "xyTolerance": 0.001,
+      "zTolerance": 0.001,
+      "mTolerance": 0.001,
+      "falseX": -5118700,
+      "falseY": -9994100,
+      "xyUnits": 10000,
+      "falseZ": -100000,
+      "zUnits": 10000,
+      "falseM": -100000,
+      "mUnits": 10000
+    },
+    "last_edit_date_epoch_ms": null,
+    "fields": [
+      "OBJECTID",
+      "BusinessKey",
+      "AgreementType",
+      "AgreementNumber",
+      "TractIdentifier",
+      "MineralType",
+      "AgreementGroup",
+      "Status",
+      "LicenceVintage",
+      "DesRepName",
+      "PartyName",
+      "Zone",
+      "OriginalArea",
+      "AgreementArea",
+      "TermDate",
+      "ContinuationDate",
+      "CurrentExpiryText",
+      "SHAPE",
+      "SHAPE.STArea()",
+      "SHAPE.STLength()"
+    ]
+  },
+  "query_bbox_wgs84": [
+    -116.66,
+    54.32,
+    -116.42,
+    54.5
+  ],
+  "coordinate_system": "EPSG:4326 requested with outSR=4326; all returned coordinates were range-checked.",
+  "record_count": 163,
+  "key_fields": [
+    "OBJECTID"
+  ],
+  "derived_source_key": {
+    "field": "source_key",
+    "configured_key_fields": [
+      "OBJECTID"
+    ],
+    "fallback_rows_without_complete_key_fields": 0,
+    "duplicate_key_groups": 0,
+    "rows_with_duplicate_configured_key": 0,
+    "method": "published key fields are ordered as listed in key_fields; short composites remain readable, longer composites use a 64-bit SHA-256 key; duplicate composites append a row digest, and exact repeated rows append a 1-based occurrence ordinal"
+  },
+  "registry_import": {
+    "entity_type": "petroleum_agreement_feature",
+    "source_key_field": "source_key",
+    "name_field": "BusinessKey",
+    "status": "artifact-only; database import has not been run"
+  },
+  "fields": [
+    "OBJECTID",
+    "BusinessKey",
+    "AgreementType",
+    "AgreementNumber",
+    "TractIdentifier",
+    "MineralType",
+    "AgreementGroup",
+    "Status",
+    "LicenceVintage",
+    "DesRepName",
+    "PartyName",
+    "Zone",
+    "OriginalArea",
+    "AgreementArea",
+    "TermDate",
+    "ContinuationDate",
+    "CurrentExpiryText",
+    "SHAPE",
+    "SHAPE.STArea()",
+    "SHAPE.STLength()",
+    "source_key"
+  ],
+  "workflow_mapping": "Bounded Crown agreement geometry and status context for land-portfolio-screen follow-up; BusinessKey can group related geometries but is not unique within this sample.",
+  "limitations": [
+    "Fox Creek-area bounding-box sample only, not the provincial agreement inventory.",
+    "The layer includes applications and different agreement types; geometry and status are not a title opinion or surface-rights record.",
+    "BusinessKey repeats across multiple geometry features; OBJECTID is the snapshot-unique feature key."
+  ],
+  "output_file": "canada/alberta/petroleum_natural_gas_agreements_fox_creek_sample.geojson",
+  "output_bytes": 365505,
+  "output_sha256": "cb1829afef610de482006114a001f889cf335d490cf9548887fd22bd198e24d4",
+  "retrieved_at_utc": "2026-11-30T01:24:53+00:00"
+}
