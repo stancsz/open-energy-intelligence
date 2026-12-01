@@ -1,0 +1,78 @@
+{
+  "family": "alberta_oil_production",
+  "dataset": "Oil production by municipality",
+  "publisher": "Government of Alberta",
+  "license": "Open Government Licence - Alberta",
+  "license_url": "https://open.alberta.ca/licence",
+  "attribution": "Government of Alberta, Oil production by municipality.",
+  "catalog_record": "https://open.canada.ca/data/en/dataset/12f0f376-4289-4d4e-b30a-f48a91927128",
+  "catalog_modified": "2026-04-17T14:36:51.773560",
+  "source_url": "https://regionaldashboard.alberta.ca/export/opendata/Oil%20Production/csvs",
+  "source_cache_file": "data/reference/downloads/alberta_oil_production_by_municipality.csv",
+  "source_sha256": "268a0cb109a75cd2b033ca7bd7b1a7c7d0c1d7f0c0ab2fc339e125bc11d1fddb",
+  "source_bytes": 109030,
+  "source_last_modified": null,
+  "source_vintage_note": "Raw source bytes are preserved in the Git-ignored downloads cache; the tracked table preserves source rows and fields, is encoded as UTF-8, and adds a derived source_key column for Data Registry import.",
+  "scope": "Full annual table of conventional and non-conventional oil production by Alberta municipal district.",
+  "workflow_mapping": "Regional activity context for production-history backtests, area screening, and supply scenarios; not a well-level forecast target.",
+  "key_fields": [
+    "CSDUID",
+    "Period",
+    "IndicatorSummaryDescription",
+    "UnitOfMeasure"
+  ],
+  "derived_source_key": {
+    "field": "source_key",
+    "configured_key_fields": [
+      "CSDUID",
+      "Period",
+      "IndicatorSummaryDescription",
+      "UnitOfMeasure"
+    ],
+    "fallback_rows_without_complete_key_fields": 0,
+    "duplicate_key_groups": 0,
+    "rows_with_duplicate_configured_key": 0,
+    "method": "published composite key fields; duplicate composites append a SHA-256 row digest; exact repeated rows append a 1-based occurrence ordinal"
+  },
+  "registry_import": {
+    "entity_type": "municipal_oil_production_observation",
+    "source_key_field": "source_key",
+    "name_field": "CSD",
+    "status": "artifact-only; database import has not been run"
+  },
+  "fields": [
+    "CSDUID",
+    "CSD",
+    "Period",
+    "IndicatorSummaryDescription",
+    "UnitOfMeasure",
+    "OriginalValue",
+    "source_key"
+  ],
+  "csv_validation": {
+    "source_fields": [
+      "CSDUID",
+      "CSD",
+      "Period",
+      "IndicatorSummaryDescription",
+      "UnitOfMeasure",
+      "OriginalValue"
+    ],
+    "encoding_used_for_validation": "utf-8-sig",
+    "empty_unnamed_source_columns_removed": [],
+    "nonempty_unnamed_source_columns_renamed": [],
+    "applied_to_tracked_output": false,
+    "derived_source_key_added": true,
+    "tracked_output_encoding": "UTF-8"
+  },
+  "record_count": 1744,
+  "limitations": [
+    "Municipal annual aggregates, not well-, lease-, or operator-level production.",
+    "The portal record reports temporal coverage through 2021 while the linked current CSV includes later periods; use the extracted Period range as the data vintage and check source metadata before refresh."
+  ],
+  "output_file": "canada/alberta/oil_production_by_municipality.csv",
+  "output_bytes": 164848,
+  "output_sha256": "15b62fc4b5c6fbbb1e40262d98e7ab4a9702ca37dd279ef5924d757fd4735f70",
+  "retrieved_at_utc": "2026-11-30T01:21:38+00:00",
+  "source_row_count": 1744
+}

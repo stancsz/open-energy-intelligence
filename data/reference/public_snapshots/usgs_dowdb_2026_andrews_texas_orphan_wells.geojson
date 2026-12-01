@@ -1,0 +1,1004 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "1116876",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.67618,
+          32.349503
+        ]
+      },
+      "properties": {
+        "record_key": 1116876,
+        "primary_identifier_type": "API",
+        "primary_identifier": "42003001400000",
+        "secondary_identifier": null,
+        "state": "Texas",
+        "county": "Andrews",
+        "well_name": "THE UNIVERSITY OF TEXAS",
+        "well_number": "11",
+        "type": null,
+        "status": "Orphan Delinquent P-5 > 12 months",
+        "latitude": 32.349503,
+        "longitude": -102.67618,
+        "source": "Texas Railroad Commission",
+        "data_file_date": "2025-06-01",
+        "surface_owner_fed_dept": "undetermined",
+        "surface_fed_agency": null,
+        "subsurface_owner_fed": null,
+        "subsurface_fed_rights": null,
+        "source_key": "1116876",
+        "record_type": "documented_orphan_well",
+        "name": "THE UNIVERSITY OF TEXAS",
+        "location_datum": "EPSG:4326",
+        "location_reliability": "USGS-reported or converted; accuracy not independently verified",
+        "location_granularity": "record_point"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "1116880",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.64664,
+          32.34142
+        ]
+      },
+      "properties": {
+        "record_key": 1116880,
+        "primary_identifier_type": "API",
+        "primary_identifier": "42003011960000",
+        "secondary_identifier": null,
+        "state": "Texas",
+        "county": "Andrews",
+        "well_name": "UNIVERSITY",
+        "well_number": "8",
+        "type": null,
+        "status": "Orphan Delinquent P-5 > 12 months",
+        "latitude": 32.34142,
+        "longitude": -102.64664,
+        "source": "Texas Railroad Commission",
+        "data_file_date": "2025-06-01",
+        "surface_owner_fed_dept": "undetermined",
+        "surface_fed_agency": null,
+        "subsurface_owner_fed": null,
+        "subsurface_fed_rights": null,
+        "source_key": "1116880",
+        "record_type": "documented_orphan_well",
+        "name": "UNIVERSITY",
+        "location_datum": "EPSG:4326",
+        "location_reliability": "USGS-reported or converted; accuracy not independently verified",
+        "location_granularity": "record_point"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "1116881",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.65474,
+          32.339573
+        ]
+      },
+      "properties": {
+        "record_key": 1116881,
+        "primary_identifier_type": "API",
+        "primary_identifier": "42003011980000",
+        "secondary_identifier": null,
+        "state": "Texas",
+        "county": "Andrews",
+        "well_name": "UNIVERSITY",
+        "well_number": "9",
+        "type": null,
+        "status": "Orphan Delinquent P-5 > 12 months",
+        "latitude": 32.339573,
+        "longitude": -102.65474,
+        "source": "Texas Railroad Commission",
+        "data_file_date": "2025-06-01",
+        "surface_owner_fed_dept": "undetermined",
+        "surface_fed_agency": null,
+        "subsurface_owner_fed": null,
+        "subsurface_fed_rights": null,
+        "source_key": "1116881",
+        "record_type": "documented_orphan_well",
+        "name": "UNIVERSITY",
+        "location_datum": "EPSG:4326",
+        "location_reliability": "USGS-reported or converted; accuracy not independently verified",
+        "location_granularity": "record_point"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "1116882",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.66571,
+          32.344463
+        ]
+      },
+      "properties": {
+        "record_key": 1116882,
+        "primary_identifier_type": "API",
+        "primary_identifier": "42003011990000",
+        "secondary_identifier": null,
+        "state": "Texas",
+        "county": "Andrews",
+        "well_name": "UNIVERSITY",
+        "well_number": "10",
+        "type": null,
+        "status": "Orphan Delinquent P-5 > 12 months",
+        "latitude": 32.344463,
+        "longitude": -102.66571,
+        "source": "Texas Railroad Commission",
+        "data_file_date": "2025-06-01",
+        "surface_owner_fed_dept": "undetermined",
+        "surface_fed_agency": null,
+        "subsurface_owner_fed": null,
+        "subsurface_fed_rights": null,
+        "source_key": "1116882",
+        "record_type": "documented_orphan_well",
+        "name": "UNIVERSITY",
+        "location_datum": "EPSG:4326",
+        "location_reliability": "USGS-reported or converted; accuracy not independently verified",
+        "location_granularity": "record_point"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "1116908",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.67677,
+          32.359364
+        ]
+      },
+      "properties": {
+        "record_key": 1116908,
+        "primary_identifier_type": "API",
+        "primary_identifier": "42003362090000",
+        "secondary_identifier": null,
+        "state": "Texas",
+        "county": "Andrews",
+        "well_name": "UNIVERSITY 10-14",
+        "well_number": "3",
+        "type": null,
+        "status": "Orphan Delinquent P-5 > 12 months",
+        "latitude": 32.359364,
+        "longitude": -102.67677,
+        "source": "Texas Railroad Commission",
+        "data_file_date": "2025-06-01",
+        "surface_owner_fed_dept": "undetermined",
+        "surface_fed_agency": null,
+        "subsurface_owner_fed": null,
+        "subsurface_fed_rights": null,
+        "source_key": "1116908",
+        "record_type": "documented_orphan_well",
+        "name": "UNIVERSITY 10-14",
+        "location_datum": "EPSG:4326",
+        "location_reliability": "USGS-reported or converted; accuracy not independently verified",
+        "location_granularity": "record_point"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "1116914",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.688385,
+          32.35195
+        ]
+      },
+      "properties": {
+        "record_key": 1116914,
+        "primary_identifier_type": "API",
+        "primary_identifier": "42003374930000",
+        "secondary_identifier": null,
+        "state": "Texas",
+        "county": "Andrews",
+        "well_name": "UNIVERSITY 13-14",
+        "well_number": "2",
+        "type": null,
+        "status": "Orphan Delinquent P-5 > 12 months",
+        "latitude": 32.35195,
+        "longitude": -102.688385,
+        "source": "Texas Railroad Commission",
+        "data_file_date": "2025-06-01",
+        "surface_owner_fed_dept": "undetermined",
+        "surface_fed_agency": null,
+        "subsurface_owner_fed": null,
+        "subsurface_fed_rights": null,
+        "source_key": "1116914",
+        "record_type": "documented_orphan_well",
+        "name": "UNIVERSITY 13-14",
+        "location_datum": "EPSG:4326",
+        "location_reliability": "USGS-reported or converted; accuracy not independently verified",
+        "location_granularity": "record_point"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "1116915",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.68503,
+          32.35706
+        ]
+      },
+      "properties": {
+        "record_key": 1116915,
+        "primary_identifier_type": "API",
+        "primary_identifier": "42003374940000",
+        "secondary_identifier": null,
+        "state": "Texas",
+        "county": "Andrews",
+        "well_name": "UNIVERSITY 13-14",
+        "well_number": "1",
+        "type": null,
+        "status": "Orphan Delinquent P-5 > 12 months",
+        "latitude": 32.35706,
+        "longitude": -102.68503,
+        "source": "Texas Railroad Commission",
+        "data_file_date": "2025-06-01",
+        "surface_owner_fed_dept": "undetermined",
+        "surface_fed_agency": null,
+        "subsurface_owner_fed": null,
+        "subsurface_fed_rights": null,
+        "source_key": "1116915",
+        "record_type": "documented_orphan_well",
+        "name": "UNIVERSITY 13-14",
+        "location_datum": "EPSG:4326",
+        "location_reliability": "USGS-reported or converted; accuracy not independently verified",
+        "location_granularity": "record_point"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "1116916",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.66125,
+          32.35086
+        ]
+      },
+      "properties": {
+        "record_key": 1116916,
+        "primary_identifier_type": "API",
+        "primary_identifier": "42003374950000",
+        "secondary_identifier": null,
+        "state": "Texas",
+        "county": "Andrews",
+        "well_name": "UNIVERSITY 9-14 SW",
+        "well_number": "2",
+        "type": null,
+        "status": "Orphan Delinquent P-5 > 12 months",
+        "latitude": 32.35086,
+        "longitude": -102.66125,
+        "source": "Texas Railroad Commission",
+        "data_file_date": "2025-06-01",
+        "surface_owner_fed_dept": "undetermined",
+        "surface_fed_agency": null,
+        "subsurface_owner_fed": null,
+        "subsurface_fed_rights": null,
+        "source_key": "1116916",
+        "record_type": "documented_orphan_well",
+        "name": "UNIVERSITY 9-14 SW",
+        "location_datum": "EPSG:4326",
+        "location_reliability": "USGS-reported or converted; accuracy not independently verified",
+        "location_granularity": "record_point"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "1116917",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.65789,
+          32.35597
+        ]
+      },
+      "properties": {
+        "record_key": 1116917,
+        "primary_identifier_type": "API",
+        "primary_identifier": "42003374960000",
+        "secondary_identifier": null,
+        "state": "Texas",
+        "county": "Andrews",
+        "well_name": "UNIVERSITY 9-14 SW",
+        "well_number": "1",
+        "type": null,
+        "status": "Orphan Delinquent P-5 > 12 months",
+        "latitude": 32.35597,
+        "longitude": -102.65789,
+        "source": "Texas Railroad Commission",
+        "data_file_date": "2025-06-01",
+        "surface_owner_fed_dept": "undetermined",
+        "surface_fed_agency": null,
+        "subsurface_owner_fed": null,
+        "subsurface_fed_rights": null,
+        "source_key": "1116917",
+        "record_type": "documented_orphan_well",
+        "name": "UNIVERSITY 9-14 SW",
+        "location_datum": "EPSG:4326",
+        "location_reliability": "USGS-reported or converted; accuracy not independently verified",
+        "location_granularity": "record_point"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "1116918",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.67656,
+          32.370106
+        ]
+      },
+      "properties": {
+        "record_key": 1116918,
+        "primary_identifier_type": "API",
+        "primary_identifier": "42003374990000",
+        "secondary_identifier": null,
+        "state": "Texas",
+        "county": "Andrews",
+        "well_name": "UNIVERSITY 3-14 NE",
+        "well_number": "2",
+        "type": null,
+        "status": "Orphan Delinquent P-5 > 12 months",
+        "latitude": 32.370106,
+        "longitude": -102.67656,
+        "source": "Texas Railroad Commission",
+        "data_file_date": "2025-06-01",
+        "surface_owner_fed_dept": "undetermined",
+        "surface_fed_agency": null,
+        "subsurface_owner_fed": null,
+        "subsurface_fed_rights": null,
+        "source_key": "1116918",
+        "record_type": "documented_orphan_well",
+        "name": "UNIVERSITY 3-14 NE",
+        "location_datum": "EPSG:4326",
+        "location_reliability": "USGS-reported or converted; accuracy not independently verified",
+        "location_granularity": "record_point"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "1116919",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.6732,
+          32.375214
+        ]
+      },
+      "properties": {
+        "record_key": 1116919,
+        "primary_identifier_type": "API",
+        "primary_identifier": "42003375000000",
+        "secondary_identifier": null,
+        "state": "Texas",
+        "county": "Andrews",
+        "well_name": "UNIVERSITY 3-14 NE",
+        "well_number": "1",
+        "type": null,
+        "status": "Orphan Delinquent P-5 > 12 months",
+        "latitude": 32.375214,
+        "longitude": -102.6732,
+        "source": "Texas Railroad Commission",
+        "data_file_date": "2025-06-01",
+        "surface_owner_fed_dept": "undetermined",
+        "surface_fed_agency": null,
+        "subsurface_owner_fed": null,
+        "subsurface_fed_rights": null,
+        "source_key": "1116919",
+        "record_type": "documented_orphan_well",
+        "name": "UNIVERSITY 3-14 NE",
+        "location_datum": "EPSG:4326",
+        "location_reliability": "USGS-reported or converted; accuracy not independently verified",
+        "location_granularity": "record_point"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "1116922",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.68249,
+          32.36091
+        ]
+      },
+      "properties": {
+        "record_key": 1116922,
+        "primary_identifier_type": "API",
+        "primary_identifier": "42003375130000",
+        "secondary_identifier": null,
+        "state": "Texas",
+        "county": "Andrews",
+        "well_name": "UNIVERSITY 3-14",
+        "well_number": "6",
+        "type": null,
+        "status": "Orphan Delinquent P-5 > 12 months",
+        "latitude": 32.36091,
+        "longitude": -102.68249,
+        "source": "Texas Railroad Commission",
+        "data_file_date": "2025-06-01",
+        "surface_owner_fed_dept": "undetermined",
+        "surface_fed_agency": null,
+        "subsurface_owner_fed": null,
+        "subsurface_fed_rights": null,
+        "source_key": "1116922",
+        "record_type": "documented_orphan_well",
+        "name": "UNIVERSITY 3-14",
+        "location_datum": "EPSG:4326",
+        "location_reliability": "USGS-reported or converted; accuracy not independently verified",
+        "location_granularity": "record_point"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "1116923",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.670815,
+          32.368004
+        ]
+      },
+      "properties": {
+        "record_key": 1116923,
+        "primary_identifier_type": "API",
+        "primary_identifier": "42003375140000",
+        "secondary_identifier": null,
+        "state": "Texas",
+        "county": "Andrews",
+        "well_name": "UNIVERSITY 3-14",
+        "well_number": "3",
+        "type": null,
+        "status": "Orphan Delinquent P-5 > 12 months",
+        "latitude": 32.368004,
+        "longitude": -102.670815,
+        "source": "Texas Railroad Commission",
+        "data_file_date": "2025-06-01",
+        "surface_owner_fed_dept": "undetermined",
+        "surface_fed_agency": null,
+        "subsurface_owner_fed": null,
+        "subsurface_fed_rights": null,
+        "source_key": "1116923",
+        "record_type": "documented_orphan_well",
+        "name": "UNIVERSITY 3-14",
+        "location_datum": "EPSG:4326",
+        "location_reliability": "USGS-reported or converted; accuracy not independently verified",
+        "location_granularity": "record_point"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "1116924",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.679085,
+          32.366028
+        ]
+      },
+      "properties": {
+        "record_key": 1116924,
+        "primary_identifier_type": "API",
+        "primary_identifier": "42003375160000",
+        "secondary_identifier": null,
+        "state": "Texas",
+        "county": "Andrews",
+        "well_name": "UNIVERSITY 3-14",
+        "well_number": "5",
+        "type": null,
+        "status": "Orphan Delinquent P-5 > 12 months",
+        "latitude": 32.366028,
+        "longitude": -102.679085,
+        "source": "Texas Railroad Commission",
+        "data_file_date": "2025-06-01",
+        "surface_owner_fed_dept": "undetermined",
+        "surface_fed_agency": null,
+        "subsurface_owner_fed": null,
+        "subsurface_fed_rights": null,
+        "source_key": "1116924",
+        "record_type": "documented_orphan_well",
+        "name": "UNIVERSITY 3-14",
+        "location_datum": "EPSG:4326",
+        "location_reliability": "USGS-reported or converted; accuracy not independently verified",
+        "location_granularity": "record_point"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "1116925",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.651924,
+          32.364998
+        ]
+      },
+      "properties": {
+        "record_key": 1116925,
+        "primary_identifier_type": "API",
+        "primary_identifier": "42003375190000",
+        "secondary_identifier": null,
+        "state": "Texas",
+        "county": "Andrews",
+        "well_name": "UNIVERSITY 9-14",
+        "well_number": "3",
+        "type": null,
+        "status": "Orphan Delinquent P-5 > 12 months",
+        "latitude": 32.364998,
+        "longitude": -102.651924,
+        "source": "Texas Railroad Commission",
+        "data_file_date": "2025-06-01",
+        "surface_owner_fed_dept": "undetermined",
+        "surface_fed_agency": null,
+        "subsurface_owner_fed": null,
+        "subsurface_fed_rights": null,
+        "source_key": "1116925",
+        "record_type": "documented_orphan_well",
+        "name": "UNIVERSITY 9-14",
+        "location_datum": "EPSG:4326",
+        "location_reliability": "USGS-reported or converted; accuracy not independently verified",
+        "location_granularity": "record_point"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "1116926",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.660255,
+          32.362995
+        ]
+      },
+      "properties": {
+        "record_key": 1116926,
+        "primary_identifier_type": "API",
+        "primary_identifier": "42003375200000",
+        "secondary_identifier": null,
+        "state": "Texas",
+        "county": "Andrews",
+        "well_name": "UNIVERSITY 9-14",
+        "well_number": "5",
+        "type": null,
+        "status": "Orphan Delinquent P-5 > 12 months",
+        "latitude": 32.362995,
+        "longitude": -102.660255,
+        "source": "Texas Railroad Commission",
+        "data_file_date": "2025-06-01",
+        "surface_owner_fed_dept": "undetermined",
+        "surface_fed_agency": null,
+        "subsurface_owner_fed": null,
+        "subsurface_fed_rights": null,
+        "source_key": "1116926",
+        "record_type": "documented_orphan_well",
+        "name": "UNIVERSITY 9-14",
+        "location_datum": "EPSG:4326",
+        "location_reliability": "USGS-reported or converted; accuracy not independently verified",
+        "location_granularity": "record_point"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "1116927",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.655556,
+          32.348988
+        ]
+      },
+      "properties": {
+        "record_key": 1116927,
+        "primary_identifier_type": "API",
+        "primary_identifier": "42003375260000",
+        "secondary_identifier": null,
+        "state": "Texas",
+        "county": "Andrews",
+        "well_name": "UNIVERSITY 8-14",
+        "well_number": "1",
+        "type": null,
+        "status": "Orphan Delinquent P-5 > 12 months",
+        "latitude": 32.348988,
+        "longitude": -102.655556,
+        "source": "Texas Railroad Commission",
+        "data_file_date": "2025-06-01",
+        "surface_owner_fed_dept": "undetermined",
+        "surface_fed_agency": null,
+        "subsurface_owner_fed": null,
+        "subsurface_fed_rights": null,
+        "source_key": "1116927",
+        "record_type": "documented_orphan_well",
+        "name": "UNIVERSITY 8-14",
+        "location_datum": "EPSG:4326",
+        "location_reliability": "USGS-reported or converted; accuracy not independently verified",
+        "location_granularity": "record_point"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "1116928",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.679016,
+          32.339005
+        ]
+      },
+      "properties": {
+        "record_key": 1116928,
+        "primary_identifier_type": "API",
+        "primary_identifier": "42003375280000",
+        "secondary_identifier": null,
+        "state": "Texas",
+        "county": "Andrews",
+        "well_name": "UNIVERSITY 12-14 NE",
+        "well_number": "4",
+        "type": null,
+        "status": "Orphan Delinquent P-5 > 12 months",
+        "latitude": 32.339005,
+        "longitude": -102.679016,
+        "source": "Texas Railroad Commission",
+        "data_file_date": "2025-06-01",
+        "surface_owner_fed_dept": "undetermined",
+        "surface_fed_agency": null,
+        "subsurface_owner_fed": null,
+        "subsurface_fed_rights": null,
+        "source_key": "1116928",
+        "record_type": "documented_orphan_well",
+        "name": "UNIVERSITY 12-14 NE",
+        "location_datum": "EPSG:4326",
+        "location_reliability": "USGS-reported or converted; accuracy not independently verified",
+        "location_granularity": "record_point"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "1116933",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.67419,
+          32.362896
+        ]
+      },
+      "properties": {
+        "record_key": 1116933,
+        "primary_identifier_type": "API",
+        "primary_identifier": "42003382910000",
+        "secondary_identifier": null,
+        "state": "Texas",
+        "county": "Andrews",
+        "well_name": "UNIVERSITY 3-14",
+        "well_number": "4",
+        "type": null,
+        "status": "Orphan Delinquent P-5 > 12 months",
+        "latitude": 32.362896,
+        "longitude": -102.67419,
+        "source": "Texas Railroad Commission",
+        "data_file_date": "2025-06-01",
+        "surface_owner_fed_dept": "undetermined",
+        "surface_fed_agency": null,
+        "subsurface_owner_fed": null,
+        "subsurface_fed_rights": null,
+        "source_key": "1116933",
+        "record_type": "documented_orphan_well",
+        "name": "UNIVERSITY 3-14",
+        "location_datum": "EPSG:4326",
+        "location_reliability": "USGS-reported or converted; accuracy not independently verified",
+        "location_granularity": "record_point"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "1116934",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.658936,
+          32.343876
+        ]
+      },
+      "properties": {
+        "record_key": 1116934,
+        "primary_identifier_type": "API",
+        "primary_identifier": "42003382950000",
+        "secondary_identifier": null,
+        "state": "Texas",
+        "county": "Andrews",
+        "well_name": "UNIVERSITY 8-14",
+        "well_number": "2",
+        "type": null,
+        "status": "Orphan Delinquent P-5 > 12 months",
+        "latitude": 32.343876,
+        "longitude": -102.658936,
+        "source": "Texas Railroad Commission",
+        "data_file_date": "2025-06-01",
+        "surface_owner_fed_dept": "undetermined",
+        "surface_fed_agency": null,
+        "subsurface_owner_fed": null,
+        "subsurface_fed_rights": null,
+        "source_key": "1116934",
+        "record_type": "documented_orphan_well",
+        "name": "UNIVERSITY 8-14",
+        "location_datum": "EPSG:4326",
+        "location_reliability": "USGS-reported or converted; accuracy not independently verified",
+        "location_granularity": "record_point"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "1116935",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.68387,
+          32.36517
+        ]
+      },
+      "properties": {
+        "record_key": 1116935,
+        "primary_identifier_type": "API",
+        "primary_identifier": "42003383020000",
+        "secondary_identifier": null,
+        "state": "Texas",
+        "county": "Andrews",
+        "well_name": "UNIVERSITY 3-14",
+        "well_number": "8",
+        "type": null,
+        "status": "Orphan Delinquent P-5 > 12 months",
+        "latitude": 32.36517,
+        "longitude": -102.68387,
+        "source": "Texas Railroad Commission",
+        "data_file_date": "2025-06-01",
+        "surface_owner_fed_dept": "undetermined",
+        "surface_fed_agency": null,
+        "subsurface_owner_fed": null,
+        "subsurface_fed_rights": null,
+        "source_key": "1116935",
+        "record_type": "documented_orphan_well",
+        "name": "UNIVERSITY 3-14",
+        "location_datum": "EPSG:4326",
+        "location_reliability": "USGS-reported or converted; accuracy not independently verified",
+        "location_granularity": "record_point"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "1116936",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.68501,
+          32.34186
+        ]
+      },
+      "properties": {
+        "record_key": 1116936,
+        "primary_identifier_type": "API",
+        "primary_identifier": "42003383040000",
+        "secondary_identifier": null,
+        "state": "Texas",
+        "county": "Andrews",
+        "well_name": "UNIVERSITY 12-14 NE",
+        "well_number": "3",
+        "type": null,
+        "status": "Orphan Delinquent P-5 > 12 months",
+        "latitude": 32.34186,
+        "longitude": -102.68501,
+        "source": "Texas Railroad Commission",
+        "data_file_date": "2025-06-01",
+        "surface_owner_fed_dept": "undetermined",
+        "surface_fed_agency": null,
+        "subsurface_owner_fed": null,
+        "subsurface_fed_rights": null,
+        "source_key": "1116936",
+        "record_type": "documented_orphan_well",
+        "name": "UNIVERSITY 12-14 NE",
+        "location_datum": "EPSG:4326",
+        "location_reliability": "USGS-reported or converted; accuracy not independently verified",
+        "location_granularity": "record_point"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "1116937",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.66361,
+          32.357883
+        ]
+      },
+      "properties": {
+        "record_key": 1116937,
+        "primary_identifier_type": "API",
+        "primary_identifier": "42003383120000",
+        "secondary_identifier": null,
+        "state": "Texas",
+        "county": "Andrews",
+        "well_name": "UNIVERSITY 9-14",
+        "well_number": "6",
+        "type": null,
+        "status": "Orphan Delinquent P-5 > 12 months",
+        "latitude": 32.357883,
+        "longitude": -102.66361,
+        "source": "Texas Railroad Commission",
+        "data_file_date": "2025-06-01",
+        "surface_owner_fed_dept": "undetermined",
+        "surface_fed_agency": null,
+        "subsurface_owner_fed": null,
+        "subsurface_fed_rights": null,
+        "source_key": "1116937",
+        "record_type": "documented_orphan_well",
+        "name": "UNIVERSITY 9-14",
+        "location_datum": "EPSG:4326",
+        "location_reliability": "USGS-reported or converted; accuracy not independently verified",
+        "location_granularity": "record_point"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "1116938",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.66259,
+          32.354843
+        ]
+      },
+      "properties": {
+        "record_key": 1116938,
+        "primary_identifier_type": "API",
+        "primary_identifier": "42003383140000",
+        "secondary_identifier": null,
+        "state": "Texas",
+        "county": "Andrews",
+        "well_name": "UNIVERSITY 9-14 SW",
+        "well_number": "9",
+        "type": null,
+        "status": "Orphan Delinquent P-5 > 12 months",
+        "latitude": 32.354843,
+        "longitude": -102.66259,
+        "source": "Texas Railroad Commission",
+        "data_file_date": "2025-06-01",
+        "surface_owner_fed_dept": "undetermined",
+        "surface_fed_agency": null,
+        "subsurface_owner_fed": null,
+        "subsurface_fed_rights": null,
+        "source_key": "1116938",
+        "record_type": "documented_orphan_well",
+        "name": "UNIVERSITY 9-14 SW",
+        "location_datum": "EPSG:4326",
+        "location_reliability": "USGS-reported or converted; accuracy not independently verified",
+        "location_granularity": "record_point"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "1116939",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.65653,
+          32.364178
+        ]
+      },
+      "properties": {
+        "record_key": 1116939,
+        "primary_identifier_type": "API",
+        "primary_identifier": "42003383150000",
+        "secondary_identifier": null,
+        "state": "Texas",
+        "county": "Andrews",
+        "well_name": "UNIVERSITY 9-14",
+        "well_number": "8",
+        "type": null,
+        "status": "Orphan Delinquent P-5 > 12 months",
+        "latitude": 32.364178,
+        "longitude": -102.65653,
+        "source": "Texas Railroad Commission",
+        "data_file_date": "2025-06-01",
+        "surface_owner_fed_dept": "undetermined",
+        "surface_fed_agency": null,
+        "subsurface_owner_fed": null,
+        "subsurface_fed_rights": null,
+        "source_key": "1116939",
+        "record_type": "documented_orphan_well",
+        "name": "UNIVERSITY 9-14",
+        "location_datum": "EPSG:4326",
+        "location_reliability": "USGS-reported or converted; accuracy not independently verified",
+        "location_granularity": "record_point"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "1116940",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.655624,
+          32.359806
+        ]
+      },
+      "properties": {
+        "record_key": 1116940,
+        "primary_identifier_type": "API",
+        "primary_identifier": "42003383160000",
+        "secondary_identifier": null,
+        "state": "Texas",
+        "county": "Andrews",
+        "well_name": "UNIVERSITY 9-14",
+        "well_number": "4",
+        "type": null,
+        "status": "Orphan Delinquent P-5 > 12 months",
+        "latitude": 32.359806,
+        "longitude": -102.655624,
+        "source": "Texas Railroad Commission",
+        "data_file_date": "2025-06-01",
+        "surface_owner_fed_dept": "undetermined",
+        "surface_fed_agency": null,
+        "subsurface_owner_fed": null,
+        "subsurface_fed_rights": null,
+        "source_key": "1116940",
+        "record_type": "documented_orphan_well",
+        "name": "UNIVERSITY 9-14",
+        "location_datum": "EPSG:4326",
+        "location_reliability": "USGS-reported or converted; accuracy not independently verified",
+        "location_granularity": "record_point"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "1116941",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.65384,
+          32.34481
+        ]
+      },
+      "properties": {
+        "record_key": 1116941,
+        "primary_identifier_type": "API",
+        "primary_identifier": "42003383170000",
+        "secondary_identifier": null,
+        "state": "Texas",
+        "county": "Andrews",
+        "well_name": "UNIVERSITY 8-14",
+        "well_number": "3",
+        "type": null,
+        "status": "Orphan Delinquent P-5 > 12 months",
+        "latitude": 32.34481,
+        "longitude": -102.65384,
+        "source": "Texas Railroad Commission",
+        "data_file_date": "2025-06-01",
+        "surface_owner_fed_dept": "undetermined",
+        "surface_fed_agency": null,
+        "subsurface_owner_fed": null,
+        "subsurface_fed_rights": null,
+        "source_key": "1116941",
+        "record_type": "documented_orphan_well",
+        "name": "UNIVERSITY 8-14",
+        "location_datum": "EPSG:4326",
+        "location_reliability": "USGS-reported or converted; accuracy not independently verified",
+        "location_granularity": "record_point"
+      }
+    }
+  ]
+}

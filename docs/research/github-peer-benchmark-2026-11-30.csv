@@ -1,0 +1,23 @@
+repository,category,comparison_role,license_spdx,last_pushed_utc,stars_2026_11_30,forks_2026_11_30,evidence_url,scope_note
+OpenEnergyPlatform/oeplatform,energy data platform,direct,AGPL-3.0,2026-11-30T16:49:24Z,65,28,https://github.com/OpenEnergyPlatform/oeplatform,Open energy data portal and community database interface
+tum-ens/InfDB,energy data infrastructure,direct,Apache-2.0,2026-11-30T17:20:30Z,15,5,https://github.com/tum-ens/InfDB,Containerized data services for energy-system modelling and geospatial or time-series sources
+opennem/opennem,electricity data platform,direct,MIT,2026-11-05T22:26:23Z,137,37,https://github.com/opennem/opennem,Australian network-data ingestion API and data services
+opennem/opennem-fe,electricity analytics application,adjacent,MIT,2026-10-16T06:28:26Z,81,14,https://github.com/opennem/opennem-fe,Public-facing visualization and analysis interface for OpenElectricity
+OpenEnergyDashboard/OED,energy monitoring dashboard,adjacent,MPL-2.0,2026-11-13T18:53:37Z,120,507,https://github.com/OpenEnergyDashboard/OED,Organization energy display from meter and uploaded data
+emoncms/emoncms,energy telemetry application,adjacent,AGPL-3.0,2026-11-13T20:52:55Z,1323,535,https://github.com/emoncms/emoncms,Energy data processing logging and visualization web app
+OpenEMS/openems,energy management platform,adjacent,AGPL-3.0,2026-11-30T12:52:25Z,1641,711,https://github.com/OpenEMS/openems,Modular monitoring control and device integration stack
+solectrus/solectrus,solar analytics application,adjacent,AGPL-3.0,2026-11-30T02:37:03Z,166,20,https://github.com/solectrus/solectrus,Self-hosted PV production consumption battery and cost dashboard
+RaptorBlingx/HumanEnerDIA,industrial energy analytics,adjacent,MIT,2026-06-23T08:37:50Z,0,0,https://github.com/RaptorBlingx/HumanEnerDIA,Industrial energy monitoring and ISO 50001-aligned analysis
+220-organization/open-ems,energy management application,adjacent,GPL-3.0,2026-11-30T14:55:13Z,2,1,https://github.com/220-organization/open-ems,Self-hosted solar battery and EV operation dashboard
+gridstatus/gridstatus,energy data adapter library,adjacent,BSD-3-Clause,2026-11-30T06:03:18Z,457,89,https://github.com/gridstatus/gridstatus,Public North American ISO and EIA dataset extraction library
+kardashev-lab/kardashev-py,energy market data library,adjacent,MIT,2026-09-15T05:21:42Z,2,0,https://github.com/kardashev-lab/kardashev-py,Python access to public market and grid-data feeds
+uesl-empa/motel-platform,energy technology data workflow,adjacent,MIT,2026-10-22T11:54:24Z,0,0,https://github.com/uesl-empa/motel-platform,Ingest harmonize and publish technology data with schemas and ontology links
+catalyst-cooperative/pudl,public utility data pipeline,direct,MIT,2026-11-30T17:56:21Z,623,153,https://github.com/catalyst-cooperative/pudl,Reproducible processing and publication of U.S. energy-system datasets
+EnergieID/OpenEnergyID,energy analytics library,adjacent,MIT,2026-11-19T17:01:13Z,13,1,https://github.com/EnergieID/OpenEnergyID,Open-source analytics and simulation functions for energy data
+OpenEnergyPlatform/open-MaStR,energy asset registry,direct,AGPL-3.0,2026-11-18T14:28:29Z,150,39,https://github.com/OpenEnergyPlatform/open-MaStR,Open processing and access workflow for German energy installation registry data
+OpenEnergyPlatform/oemetadata,energy data metadata standard,adjacent,MIT,2026-11-30T14:03:04Z,26,4,https://github.com/OpenEnergyPlatform/oemetadata,Machine-readable metadata schema and validation support
+OpenEnergyPlatform/municipal-heat-planning-pdf-processing,public energy document workflow,adjacent,AGPL-3.0,2026-11-28T13:31:28Z,4,0,https://github.com/OpenEnergyPlatform/municipal-heat-planning-pdf-processing,Extract and process municipal heat-planning documents
+OpenEnergyPlatform/omi,energy metadata integration,adjacent,AGPL-3.0,2026-10-25T04:02:09Z,8,8,https://github.com/OpenEnergyPlatform/omi,Open Metadata Integration service from the Open Energy Platform family
+PyPSA/PyPSA,energy analysis platform,adjacent,MIT,2026-11-30T17:57:34Z,2266,743,https://github.com/PyPSA/PyPSA,Python for Power System Analysis optimization and simulation framework
+calliope-project/calliope,energy system modelling,adjacent,Apache-2.0,2026-11-22T21:12:41Z,382,118,https://github.com/calliope-project/calliope,Open energy system modelling framework
+OpenEnergyPlatform/energy-technology-catalogs,energy technology registry,adjacent,MIT,2026-11-19T13:14:40Z,1,0,https://github.com/OpenEnergyPlatform/energy-technology-catalogs,Interoperable data catalogs for energy technologies

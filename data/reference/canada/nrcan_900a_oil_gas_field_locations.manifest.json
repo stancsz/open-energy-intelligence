@@ -1,0 +1,94 @@
+{
+  "family": "nrcan_fields",
+  "dataset": "Principal Mineral Areas, Producing Mines, and Oil and Gas Fields (900A)",
+  "publisher": "Natural Resources Canada",
+  "license": "Open Government Licence - Canada",
+  "license_url": "https://open.canada.ca/en/open-government-licence-canada",
+  "attribution": "Natural Resources Canada, Principal Mineral Areas, Producing Mines, and Oil and Gas Fields (900A).",
+  "catalog_record": "https://open.canada.ca/data/en/dataset/000183ed-8864-42f0-ae43-c4313a860720",
+  "catalog_modified": "2026-02-27T20:01:00.331342",
+  "catalog_resource_url": "https://maps-cartes.services.geo.ca/server_serveur/rest/services/NRCan/900A_and_top_100_en/MapServer/1",
+  "source_url": "https://maps-cartes.services.geo.ca/server_serveur/rest/services/NRCan/900A_and_top_100_en/MapServer/13",
+  "source_query": {
+    "where": "1=1",
+    "geometry": "-141.0,41.0,-52.0,84.0",
+    "geometryType": "esriGeometryEnvelope",
+    "inSR": "4326",
+    "spatialRel": "esriSpatialRelIntersects",
+    "outFields": "*",
+    "outSR": "4326",
+    "returnGeometry": "true",
+    "orderByFields": "OBJECTID ASC",
+    "resultRecordCount": "2000",
+    "f": "geojson"
+  },
+  "source_cache_file": "data/reference/downloads/nrcan_900a_oil_gas_field_locations.geojson",
+  "source_sha256": "73edc36eda1c6dabfa9e81a4ee729e574bd0ecd5693dfe58069cab7011056f98",
+  "source_bytes": 80856,
+  "service_metadata": {
+    "name": "Oil and gas fields",
+    "geometry_type": "esriGeometryPoint",
+    "native_spatial_reference": {
+      "wkid": 3978,
+      "latestWkid": 3978
+    },
+    "last_edit_date_epoch_ms": null,
+    "fields": [
+      "Shape",
+      "province_en",
+      "operation_en",
+      "product_en",
+      "type_en",
+      "longitude",
+      "latitude",
+      "OBJECTID"
+    ]
+  },
+  "query_bbox_wgs84": [
+    -141.0,
+    41.0,
+    -52.0,
+    84.0
+  ],
+  "coordinate_system": "EPSG:4326 requested with outSR=4326; all returned coordinates were range-checked.",
+  "record_count": 275,
+  "key_fields": [
+    "OBJECTID"
+  ],
+  "derived_source_key": {
+    "field": "source_key",
+    "configured_key_fields": [
+      "OBJECTID"
+    ],
+    "fallback_rows_without_complete_key_fields": 0,
+    "duplicate_key_groups": 0,
+    "rows_with_duplicate_configured_key": 0,
+    "method": "published composite key fields; duplicate composites append a SHA-256 row digest; exact repeated rows append a 1-based occurrence ordinal"
+  },
+  "registry_import": {
+    "entity_type": "oil_gas_field",
+    "source_key_field": "source_key",
+    "name_field": "operation_en",
+    "status": "artifact-only; database import has not been run"
+  },
+  "fields": [
+    "Shape",
+    "province_en",
+    "operation_en",
+    "product_en",
+    "type_en",
+    "longitude",
+    "latitude",
+    "OBJECTID",
+    "source_key"
+  ],
+  "workflow_mapping": "National reference locations for named oil and gas field operations in hydrocarbon prospect screening and energy asset research.",
+  "limitations": [
+    "This is 275 point locations for significant oil and gas field operations, not field boundaries, well inventories, permits, reserves, or ownership records.",
+    "The source is updated annually; confirm operation status and production through the cited provincial or federal source before making a decision."
+  ],
+  "output_file": "canada/nrcan_900a_oil_gas_field_locations.geojson",
+  "output_bytes": 80856,
+  "output_sha256": "73edc36eda1c6dabfa9e81a4ee729e574bd0ecd5693dfe58069cab7011056f98",
+  "retrieved_at_utc": "2026-11-30T01:21:14+00:00"
+}

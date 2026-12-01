@@ -1,0 +1,100 @@
+{
+  "family": "power_capacity",
+  "dataset": "Installed plants, annual generating capacity by type of electricity generation",
+  "publisher": "Statistics Canada",
+  "license": "Open Government Licence - Canada",
+  "license_url": "https://open.canada.ca/en/open-government-licence-canada",
+  "attribution": "Statistics Canada, table 25-10-0022, Installed plants, annual generating capacity by type of electricity generation.",
+  "catalog_record": "https://open.canada.ca/data/en/dataset/342954dc-cacd-4ee9-9cc2-96d389050ad9",
+  "catalog_modified": "2026-10-19T12:49:28.358109",
+  "source_url": "https://www150.statcan.gc.ca/n1/tbl/csv/25100022-eng.zip",
+  "source_cache_file": "data/reference/downloads/statcan_25100022_installed_capacity.zip",
+  "source_sha256": "b597bb158f572f0ecd68742080daca3faf71198a971ace75d0fe9899b1cead4d",
+  "source_bytes": 93501,
+  "source_last_modified": null,
+  "source_archive_member": "25100022.csv",
+  "source_vintage_note": "Latest REF_DATE in the extracted table is 2025.",
+  "scope": "Full Statistics Canada table; annual generating-capacity totals by geography, producer class, and generation type.",
+  "workflow_mapping": "Power supply context for power-position-scenarios; registry reference only for a site-level power-site-screen because this table has no plant coordinates.",
+  "key_fields": [
+    "REF_DATE",
+    "GEO",
+    "Class of electricity producer",
+    "Type of electricity generation"
+  ],
+  "derived_source_key": {
+    "field": "source_key",
+    "configured_key_fields": [
+      "REF_DATE",
+      "GEO",
+      "Class of electricity producer",
+      "Type of electricity generation"
+    ],
+    "fallback_rows_without_complete_key_fields": 0,
+    "duplicate_key_groups": 0,
+    "rows_with_duplicate_configured_key": 0,
+    "method": "published key fields are ordered as listed in key_fields; short composites remain readable, longer composites use a 64-bit SHA-256 key; duplicate composites append a row digest, and exact repeated rows append a 1-based occurrence ordinal"
+  },
+  "registry_import": {
+    "entity_type": "power_capacity_observation",
+    "source_key_field": "source_key",
+    "name_field": "GEO",
+    "status": "artifact-only; database import has not been run"
+  },
+  "fields": [
+    "REF_DATE",
+    "GEO",
+    "DGUID",
+    "Class of electricity producer",
+    "Type of electricity generation",
+    "UOM",
+    "UOM_ID",
+    "SCALAR_FACTOR",
+    "SCALAR_ID",
+    "VECTOR",
+    "COORDINATE",
+    "VALUE",
+    "STATUS",
+    "SYMBOL",
+    "TERMINATED",
+    "DECIMALS",
+    "source_key"
+  ],
+  "csv_validation": {
+    "source_fields": [
+      "REF_DATE",
+      "GEO",
+      "DGUID",
+      "Class of electricity producer",
+      "Type of electricity generation",
+      "UOM",
+      "UOM_ID",
+      "SCALAR_FACTOR",
+      "SCALAR_ID",
+      "VECTOR",
+      "COORDINATE",
+      "VALUE",
+      "STATUS",
+      "SYMBOL",
+      "TERMINATED",
+      "DECIMALS"
+    ],
+    "encoding_used_for_validation": "utf-8-sig",
+    "empty_unnamed_source_columns_removed": [],
+    "nonempty_unnamed_source_columns_renamed": [],
+    "applied_to_tracked_output": false,
+    "derived_source_key_added": true,
+    "tracked_output_encoding": "UTF-8"
+  },
+  "record_count": 6655,
+  "latest_reference_period": "2025",
+  "limitations": [
+    "Aggregated annual capacity, not individual plant records or observed generation.",
+    "Keep suppressed and status-coded values as published; no interpolation is performed."
+  ],
+  "output_file": "canada/power/installed_plants_annual_capacity_25-10-0022.csv",
+  "output_bytes": 1094847,
+  "output_sha256": "8fc252d438b21a3b7d6abe7f511cdbcb4472608e287ad2c0481760b837889b59",
+  "retrieved_at_utc": "2026-11-30T01:24:39+00:00",
+  "source_row_count": 6655
+}

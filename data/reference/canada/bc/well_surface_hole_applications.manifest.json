@@ -1,0 +1,114 @@
+{
+  "family": "bc_applications",
+  "dataset": "Oil and Gas Well Surface Hole Location Applications",
+  "publisher": "British Columbia Energy Regulator / Government of British Columbia",
+  "license": "Open Government Licence - British Columbia (catalog record); BC Energy Regulator Open Data Licence (service)",
+  "license_urls": [
+    "https://www2.gov.bc.ca/gov/content/data/open-data/open-government-licence-bc",
+    "https://www.bc-er.ca/files/gis/BCER-Open-Data-Licence.pdf"
+  ],
+  "attribution": "Contains information licensed under the BC Energy Regulator Open Data Licence.",
+  "catalog_record": "https://open.canada.ca/data/en/dataset/44a2eb48-c7af-4754-bad1-04d2e42b649a",
+  "catalog_modified": "2026-01-28T19:50:44.278317",
+  "catalog_resource_url": "https://governmentofbc.maps.arcgis.com/home/item.html?id=2d5e5db251654d51b33b2d2b1ffc1712",
+  "service_item_url": "https://maps.gov.bc.ca/arcgis/rest/services/whse/bcgw_pub_whse_mineral_tenure/MapServer/85",
+  "service_url": "https://openmaps.gov.bc.ca/geo/pub/WHSE_MINERAL_TENURE.OG_WELL_SURFACE_HOLE_APPL_SP/wfs",
+  "source_url": "https://openmaps.gov.bc.ca/geo/pub/WHSE_MINERAL_TENURE.OG_WELL_SURFACE_HOLE_APPL_SP/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=pub%3AWHSE_MINERAL_TENURE.OG_WELL_SURFACE_HOLE_APPL_SP&count=2000&outputFormat=application%2Fjson&srsName=EPSG%3A4326",
+  "source_query": {
+    "service": "WFS",
+    "version": "2.0.0",
+    "request": "GetFeature",
+    "typeNames": "pub:WHSE_MINERAL_TENURE.OG_WELL_SURFACE_HOLE_APPL_SP",
+    "count": "2000",
+    "outputFormat": "application/json",
+    "srsName": "EPSG:4326"
+  },
+  "source_cache_file": "data/reference/downloads/bc_well_surface_hole_applications_raw.geojson",
+  "source_sha256": "83d7abc8f1437562050ef1216c4f99dcbb457bfb88af3c046ce1d7a36d1a1757",
+  "source_bytes": 563418,
+  "source_last_modified": null,
+  "source_timestamp": "2026-11-30T00:57:08.751Z",
+  "service_access": "The item endpoint reports public access; DataBC WFS GetFeature returned the full layer without credentials.",
+  "source_record_count": 674,
+  "record_count": 674,
+  "source_fields": [
+    "APPLICATION_DETERMINATION_NUM",
+    "APPLICATION_NUMBER",
+    "APPLICATION_STATUS",
+    "APPLICATION_SUBMITTED_DATE",
+    "APPLICATION_TYPE",
+    "BH_WELL_PROFILE_CODE",
+    "DATA_SOURCE",
+    "FIELD_NAME",
+    "OBJECTID",
+    "OG_WELL_SURFACE_HOLE_APPL_ID",
+    "OPERATOR_ABBREVIATION",
+    "PROPONENT",
+    "REVISION_NUMBER",
+    "SE_ANNO_CAD_DATA",
+    "WELL_AUTHORITY_NUMBER",
+    "WELL_NAME",
+    "WELL_SEQUENCE",
+    "WELL_SURFACE_LOCATION",
+    "WELL_TYPE",
+    "WELL_TYPE_DESC",
+    "WORK_INTEREST_PARTNER_ABBR"
+  ],
+  "fields": [
+    "APPLICATION_DETERMINATION_NUM",
+    "APPLICATION_NUMBER",
+    "APPLICATION_STATUS",
+    "APPLICATION_SUBMITTED_DATE",
+    "APPLICATION_TYPE",
+    "BH_WELL_PROFILE_CODE",
+    "DATA_SOURCE",
+    "FIELD_NAME",
+    "OBJECTID",
+    "OG_WELL_SURFACE_HOLE_APPL_ID",
+    "OPERATOR_ABBREVIATION",
+    "REVISION_NUMBER",
+    "WELL_AUTHORITY_NUMBER",
+    "WELL_SEQUENCE",
+    "WELL_SURFACE_LOCATION",
+    "WELL_TYPE",
+    "WELL_TYPE_DESC",
+    "source_key"
+  ],
+  "key_fields": [
+    "OG_WELL_SURFACE_HOLE_APPL_ID"
+  ],
+  "derived_source_key": {
+    "field": "source_key",
+    "configured_key_fields": [
+      "OG_WELL_SURFACE_HOLE_APPL_ID"
+    ],
+    "fallback_rows_without_complete_key_fields": 0,
+    "duplicate_key_groups": 0,
+    "rows_with_duplicate_configured_key": 0,
+    "method": "published key fields are ordered as listed in key_fields; short composites remain readable, longer composites use a 64-bit SHA-256 key; duplicate composites append a row digest, and exact repeated rows append a 1-based occurrence ordinal"
+  },
+  "registry_import": {
+    "entity_type": "well_application",
+    "source_key_field": "source_key",
+    "name_field": "APPLICATION_NUMBER",
+    "status": "artifact-only; database import has not been run"
+  },
+  "excluded_fields": [
+    "WELL_NAME",
+    "PROPONENT",
+    "WORK_INTEREST_PARTNER_ABBR",
+    "SE_ANNO_CAD_DATA"
+  ],
+  "coordinate_system": "EPSG:4326 requested via srsName; all returned point coordinates were range-checked.",
+  "workflow_mapping": "Well application evidence and well authority number references; useful for a BC-only well/application join once matching identifiers are confirmed.",
+  "limitations": [
+    "These are BC well surface-hole location applications, not a complete well inventory or a guarantee that an application was approved or drilled.",
+    "The ArcGIS item description contains a BCER-user restriction note, while the official catalogue marks the dataset open and the linked service is publicly readable; recheck this discrepancy before refreshing or republishing.",
+    "Name/proponent and partner fields are excluded from this snapshot to avoid distributing possible personal information under a licence that excludes personal information.",
+    "Never join these rows to Texas RRC records or treat the BC data as proof about a Texas permit."
+  ],
+  "output_file": "canada/bc/well_surface_hole_applications.geojson",
+  "output_bytes": 475736,
+  "output_sha256": "9b9c72129afdeda6207aad196fb5da6caac29538e317b8dadb35dc336ade0abc",
+  "retrieved_at_utc": "2026-11-30T01:24:44+00:00"
+}

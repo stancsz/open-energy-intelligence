@@ -1,0 +1,58 @@
+{
+  "family": "eia_pipeline_projects",
+  "dataset": "EIA U.S. liquids pipeline projects, Texas-including active tracker rows (October 2026)",
+  "publisher": "U.S. Energy Information Administration",
+  "license": "U.S. government work; EIA information products are public domain. Third-party protected items and EIA marks are excluded.",
+  "license_url": "https://www.eia.gov/about/copyrights_reuse.php",
+  "attribution": "Source: U.S. Energy Information Administration (October 2026); EIA U.S. liquids pipeline projects, Texas-including active tracker rows (October 2026).",
+  "source_url": "https://www.eia.gov/petroleum/xls/EIA_LiqPipProject.xlsx",
+  "source_page": "https://www.eia.gov/petroleum/data.php",
+  "source_file": "eia_liquid_pipeline_projects.xlsx",
+  "source_sha256": "9345b209c90090c036b60666ed0fe531996ad77462cd3a787185fbed825477fd",
+  "source_bytes": 4156296,
+  "source_worksheet": "Pipeline_projects",
+  "source_worksheets": [
+    "Pipeline_projects"
+  ],
+  "retrieved_at_utc": "2026-11-30T02:06:58+00:00",
+  "retrieval": "used existing cached source workbook",
+  "scope": "State(s) contains TX as a complete comma-separated state token; Status is not Completed.",
+  "record_count": 22,
+  "source_fields": [
+    "ID",
+    "Project Name",
+    "Project Developer(s)",
+    "Project Type",
+    "Status",
+    "Start Year",
+    "Start Quarter",
+    "State(s)",
+    "Beg_State",
+    "End_State",
+    "Beg_Region",
+    "End_Region",
+    "Miles",
+    "Pipeline Diameter(s)",
+    "Product Type",
+    "Product Detail",
+    "Added Capacity",
+    "Interstate",
+    "Flow Direction",
+    "Notes"
+  ],
+  "source_key_basis": "EIA source ID",
+  "output_file": "us/eia_liquids_pipeline_projects_texas_active_october_2026.csv",
+  "output_sha256": "8ad3f101b9a5abcd0c7aa515149e55e8e5eeb54fc7cfa539da2a7ad901c3d23f",
+  "output_bytes": 10043,
+  "registry_import": {
+    "entity_type": "liquid_pipeline_project",
+    "source_key_field": "source_key",
+    "name_field": "Project Name",
+    "status": "ready for documented-rights Registry import"
+  },
+  "limitations": [
+    "This is the Texas-including subset of EIA's published project tracker, not a complete facility-level pipeline network.",
+    "The records summarize projects and statuses from EIA's cited source materials; they are not verified construction progress, throughput, rights-of-way, ownership, or in-service measurements.",
+    "No project geometry is supplied; state and region values are textual screening context only."
+  ]
+}

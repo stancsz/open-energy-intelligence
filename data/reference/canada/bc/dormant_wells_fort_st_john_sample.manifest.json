@@ -1,0 +1,130 @@
+{
+  "family": "bc_dormant_wells",
+  "dataset": "Dormant Well Location",
+  "publisher": "BC Energy Regulator",
+  "license": "BC Energy Regulator Open Data Licence",
+  "license_url": "https://www.bc-er.ca/files/gis/BCER-Open-Data-Licence.pdf",
+  "attribution": "Contains information licensed under the BC Energy Regulator Open Data Licence.",
+  "catalog_record": "https://data-bc-er.opendata.arcgis.com/datasets/37788a35068d4c80990e99b2402a7c59_0/explore",
+  "service_item_url": "https://geoweb-ags.bc-er.ca/arcgis/rest/services/OPERATIONAL/DMS_DORMANT_WELLS/FeatureServer/0/iteminfo?f=json",
+  "source_url": "https://geoweb-ags.bc-er.ca/arcgis/rest/services/OPERATIONAL/DMS_DORMANT_WELLS/FeatureServer/0",
+  "source_query": {
+    "id_query": {
+      "where": "1=1",
+      "geometry": "-120.9,56.1,-120.7,56.3",
+      "geometryType": "esriGeometryEnvelope",
+      "inSR": "4326",
+      "spatialRel": "esriSpatialRelIntersects",
+      "returnIdsOnly": "true",
+      "f": "json"
+    },
+    "features_query": {
+      "objectIds": "2450,1948,9123,2044,2033,4986,1547,5025,6788,4497,1962,10494,1059,1007,2666,1953,1662,2656,4178,3567,1132,9156,4182,1062,1963,4476,2090,682,2187,4180,1964,1965,2204,1344,4499,4179,1044,2040,10292,2060,2647,1905,2005,2260,4138,4968,1048,2061,2285,2126,1426,4060,2990,4965",
+      "outFields": "OBJECTID,WA_NUM,WELL_SURFACE_LOCATION,MODE_CODE,OPS_TYPE,FLUID_TYPE,FIELD_NAME,LAST_SPUD_DATE,LAST_RIG_RELS_DATE,LAST_COMPLTN_DATE,LAST_ACTIVE_PRODUCTION_YR,LAST_ACTIVE_INJ_DISP_YR,ABANDONMENT_DATE,WELL_DORMANCY_DATE,SHARED_PAD,DORMANT_STATUS_SITE,DORMANCY_DATE_SITE,DORMANCY_YEAR_SITE,DORMANCY_TYPE,PRIORITY_SITE_IND,FORMER_SITE_IND,DECOM_STAGE_GATE_COMPLETE,DECOM_STAGE_GATE_YEAR,ASSESS_STAGE_GATE_COMPLETE,ASSESS_STAGE_GATE_YEAR,RESTO_STAGE_GATE_COMPLETE,RESTO_STAGE_GATE_YEAR,COFR_ISSUE_DATE,COR_FLAG,CURRENT_STAGE_GATE",
+      "outSR": "4326",
+      "returnGeometry": "true",
+      "orderByFields": "OBJECTID ASC",
+      "resultRecordCount": "2000",
+      "f": "json"
+    }
+  },
+  "source_cache_file": "data/reference/downloads/bc_dormant_wells_fort_st_john_raw.json",
+  "source_sha256": "1df4d4dc1b8d8bcabc2f675e8ca7bc7fff53b992b43ec746da6414d56b751aa3",
+  "source_bytes": 51617,
+  "source_last_modified": null,
+  "service_metadata": {
+    "service_item_id": "318bbe794cad43728312e3fe1c416fde",
+    "access": "unauthenticated ArcGIS REST query succeeded; the BCER Data Centre lists this as a Geographic Dataset",
+    "layer_name": "Dormant Well Location",
+    "native_spatial_reference": {
+      "wkid": 102190,
+      "latestWkid": 3005,
+      "xyTolerance": 0.001,
+      "zTolerance": 0.001,
+      "mTolerance": 0.001,
+      "falseX": -13239300,
+      "falseY": -8610100,
+      "xyUnits": 10000,
+      "falseZ": -100000,
+      "zUnits": 10000,
+      "falseM": -100000,
+      "mUnits": 10000
+    },
+    "editing_info": null,
+    "max_record_count": 2000
+  },
+  "query_bbox_wgs84": [
+    -120.9,
+    56.1,
+    -120.7,
+    56.3
+  ],
+  "coordinate_system": "EPSG:4326 requested with outSR=4326; all returned coordinates were range-checked.",
+  "dataset_total_count_at_acquisition": 10506,
+  "record_count": 54,
+  "key_fields": [
+    "WA_NUM"
+  ],
+  "derived_source_key": {
+    "field": "source_key",
+    "configured_key_fields": [
+      "WA_NUM"
+    ],
+    "fallback_rows_without_complete_key_fields": 0,
+    "duplicate_key_groups": 0,
+    "rows_with_duplicate_configured_key": 0,
+    "method": "published key fields are ordered as listed in key_fields; short composites remain readable, longer composites use a 64-bit SHA-256 key; duplicate composites append a row digest, and exact repeated rows append a 1-based occurrence ordinal"
+  },
+  "registry_import": {
+    "entity_type": "dormant_well",
+    "source_key_field": "source_key",
+    "name_field": "FIELD_NAME",
+    "status": "artifact-only; database import has not been run"
+  },
+  "fields": [
+    "OBJECTID",
+    "WA_NUM",
+    "WELL_SURFACE_LOCATION",
+    "MODE_CODE",
+    "OPS_TYPE",
+    "FLUID_TYPE",
+    "FIELD_NAME",
+    "LAST_SPUD_DATE",
+    "LAST_RIG_RELS_DATE",
+    "LAST_COMPLTN_DATE",
+    "LAST_ACTIVE_PRODUCTION_YR",
+    "LAST_ACTIVE_INJ_DISP_YR",
+    "ABANDONMENT_DATE",
+    "WELL_DORMANCY_DATE",
+    "SHARED_PAD",
+    "DORMANT_STATUS_SITE",
+    "DORMANCY_DATE_SITE",
+    "DORMANCY_YEAR_SITE",
+    "DORMANCY_TYPE",
+    "PRIORITY_SITE_IND",
+    "FORMER_SITE_IND",
+    "DECOM_STAGE_GATE_COMPLETE",
+    "DECOM_STAGE_GATE_YEAR",
+    "ASSESS_STAGE_GATE_COMPLETE",
+    "ASSESS_STAGE_GATE_YEAR",
+    "RESTO_STAGE_GATE_COMPLETE",
+    "RESTO_STAGE_GATE_YEAR",
+    "COFR_ISSUE_DATE",
+    "COR_FLAG",
+    "CURRENT_STAGE_GATE",
+    "source_key"
+  ],
+  "workflow_mapping": "Source-backed dormant-well screening and site-restoration status review; can inform analyst triage when paired with separately licensed land and environmental records.",
+  "limitations": [
+    "This is a 0.2-degree WGS84 sample around Fort St. John, British Columbia, not a provincial or national inventory.",
+    "The service count of 10,506 is the count returned at acquisition time; records are updated nightly and can change.",
+    "BCER defines dormancy by its regulation and source-reported activity thresholds; this is not a production-volume or permit ledger.",
+    "Site closure stage gates rely on permit-holder declarations in annual reports and may lag actual field activity; the source is not an independent cleanup audit.",
+    "Operator and well-name fields were excluded; the BCER Open Data Licence does not grant rights to personal information.",
+    "This sample does not establish site ownership, environmental liability, restoration cost, or regulatory compliance."
+  ],
+  "output_file": "canada/bc/dormant_wells_fort_st_john_sample.geojson",
+  "output_bytes": 51942,
+  "output_sha256": "2a0ad94903488196d4fe5903590b2c7e8568317a5ad6132e3b74a306271e0ef2",
+  "retrieved_at_utc": "2026-11-30T01:38:18+00:00"
+}

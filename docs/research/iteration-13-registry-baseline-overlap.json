@@ -1,0 +1,952 @@
+{
+  "observed_at_utc": "2026-11-30T09:19:01.168005+00:00",
+  "endpoint": "http://127.0.0.1:4173/api/v1/registry/datasets",
+  "count": 71,
+  "candidate_output_count": 20,
+  "candidate_exact_name_matches": 0,
+  "candidate_exact_logical_hash_matches": 0,
+  "candidate_unique_logical_hashes": 20,
+  "candidate_canonical_identical_source_rows_across_outputs": 0,
+  "candidate_rows_checked": 123008,
+  "candidate_unique_native_keys_checked": 123008,
+  "marketable_production_overlap": {
+    "existing_dataset": "Historical Canadian Provincial Marketable Natural Gas Production — marketable_natural_gas_by_province.csv",
+    "candidate_dataset": "Statistics Canada Table 25-10-0086-01 — Monthly Canadian Natural Gas Supply and Disposition (core flow measures)",
+    "overlap_type": "same marketable-production concept with different source/table, unit/aggregation and series vintage; not an exact data duplicate",
+    "common_numeric_province_month_pairs": 769,
+    "comparison_dates": [
+      "2016-01",
+      "2026-09"
+    ],
+    "normalization": "StatCan monthly thousand-cubic-metre amount divided by days in its reference month; compare to CER thousand cubic metres per day.",
+    "median_absolute_relative_difference_pct": 9.92,
+    "max_absolute_relative_difference_pct": 100.0,
+    "handling": "Retain source identity and units, do not sum or silently reconcile the two marketable-production series; use the StatCan gross-withdrawal/import/export rows as additional supply-balance measures."
+  },
+  "items": [
+    {
+      "dataset_id": "475ab833-e4b2-42a9-8cb3-4ce140c0f8f7",
+      "name": "Berkeley Lab and GridTracker Queued Up 2026, Texas interconnection requests through 2025",
+      "source_url": "https://emp.lbl.gov/queues",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Creative Commons Attribution 4.0 International (CC BY 4.0); source: Lawrence Berkeley National Laboratory and GridTracker",
+      "sha256": "ec61c7a5a1ec7ef6a7837514092d787e34cb71b12034b8ab4dc08be3756da4d7",
+      "entity_count": 3442,
+      "entity_types": [
+        "interconnection_queue_request"
+      ]
+    },
+    {
+      "dataset_id": "54f58eb7-797e-4255-a24d-7586164d01cf",
+      "name": "Canadian Wind Turbine Database — wind_turbines.geojson",
+      "source_url": "https://open.canada.ca/data/en/dataset/79fdad93-9025-49ad-ba16-c26d718cc070",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - Canada; source: Natural Resources Canada",
+      "sha256": "bbef459f0b30fbaa3e14d2453751fbe9f5f63c2a4efae96570d00fe6d840ccf2",
+      "entity_count": 7841,
+      "entity_types": [
+        "wind_turbine"
+      ]
+    },
+    {
+      "dataset_id": "4efe7bda-ad7f-4d26-a267-52ac560375f0",
+      "name": "Dormant Well Location — dormant_wells_fort_st_john_sample.geojson",
+      "source_url": "https://data-bc-er.opendata.arcgis.com/datasets/37788a35068d4c80990e99b2402a7c59_0/explore",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "BC Energy Regulator Open Data Licence; source: BC Energy Regulator",
+      "sha256": "2a0ad94903488196d4fe5903590b2c7e8568317a5ad6132e3b74a306271e0ef2",
+      "entity_count": 54,
+      "entity_types": [
+        "dormant_well"
+      ]
+    },
+    {
+      "dataset_id": "dbc6e25c-7c49-4f02-b006-6c55534f2970",
+      "name": "EIA Cushing, Oklahoma WTI spot price FOB, daily published history",
+      "source_url": "https://www.eia.gov/dnav/pet/hist/RWTCd.htm",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "U.S. government work. EIA information products may be used and distributed with source/date acknowledgment, subject to protected third-party material and EIA mark exclusions.; source: U.S. Energy Information Administration",
+      "sha256": "20c6dd9cc4f3d59ed1929b70dda2b123abf8fb9fb8186052de50e91d4f625822",
+      "entity_count": 9552,
+      "entity_types": [
+        "commodity_spot_price"
+      ]
+    },
+    {
+      "dataset_id": "f43646c4-49b5-47fd-abb9-4af619d08905",
+      "name": "EIA Henry Hub natural gas spot price, daily published history",
+      "source_url": "https://www.eia.gov/dnav/ng/hist/RNGWHHDd.htm",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "U.S. government work. EIA information products may be used and distributed with source/date acknowledgment, subject to protected third-party material and EIA mark exclusions.; source: U.S. Energy Information Administration",
+      "sha256": "5186394d3d81c57721070c83f8e6fadbf0055d0f980b1add0b7e072b634674b9",
+      "entity_count": 5737,
+      "entity_types": [
+        "commodity_spot_price"
+      ]
+    },
+    {
+      "dataset_id": "f223d72b-a1a8-4305-a356-4d27279da899",
+      "name": "EIA South Central weekly working-gas inventory — total, salt and nonsalt",
+      "source_url": "https://www.eia.gov/dnav/ng/ng_stor_wkly_s1_w.htm",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "U.S. public domain; EIA reuse policy requires source/date acknowledgement and excludes protected third-party material and marks; source: U.S. Energy Information Administration",
+      "sha256": "a140882cd9c5fed454c14f8fed9dac422875b8858636e980a85bc687b088b013",
+      "entity_count": 2646,
+      "entity_types": [
+        "energy_market_observation"
+      ]
+    },
+    {
+      "dataset_id": "7f7c304c-f4ad-419a-8f41-af05f621e96c",
+      "name": "EIA Texas crude oil production, monthly state estimates (1981-01 to 2026-08)",
+      "source_url": "https://www.eia.gov/petroleum/data.php",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "U.S. government work; EIA information products are public domain. Third-party protected items and EIA marks are excluded.; source: U.S. Energy Information Administration",
+      "sha256": "1cf8c7738b5af0c08de8ee6bf081d89218f0863835e169ecf0fdb33567631dae",
+      "entity_count": 548,
+      "entity_types": [
+        "production_series_observation"
+      ]
+    },
+    {
+      "dataset_id": "0c2f0c24-7704-4cfe-8c2d-915395d627b6",
+      "name": "EIA Texas marketed natural gas production, monthly state estimates (1989-01 to 2026-08)",
+      "source_url": "https://www.eia.gov/naturalgas/data.php",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "U.S. government work; EIA information products are public domain. Third-party protected items and EIA marks are excluded.; source: U.S. Energy Information Administration",
+      "sha256": "0e303060e08dcd3ef9729d45aaaaa339c6e4181a61f4cd5ecaa72367eec28fb1",
+      "entity_count": 452,
+      "entity_types": [
+        "production_series_observation"
+      ]
+    },
+    {
+      "dataset_id": "93dcd301-59c9-4734-aaf3-298b293b8e48",
+      "name": "EIA U.S. LNG liquefaction capacity, Texas facilities and projects (3Q 2026) — eia_lng_liquefaction_capacity_texas_2026_q3.csv",
+      "source_url": "https://www.eia.gov/naturalgas/data.php",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "U.S. government work; EIA information products are public domain. Third-party protected items and EIA marks are excluded.; source: U.S. Energy Information Administration",
+      "sha256": "2f782503ba3d030af05564184ef15c35f3a21130b9cdd6f963b7d395cd37d772",
+      "entity_count": 20,
+      "entity_types": [
+        "lng_project_capacity_record"
+      ]
+    },
+    {
+      "dataset_id": "9bd0f5ba-5fd7-46f7-a4a6-e6a4ff3ad6ed",
+      "name": "EIA U.S. liquids pipeline projects, Texas-including active tracker rows (October 2026) — eia_liquids_pipeline_projects_texas_active_october_2026.csv",
+      "source_url": "https://www.eia.gov/petroleum/data.php",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "U.S. government work; EIA information products are public domain. Third-party protected items and EIA marks are excluded.; source: U.S. Energy Information Administration",
+      "sha256": "8ad3f101b9a5abcd0c7aa515149e55e8e5eeb54fc7cfa539da2a7ad901c3d23f",
+      "entity_count": 22,
+      "entity_types": [
+        "liquid_pipeline_project"
+      ]
+    },
+    {
+      "dataset_id": "88759ebb-1f30-4d84-b2c8-4e13c24d121f",
+      "name": "EIA U.S. natural gas pipeline projects, Texas-including tracker rows (October 2026) — eia_natural_gas_pipeline_projects_texas_october_2026.csv",
+      "source_url": "https://www.eia.gov/naturalgas/data.php",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "U.S. government work; EIA information products are public domain. Third-party protected items and EIA marks are excluded.; source: U.S. Energy Information Administration",
+      "sha256": "e9fd48f6defba41a9b0aaa954c7977463ed15f430a1695845a48515d1a2295d4",
+      "entity_count": 43,
+      "entity_types": [
+        "natural_gas_pipeline_project"
+      ]
+    },
+    {
+      "dataset_id": "226c3a81-2cfc-4c4d-8eb0-7d18d3fdf024",
+      "name": "EIA dry shale-gas play production estimates, 2009-01 to 2026-10 (STEO November 2026)",
+      "source_url": "https://www.eia.gov/outlooks/steo/data.php",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "U.S. government work; EIA information products are public domain. Third-party protected items and EIA marks are excluded.; source: U.S. Energy Information Administration",
+      "sha256": "cd887720500288342f4688e585a4d4d1fa293355043a69086493c27080a90785",
+      "entity_count": 2568,
+      "entity_types": [
+        "play_production_observation"
+      ]
+    },
+    {
+      "dataset_id": "7d744473-7640-4aff-bd2d-7bf28f6753d7",
+      "name": "EIA tight-oil play production estimates, 2009-01 to 2026-10 (STEO November 2026)",
+      "source_url": "https://www.eia.gov/outlooks/steo/data.php",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "U.S. government work; EIA information products are public domain. Third-party protected items and EIA marks are excluded.; source: U.S. Energy Information Administration",
+      "sha256": "2870ad960b1231fbaf9974cb026fbb1d2e1db4ce8252d33dd01b65a8f7edbaa5",
+      "entity_count": 1712,
+      "entity_types": [
+        "play_production_observation"
+      ]
+    },
+    {
+      "dataset_id": "3e9de5b4-3e2e-4a29-962f-9fead3f2401d",
+      "name": "EIA-191 natural gas storage field capacity, Texas annual 2024 — eia_natural_gas_storage_field_capacity_texas_2024.csv",
+      "source_url": "https://www.eia.gov/naturalgas/ngqs/",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "U.S. government work; EIA information products are public domain. Third-party protected items and EIA marks are excluded.; source: U.S. Energy Information Administration",
+      "sha256": "a56ba574ec9c7f7465d43689e75613ba6d26a1055aa9416ee3ba5fabd68d3a11",
+      "entity_count": 38,
+      "entity_types": [
+        "gas_storage_field_capacity"
+      ]
+    },
+    {
+      "dataset_id": "c8932bfb-532b-4ccb-8483-badc964a7baf",
+      "name": "EIA-191 natural gas storage field capacity, Texas monthly 2026 through August — eia_natural_gas_storage_field_capacity_texas_2026_monthly_jan-aug.csv",
+      "source_url": "https://www.eia.gov/naturalgas/ngqs/",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "U.S. government work; EIA information products are public domain. Third-party protected items and EIA marks are excluded.; source: U.S. Energy Information Administration",
+      "sha256": "45893ce91279bde6ddfd5e5ea1aa87fa416d589522316a2a0f2b8dacad01cff4",
+      "entity_count": 312,
+      "entity_types": [
+        "gas_storage_field_capacity_observation"
+      ]
+    },
+    {
+      "dataset_id": "e743ec8c-0070-49db-9ee3-46fcda500b34",
+      "name": "EIA-860 Annual Electric Generator Report, 2025 Texas plant extract — eia860_2025_texas_plant_registry.csv",
+      "source_url": "https://www.eia.gov/electricity/data/eia860/index.php",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "U.S. federal government work; EIA content is public domain. Excludes any third-party material and logos.; source: U.S. Energy Information Administration",
+      "sha256": "40f0712a7461ee1fde61b24339584925f0395d20c4381a9d6988d77b139dca4d",
+      "entity_count": 1533,
+      "entity_types": [
+        "power_plant"
+      ]
+    },
+    {
+      "dataset_id": "3d840641-d54e-4fd6-8877-dee558eb98ed",
+      "name": "EIA-861 2025 Texas delivery-company sales, revenue and customers",
+      "source_url": "https://www.eia.gov/electricity/data/eia861/",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "U.S. government work; EIA information products are public domain. Third-party protected items and EIA marks are excluded.; source: U.S. Energy Information Administration",
+      "sha256": "8d18bbcb84ab9bec2fc2a5a2d40c3031d7443886ac8a5be6b16b933e115c06c4",
+      "entity_count": 7,
+      "entity_types": [
+        "utility_delivery_company_observation"
+      ]
+    },
+    {
+      "dataset_id": "6e94329c-c569-41c0-8572-2558d7f5e61a",
+      "name": "EIA-861 2025 Texas utility grid roles and RTO affiliations",
+      "source_url": "https://www.eia.gov/electricity/data/eia861/",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "U.S. government work; EIA information products are public domain. Third-party protected items and EIA marks are excluded.; source: U.S. Energy Information Administration",
+      "sha256": "ae293a2fddf0854a301420de47c2db84c5cbbbb10ac65227df705bdedd7acfc7",
+      "entity_count": 208,
+      "entity_types": [
+        "utility_grid_role"
+      ]
+    },
+    {
+      "dataset_id": "17b9c637-4dcc-4fea-8c49-a08c2b7e5a88",
+      "name": "EIA-861 2025 Texas utility sales, revenue and customers by sector",
+      "source_url": "https://www.eia.gov/electricity/data/eia861/",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "U.S. government work; EIA information products are public domain. Third-party protected items and EIA marks are excluded.; source: U.S. Energy Information Administration",
+      "sha256": "a4407104baaeba167d79450ff14163d8f4dcca0fc0c77b819523a9fb57efed46",
+      "entity_count": 195,
+      "entity_types": [
+        "utility_sales_observation"
+      ]
+    },
+    {
+      "dataset_id": "a41e5009-1d02-487f-a9f4-e56731360b04",
+      "name": "EIA-861 2025 Texas utility service territory by county",
+      "source_url": "https://www.eia.gov/electricity/data/eia861/",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "U.S. government work; EIA information products are public domain. Third-party protected items and EIA marks are excluded.; source: U.S. Energy Information Administration",
+      "sha256": "ac1034bbcbf130878e04c3dd50bd71a831f7cdbd2d5e60fab9628e8de440ecfa",
+      "entity_count": 978,
+      "entity_types": [
+        "utility_service_territory"
+      ]
+    },
+    {
+      "dataset_id": "7753522d-4812-4991-b3fc-0256e935c435",
+      "name": "EIA-861 2025 Texas utility-reported distribution reliability",
+      "source_url": "https://www.eia.gov/electricity/data/eia861/",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "U.S. government work; EIA information products are public domain. Third-party protected items and EIA marks are excluded.; source: U.S. Energy Information Administration",
+      "sha256": "140a6e90182afae1a41f63e4d6324d357f10afdf8810813c88f0a8ddd348d381",
+      "entity_count": 72,
+      "entity_types": [
+        "utility_reliability_observation"
+      ]
+    },
+    {
+      "dataset_id": "520652d0-b35a-47d2-94a9-248d26ed3bcb",
+      "name": "EIA-923 Texas plant/fuel generation and fuel-use observations, 2026-01 to 2026-09",
+      "source_url": "https://www.eia.gov/electricity/data/eia923/index.php",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "U.S. government work; EIA information products are public domain with attribution. Third-party protected material and EIA marks are excluded.; source: U.S. Energy Information Administration",
+      "sha256": "2975b5efc00c85b8931c6385998ad1cac863ad4be46cba791f9b346374b7682a",
+      "entity_count": 6802,
+      "entity_types": [
+        "generation_fuel_observation"
+      ]
+    },
+    {
+      "dataset_id": "337b1bee-77c3-44b6-8b12-19684c0da976",
+      "name": "EIA-930 ERCOT hourly electricity demand, 2025 local reporting periods",
+      "source_url": "https://www.eia.gov/opendata/browser/electricity/rto/region-data",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "U.S. government work; EIA information products are public domain with attribution. Third-party protected material and EIA marks are excluded.; source: U.S. Energy Information Administration",
+      "sha256": "e29db0c037112cf759798e2af82aca205081830d0b4e201364112aea1e876f15",
+      "entity_count": 8760,
+      "entity_types": [
+        "grid_demand_observation"
+      ]
+    },
+    {
+      "dataset_id": "c69769fe-e3cc-49bc-97c2-043e76479e45",
+      "name": "EIA-930 ERCOT hourly forecast, net generation, and interchange, 2025",
+      "source_url": "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "U.S. government work. EIA information products may be used and distributed with source/date acknowledgment, subject to protected third-party material and EIA mark exclusions.; source: U.S. Energy Information Administration",
+      "sha256": "49e8cb01d6d836d3f4e8467c140e6ef275fd54df0cabf135b653de47e20487d0",
+      "entity_count": 26280,
+      "entity_types": [
+        "balancing_authority_observation"
+      ]
+    },
+    {
+      "dataset_id": "efd8b13d-5807-45f4-8ae4-22f11b3f3d65",
+      "name": "EPA GHGRP 2023 energy-facility emissions summary index — epa_ghgrp_2023_energy_facilities.csv",
+      "source_url": "https://www.epa.gov/ghgreporting/data-sets",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "EPA public-domain default unless the selected dataset metadata specifies otherwise; verify source-page updates before republishing a refreshed snapshot.; source: U.S. Environmental Protection Agency",
+      "sha256": "981aab66db96f89429b382440b90d87074a20477ea6ca9fd4cc3e210af3b999c",
+      "entity_count": 7428,
+      "entity_types": [
+        "ghgrp_facility"
+      ]
+    },
+    {
+      "dataset_id": "3cdfa4f5-df19-4d33-ac79-5077f10c0765",
+      "name": "EPA eGRID2023 subregion annual emissions and rates, revision 2 — egrid2023_subregion_emissions.csv",
+      "source_url": "https://www.epa.gov/egrid/detailed-data",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Public domain; EPA states eGRID is available for commercial and noncommercial use.; source: U.S. Environmental Protection Agency",
+      "sha256": "9e55fc14d81ce7f5c446325cee82b6c773c9152247860dbb63544045fd8f2422",
+      "entity_count": 27,
+      "entity_types": [
+        "emissions_factor"
+      ]
+    },
+    {
+      "dataset_id": "41803ae3-d42e-46a2-a8f6-a678f5c90153",
+      "name": "Estimated Crude Oil Production by Province — estimated_crude_oil_by_province.csv",
+      "source_url": "https://open.canada.ca/data/en/dataset/f83f252c-bb16-439d-8441-5a4157b924fd",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - Canada; source: Canada Energy Regulator",
+      "sha256": "10f009b562b4c6ee492135cb951da956d24d4863caf67ae74fdcca9f4d25924e",
+      "entity_count": 12000,
+      "entity_types": [
+        "production_series_observation"
+      ]
+    },
+    {
+      "dataset_id": "05cd95d8-ff4e-40cb-8755-612cebe70d01",
+      "name": "Formation Tops — formation_tops.csv",
+      "source_url": "https://open.canada.ca/data/en/dataset/9573c76f-3987-4ef7-afda-b7f8a45d96ed",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - Canada; source: Canada Energy Regulator",
+      "sha256": "b776873f27021f010c5f1b7b816c8053c6291c2900b671ec7be50f14d13247b9",
+      "entity_count": 14194,
+      "entity_types": [
+        "formation_top"
+      ]
+    },
+    {
+      "dataset_id": "1516e10e-44b7-45f5-8acc-54a31992eee3",
+      "name": "Historical Canadian Provincial Marketable Natural Gas Production — marketable_natural_gas_by_province.csv",
+      "source_url": "https://open.canada.ca/data/en/dataset/3bb59253-94d9-47e7-893d-5a794496e931",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - Canada; source: Canada Energy Regulator",
+      "sha256": "016d3c9acc3ce858323dcab32e271ad09b1584fb0e8030d5631eb04f66c6f0ea",
+      "entity_count": 4478,
+      "entity_types": [
+        "production_series_observation"
+      ]
+    },
+    {
+      "dataset_id": "e2cf64b7-6fc3-4fc0-850d-3f120c1d892e",
+      "name": "Installed plants, annual generating capacity by type of electricity generation — installed_plants_annual_capacity_25-10-0022.csv",
+      "source_url": "https://open.canada.ca/data/en/dataset/342954dc-cacd-4ee9-9cc2-96d389050ad9",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - Canada; source: Statistics Canada",
+      "sha256": "8fc252d438b21a3b7d6abe7f511cdbcb4472608e287ad2c0481760b837889b59",
+      "entity_count": 6655,
+      "entity_types": [
+        "power_capacity_observation"
+      ]
+    },
+    {
+      "dataset_id": "59daf178-8eb2-4238-9aa2-e222ec187cc4",
+      "name": "Major Canadian Oil and Natural Gas Pipelines: Key Attributes — pipeline_attributes.csv",
+      "source_url": "https://open.canada.ca/data/en/dataset/16282d1a-383f-4b9e-b703-a3ee21e59dc5",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - Canada; source: Canada Energy Regulator",
+      "sha256": "09d74901f068855c0e93d6c7fd2e901cca2192bc710d4cda82941a134762063d",
+      "entity_count": 26,
+      "entity_types": [
+        "pipeline"
+      ]
+    },
+    {
+      "dataset_id": "2eaaa4bb-5c2a-4c04-8cd2-64bf5dba6bde",
+      "name": "NLR 2025 ATB v2 capacity factor scenarios, 2023-2060",
+      "source_url": "https://atb.nlr.gov/electricity/2025/data",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Creative Commons Attribution 4.0 International (CC BY 4.0); source: National Laboratory of the Rockies (NLR), distributed by the Open Energy Data Initiative (OEDI)",
+      "sha256": "1e276c7ce640cc1fafd5ff3d59d108a3a345be8846d8f8ba14200a5dbade0291",
+      "entity_count": 426,
+      "entity_types": [
+        "technology_cost_scenario"
+      ]
+    },
+    {
+      "dataset_id": "7c8bacb7-91ed-430d-8113-5cd6ac33fdd3",
+      "name": "NLR 2025 ATB v2 capital expenditure scenarios, 2023-2060",
+      "source_url": "https://atb.nlr.gov/electricity/2025/data",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Creative Commons Attribution 4.0 International (CC BY 4.0); source: National Laboratory of the Rockies (NLR), distributed by the Open Energy Data Initiative (OEDI)",
+      "sha256": "ea18eca9aa88be18cade25e71c6e2cc4083172ca9305a03008afc88c490caa32",
+      "entity_count": 532,
+      "entity_types": [
+        "technology_cost_scenario"
+      ]
+    },
+    {
+      "dataset_id": "218d6acc-f31a-486b-bfc7-ae19b8c1e43e",
+      "name": "NLR 2025 ATB v2 fixed charge rate scenarios, 2023-2060",
+      "source_url": "https://atb.nlr.gov/electricity/2025/data",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Creative Commons Attribution 4.0 International (CC BY 4.0); source: National Laboratory of the Rockies (NLR), distributed by the Open Energy Data Initiative (OEDI)",
+      "sha256": "3691b4b5d0c3546792ee85063a4496a842af59f95ab58f9237e91f8767d881e5",
+      "entity_count": 36,
+      "entity_types": [
+        "technology_cost_scenario"
+      ]
+    },
+    {
+      "dataset_id": "7f4c5da2-fa73-49e6-b91f-5feb2ce3ef6a",
+      "name": "NLR 2025 ATB v2 fixed operations maintenance scenarios, 2023-2060",
+      "source_url": "https://atb.nlr.gov/electricity/2025/data",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Creative Commons Attribution 4.0 International (CC BY 4.0); source: National Laboratory of the Rockies (NLR), distributed by the Open Energy Data Initiative (OEDI)",
+      "sha256": "090d4be35028526324ebd792f1b6729c51b3ab1821804ef6e2f662286cb63c68",
+      "entity_count": 532,
+      "entity_types": [
+        "technology_cost_scenario"
+      ]
+    },
+    {
+      "dataset_id": "37509aaa-669c-4a97-9a43-b09fb1862159",
+      "name": "NLR 2025 ATB v2 levelized cost of energy scenarios, 2023-2060",
+      "source_url": "https://atb.nlr.gov/electricity/2025/data",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Creative Commons Attribution 4.0 International (CC BY 4.0); source: National Laboratory of the Rockies (NLR), distributed by the Open Energy Data Initiative (OEDI)",
+      "sha256": "38f205293a9c1eaea672ae68418c80599c5d3110d28a984a067a618acf81221b",
+      "entity_count": 390,
+      "entity_types": [
+        "technology_cost_scenario"
+      ]
+    },
+    {
+      "dataset_id": "b46f12dc-19c1-46fd-bcc1-702971e76a03",
+      "name": "NLR 2025 ATB v2 overnight capital cost scenarios, 2023-2060",
+      "source_url": "https://atb.nlr.gov/electricity/2025/data",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Creative Commons Attribution 4.0 International (CC BY 4.0); source: National Laboratory of the Rockies (NLR), distributed by the Open Energy Data Initiative (OEDI)",
+      "sha256": "837c08be32c46b7dc46e57891d70b8204caf0146113ff14ba399bf75c49ce386",
+      "entity_count": 532,
+      "entity_types": [
+        "technology_cost_scenario"
+      ]
+    },
+    {
+      "dataset_id": "feb3f05f-cdac-4c7e-9c03-8cbb8a785036",
+      "name": "NLR 2025 ATB v2 variable operations maintenance scenarios, 2023-2060",
+      "source_url": "https://atb.nlr.gov/electricity/2025/data",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Creative Commons Attribution 4.0 International (CC BY 4.0); source: National Laboratory of the Rockies (NLR), distributed by the Open Energy Data Initiative (OEDI)",
+      "sha256": "564c2679a46ca125d9ffc203034fdd72063fdc81415fd4a83a18f2a68a5582d9",
+      "entity_count": 532,
+      "entity_types": [
+        "technology_cost_scenario"
+      ]
+    },
+    {
+      "dataset_id": "3fe308d1-4037-4a8c-ae3f-fab74607e16b",
+      "name": "Oil production by municipality — oil_production_by_municipality.csv",
+      "source_url": "https://open.canada.ca/data/en/dataset/12f0f376-4289-4d4e-b30a-f48a91927128",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - Alberta; source: Government of Alberta",
+      "sha256": "15b62fc4b5c6fbbb1e40262d98e7ab4a9702ca37dd279ef5924d757fd4735f70",
+      "entity_count": 1744,
+      "entity_types": [
+        "municipal_oil_production_observation"
+      ]
+    },
+    {
+      "dataset_id": "0e08daea-3650-4138-ae88-e402de6611ff",
+      "name": "OpenEI U.S. Utility Rate Database approved-rate index — openei_urdb_approved_rate_index.csv",
+      "source_url": "https://data.openei.org/submissions/5",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Creative Commons Attribution 4.0 International (CC BY 4.0). This index omits tariff schedule fields from the full source export.; source: National Renewable Energy Laboratory / OpenEI",
+      "sha256": "0e70d363f9830d40f762de126206d0d2a701cd3f3b2dfd3c77b17905b1a8d8e8",
+      "entity_count": 58920,
+      "entity_types": [
+        "utility_rate"
+      ]
+    },
+    {
+      "dataset_id": "ef287e54-e126-4077-be9f-59e21ce8dc42",
+      "name": "Petroleum and Natural Gas Agreement — petroleum_natural_gas_agreements_fox_creek_sample.geojson",
+      "source_url": "https://open.canada.ca/data/en/dataset/0cd8aae3-f499-4227-90bb-a26fe377ea88",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - Alberta; source: Alberta Energy and Minerals, Government of Alberta",
+      "sha256": "cb1829afef610de482006114a001f889cf335d490cf9548887fd22bd198e24d4",
+      "entity_count": 163,
+      "entity_types": [
+        "petroleum_agreement_feature"
+      ]
+    },
+    {
+      "dataset_id": "520a691f-cbf5-4419-8f4f-92859a29640e",
+      "name": "Petroleum wells — petroleum_wells_sarnia_sample.geojson",
+      "source_url": "https://open.canada.ca/data/en/dataset/235fcd04-6632-4cce-a403-556089cc4276",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - Ontario; source: Government of Ontario",
+      "sha256": "09d3b397d8ab2d70572d7c96be876042c655494d323d598fb4d5a1bcfa5c93d6",
+      "entity_count": 1031,
+      "entity_types": [
+        "petroleum_well"
+      ]
+    },
+    {
+      "dataset_id": "d2a86152-b69d-4109-bdca-32279025ebbe",
+      "name": "Pipeline Segments (Permitted) — pipeline_segments_fort_st_john_sample.geojson",
+      "source_url": "https://data-bc-er.opendata.arcgis.com/datasets/359b7e14fafa4abc84ff873bc55015fb_0/explore",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "BC Energy Regulator Open Data Licence; source: BC Energy Regulator",
+      "sha256": "9e1d7af4856ea2402f8140c0ef4665c377dbfdd16421cf88c8500d95865e8be3",
+      "entity_count": 125,
+      "entity_types": [
+        "pipeline_segment"
+      ]
+    },
+    {
+      "dataset_id": "4649317c-fd07-4002-8a46-2cca5bfd5054",
+      "name": "Pipeline Throughput and Capacity Data — enbridge_mainline_throughput_and_capacity.csv",
+      "source_url": "https://open.canada.ca/data/en/dataset/dc343c43-a592-4a27-8ee7-c77df56afb34",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - Canada; source: Canada Energy Regulator",
+      "sha256": "d1881eac2c1cad0630b7878a15ad271536aed78dfacb03652045838d902fcdc3",
+      "entity_count": 2335,
+      "entity_types": [
+        "pipeline_flow_observation"
+      ]
+    },
+    {
+      "dataset_id": "5b455025-bbb0-42ce-922c-6a4ad4d6eebb",
+      "name": "Pipeline Throughput and Capacity Data — trans_mountain_throughput_and_capacity.csv",
+      "source_url": "https://open.canada.ca/data/en/dataset/dc343c43-a592-4a27-8ee7-c77df56afb34",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - Canada; source: Canada Energy Regulator",
+      "sha256": "1f617a1d80159f50243c695e034f8271f995f7933837ed8a41d3a2fa905279f9",
+      "entity_count": 2466,
+      "entity_types": [
+        "pipeline_flow_observation"
+      ]
+    },
+    {
+      "dataset_id": "431e74f0-f00c-4b91-940d-b0fc8ccb19f6",
+      "name": "Preliminary Monthly Electric Generator Inventory, October 2026 — eia860m_2026_october_texas_generators.csv",
+      "source_url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "U.S. government public-domain data; EIA asks users to cite the agency and source.; source: U.S. Energy Information Administration",
+      "sha256": "d333fb6a6a052297eb9a225cf1f2c3444a12fd876faa2723b2191c9a1887fb03",
+      "entity_count": 3733,
+      "entity_types": [
+        "power_generator"
+      ]
+    },
+    {
+      "dataset_id": "607a3418-caae-4ddb-96a5-b94ae05f83b4",
+      "name": "Principal Mineral Areas, Producing Mines, and Oil and Gas Fields (900A) — nrcan_900a_oil_gas_field_locations.geojson",
+      "source_url": "https://open.canada.ca/data/en/dataset/000183ed-8864-42f0-ae43-c4313a860720",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - Canada; source: Natural Resources Canada",
+      "sha256": "73edc36eda1c6dabfa9e81a4ee729e574bd0ecd5693dfe58069cab7011056f98",
+      "entity_count": 275,
+      "entity_types": [
+        "oil_gas_field"
+      ]
+    },
+    {
+      "dataset_id": "e6838d4e-d956-4c1e-a354-009110a0c22e",
+      "name": "Provincial Oil and Gas Tenure Registry Extract (non-confidential records) — active_title_conditions.csv",
+      "source_url": "https://open.canada.ca/data/en/dataset/300c0980-b5e3-4202-b0da-d816f14fadad",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - British Columbia; source: Government of British Columbia",
+      "sha256": "c0e708da24df1be066bce572ea68e4b6c91e10e15296777a466c81b1e7c6a49e",
+      "entity_count": 55536,
+      "entity_types": [
+        "title_condition"
+      ]
+    },
+    {
+      "dataset_id": "6d96826a-0c27-427f-8c8e-814cd2b961f4",
+      "name": "Provincial Oil and Gas Tenure Registry Extract (non-confidential records) — active_title_owners.csv",
+      "source_url": "https://open.canada.ca/data/en/dataset/300c0980-b5e3-4202-b0da-d816f14fadad",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - British Columbia; source: Government of British Columbia",
+      "sha256": "3f9a2a95d0932ce024c972e62f33036b95a6470f07e09047f9998491bf4ca3e2",
+      "entity_count": 14829,
+      "entity_types": [
+        "tenure_owner_interest"
+      ]
+    },
+    {
+      "dataset_id": "9bf88c86-675f-456e-875c-a95f15f0c105",
+      "name": "Provincial Oil and Gas Tenure Registry Extract (non-confidential records) — active_title_projects.csv",
+      "source_url": "https://open.canada.ca/data/en/dataset/300c0980-b5e3-4202-b0da-d816f14fadad",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - British Columbia; source: Government of British Columbia",
+      "sha256": "81dcc2f7f04795503afac9a995962699ebd261b2635bf71b4d8e8f7b70956ac0",
+      "entity_count": 918,
+      "entity_types": [
+        "title_project_link"
+      ]
+    },
+    {
+      "dataset_id": "78045bc6-8c5b-4850-8d50-68369d75087f",
+      "name": "Provincial Oil and Gas Tenure Registry Extract (non-confidential records) — active_title_tract_locations.csv",
+      "source_url": "https://open.canada.ca/data/en/dataset/300c0980-b5e3-4202-b0da-d816f14fadad",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - British Columbia; source: Government of British Columbia",
+      "sha256": "88c03bc39c30c4e513fc93fb2225ddaafb6897bc98d0feeb0ca5229127c9359c",
+      "entity_count": 18110,
+      "entity_types": [
+        "tenure_tract_location"
+      ]
+    },
+    {
+      "dataset_id": "188daf99-4382-4d44-8736-c4374438111c",
+      "name": "Provincial Oil and Gas Tenure Registry Extract (non-confidential records) — active_title_tract_rights.csv",
+      "source_url": "https://open.canada.ca/data/en/dataset/300c0980-b5e3-4202-b0da-d816f14fadad",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - British Columbia; source: Government of British Columbia",
+      "sha256": "cef412313361b3243e454d5d6e41e6276c7fdd4bda8df7f2472d4eaf6ba63883",
+      "entity_count": 14835,
+      "entity_types": [
+        "tenure_right"
+      ]
+    },
+    {
+      "dataset_id": "2fbab5f0-4c26-47d1-b453-368828ce6bb0",
+      "name": "Provincial Oil and Gas Tenure Registry Extract (non-confidential records) — active_title_unit_agreements.csv",
+      "source_url": "https://open.canada.ca/data/en/dataset/300c0980-b5e3-4202-b0da-d816f14fadad",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - British Columbia; source: Government of British Columbia",
+      "sha256": "a46fd720a91be70981f70d8c120c915114d91927925b02f534366c3188bea65b",
+      "entity_count": 11067,
+      "entity_types": [
+        "unit_agreement_link"
+      ]
+    },
+    {
+      "dataset_id": "98c513bd-25dc-4e61-846b-b9eb3a63411d",
+      "name": "Provincial Oil and Gas Tenure Registry Extract (non-confidential records) — active_title_wells.csv",
+      "source_url": "https://open.canada.ca/data/en/dataset/300c0980-b5e3-4202-b0da-d816f14fadad",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - British Columbia; source: Government of British Columbia",
+      "sha256": "801dbfbfb2c994405f413e5a14af2593c281b3367f0f38d31b0184c0b879dce9",
+      "entity_count": 34125,
+      "entity_types": [
+        "title_well_link"
+      ]
+    },
+    {
+      "dataset_id": "c63b4d52-f57f-412b-a4cb-03a249f29898",
+      "name": "Provincial Oil and Gas Tenure Registry Extract (non-confidential records) — active_titles.csv",
+      "source_url": "https://open.canada.ca/data/en/dataset/300c0980-b5e3-4202-b0da-d816f14fadad",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - British Columbia; source: Government of British Columbia",
+      "sha256": "c516a086f685a9ee0c50560113eea4545ed41f0ac7c1d330cd20dd0e4293626b",
+      "entity_count": 11040,
+      "entity_types": [
+        "petroleum_title"
+      ]
+    },
+    {
+      "dataset_id": "98028cdc-aab6-4efe-8685-0de55fc03ffe",
+      "name": "Provincial Oil and Gas Tenure Registry Extract (non-confidential records) — fluid_types.csv",
+      "source_url": "https://open.canada.ca/data/en/dataset/300c0980-b5e3-4202-b0da-d816f14fadad",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - British Columbia; source: Government of British Columbia",
+      "sha256": "590f7494ea66c7ae1f7aa25594c00a84784a7cc2239bd4bc36a87709c97decbd",
+      "entity_count": 6,
+      "entity_types": [
+        "tenure_code_value"
+      ]
+    },
+    {
+      "dataset_id": "1ca0a83c-7af9-4e42-87a7-8a12dbbd8530",
+      "name": "Provincial Oil and Gas Tenure Registry Extract (non-confidential records) — payment_term_types.csv",
+      "source_url": "https://open.canada.ca/data/en/dataset/300c0980-b5e3-4202-b0da-d816f14fadad",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - British Columbia; source: Government of British Columbia",
+      "sha256": "037c3e38f6d39b29a20fa352fa08a5ffe8befdb4c6e1a4ddf32f6a2aac97db2e",
+      "entity_count": 7,
+      "entity_types": [
+        "tenure_code_value"
+      ]
+    },
+    {
+      "dataset_id": "c8af5d6d-c473-4a1b-8da2-46ad28f11437",
+      "name": "Provincial Oil and Gas Tenure Registry Extract (non-confidential records) — secondary_term_authorities.csv",
+      "source_url": "https://open.canada.ca/data/en/dataset/300c0980-b5e3-4202-b0da-d816f14fadad",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - British Columbia; source: Government of British Columbia",
+      "sha256": "9a650b779b2daa18548e1ab084ea821af15b5e25831c1b25f2b68efea1194b1b",
+      "entity_count": 30,
+      "entity_types": [
+        "tenure_code_value"
+      ]
+    },
+    {
+      "dataset_id": "9197cda4-3d8d-42c2-92e9-7a008ff19b9a",
+      "name": "Provincial Oil and Gas Tenure Registry Extract (non-confidential records) — standard_zones.csv",
+      "source_url": "https://open.canada.ca/data/en/dataset/300c0980-b5e3-4202-b0da-d816f14fadad",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - British Columbia; source: Government of British Columbia",
+      "sha256": "1a60fc367ac90999b258996fea4c49c852707637a77b601fe747716cf7ccaaa1",
+      "entity_count": 253,
+      "entity_types": [
+        "tenure_code_value"
+      ]
+    },
+    {
+      "dataset_id": "6cab05b6-112e-442c-b152-517f197fde1c",
+      "name": "Provincial Oil and Gas Tenure Registry Extract (non-confidential records) — status_types.csv",
+      "source_url": "https://open.canada.ca/data/en/dataset/300c0980-b5e3-4202-b0da-d816f14fadad",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - British Columbia; source: Government of British Columbia",
+      "sha256": "d35d26ee0059280d9c84017b6f987010b18157313a6e52f7fce4f3eb0890b786",
+      "entity_count": 7,
+      "entity_types": [
+        "tenure_code_value"
+      ]
+    },
+    {
+      "dataset_id": "044377c9-ee94-4d35-bd15-5a844b96e0b1",
+      "name": "Provincial Oil and Gas Tenure Registry Extract (non-confidential records) — strata_types.csv",
+      "source_url": "https://open.canada.ca/data/en/dataset/300c0980-b5e3-4202-b0da-d816f14fadad",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - British Columbia; source: Government of British Columbia",
+      "sha256": "51f287328880905fc8be1df1054cfb5f987c817a21698e161a27cd4868d17e8e",
+      "entity_count": 11,
+      "entity_types": [
+        "tenure_code_value"
+      ]
+    },
+    {
+      "dataset_id": "60d34834-daca-4f61-800f-d9a054f5e56f",
+      "name": "Provincial Oil and Gas Tenure Registry Extract (non-confidential records) — tenure_types.csv",
+      "source_url": "https://open.canada.ca/data/en/dataset/300c0980-b5e3-4202-b0da-d816f14fadad",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - British Columbia; source: Government of British Columbia",
+      "sha256": "d73964750370649d8edbc5089f5ab53a2c550fa80f516460c6593344f6cb8019",
+      "entity_count": 17,
+      "entity_types": [
+        "tenure_code_value"
+      ]
+    },
+    {
+      "dataset_id": "a579362c-5d9d-452c-9a0b-34953ac6d939",
+      "name": "Provincial Oil and Gas Tenure Registry Extract (non-confidential records) — unit_agreements.csv",
+      "source_url": "https://open.canada.ca/data/en/dataset/300c0980-b5e3-4202-b0da-d816f14fadad",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - British Columbia; source: Government of British Columbia",
+      "sha256": "1f288e440ac7bf4ff3422982f19915485e2cbc67464e1fbd0219bdf86628c082",
+      "entity_count": 47,
+      "entity_types": [
+        "tenure_code_value"
+      ]
+    },
+    {
+      "dataset_id": "b9c4f832-bba8-4b46-81ad-c0024464cc2f",
+      "name": "Renewable Energy Approval Projects — renewable_energy_projects_2025.csv",
+      "source_url": "https://open.canada.ca/data/en/dataset/9d3cf9bc-4aad-4177-9698-95f79349b551",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Open Government Licence - Ontario; source: Government of Ontario",
+      "sha256": "4268354a8b4d784d2747ee1fe4d9686402b9862f0db50f0aa443a8d849819d7f",
+      "entity_count": 226,
+      "entity_types": [
+        "renewable_energy_approval_project"
+      ]
+    },
+    {
+      "dataset_id": "268eaa3d-ac7e-4cd7-949a-34bfdc277e98",
+      "name": "USGS Critical Mineral Deposits v3, 2026",
+      "source_url": "https://www.usgs.gov/data/critical-mineral-deposits-united-states-ver-30-september-2026",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "CC0 1.0 Universal, as marked on the USGS data release.; source: U.S. Geological Survey",
+      "sha256": "21b47dea34f05397c47a8c6e86e069d0cd0ffb489bcfeb1ff28a693ff1a1aa95",
+      "entity_count": 1271,
+      "entity_types": [
+        "critical_mineral_deposit"
+      ]
+    },
+    {
+      "dataset_id": "613e3156-b321-4e1c-ad1e-66edd6ac451f",
+      "name": "USGS Energy Geochemistry Database v2.0 (Texas analyses)",
+      "source_url": "https://www.usgs.gov/data/energy-geochemistry-database-ver-20-september-2026",
+      "data_as_of": "2023-12-31",
+      "rights_state": "documented",
+      "terms_label": "CC0 1.0 Universal; source: U.S. Geological Survey",
+      "sha256": "07ec2f76ad6600772c033532062a43fdd311ad09b594149bdd040bcd77e7997e",
+      "entity_count": 114320,
+      "entity_types": [
+        "geochemistry_analysis"
+      ]
+    },
+    {
+      "dataset_id": "56bdfd33-d5ba-4f31-b3a8-e6cd9357eb39",
+      "name": "USGS Energy Geochemistry Database v2.0 (Texas samples)",
+      "source_url": "https://www.usgs.gov/data/energy-geochemistry-database-ver-20-september-2026",
+      "data_as_of": "2023-12-31",
+      "rights_state": "documented",
+      "terms_label": "CC0 1.0 Universal; source: U.S. Geological Survey",
+      "sha256": "4a7bab899995ff83d41544f555db4061cacfaab574b78b1b8a6944b2eddca537",
+      "entity_count": 6164,
+      "entity_types": [
+        "geochemistry_sample"
+      ]
+    },
+    {
+      "dataset_id": "6c7866e8-8790-4ea3-9ce9-ff129cb5c6ea",
+      "name": "USGS National Mine Waste Inventory, version 2.0 polygon snapshot — usgs_national_mine_waste_v2_polygons.geojson",
+      "source_url": "https://www.usgs.gov/data/national-mine-waste-inventory",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Creative Commons CC0 1.0 Universal, as marked on the USGS release.; source: U.S. Geological Survey",
+      "sha256": "371e6e0083467a053d7894021631cea230c6a22bd219778e69328a8f743a1cfb",
+      "entity_count": 764,
+      "entity_types": [
+        "mine_waste_site"
+      ]
+    },
+    {
+      "dataset_id": "6c155316-4c43-4cd5-9c09-afd86b1465a1",
+      "name": "USGS Produced Waters Geochemical Database v3, Texas samples, 2026-11-30 snapshot",
+      "source_url": "https://data.usgs.gov/datacatalog/data/USGS%3A64fa1e71d34ed30c2054ea11",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "CC0 1.0 Universal; USGS service item states public domain and no restrictions; include requested USGS acknowledgment.; source: U.S. Geological Survey",
+      "sha256": "a2f98414fb5be998f7637766581738e622fd32484165cff8cd2b26f94cafca5d",
+      "entity_count": 18844,
+      "entity_types": [
+        "produced_water_geochemistry_sample"
+      ]
+    },
+    {
+      "dataset_id": "235437c9-35f1-46a1-bae8-35aa5d7f1334",
+      "name": "United States Wind Turbine Database v9.1, Texas, Scurry County — uswtdb_scurry_county_tx.geojson",
+      "source_url": "https://energy.usgs.gov/api/uswtdb/v1/turbines",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "Public domain; USGS requests attribution to the USGS, American Clean Power Association, and LBNL.; source: U.S. Geological Survey, American Clean Power Association, and Lawrence Berkeley National Laboratory",
+      "sha256": "d58c0b7bc012b1f69d630de0a870249064450c6891c97b4692baf457fcefaf5b",
+      "entity_count": 685,
+      "entity_types": [
+        "wind_turbine"
+      ]
+    },
+    {
+      "dataset_id": "397f6b1c-6fd9-4bd5-8ca7-184f6bb5076d",
+      "name": "usgs_dowdb_2026_andrews_texas_orphan_wells — usgs_dowdb_2026_andrews_texas_orphan_wells.geojson",
+      "source_url": "https://www.usgs.gov/data/united-states-documented-orphaned-well-database-2026",
+      "data_as_of": null,
+      "rights_state": "documented",
+      "terms_label": "CC0 1.0 Universal (USGS DOWDB 2026); source:",
+      "sha256": "64ea15ff53434b45add5cf26d709852e3e956059d9a1d38239eb110540451aac",
+      "entity_count": 27,
+      "entity_types": [
+        "documented_orphan_well"
+      ]
+    }
+  ],
+  "method": "Live registry metadata was compared against all 20 candidate names and logical output hashes. Candidate outputs were decompressed and their full published-field rows were hashed for exact cross-output duplicates, excluding only generated source_key and source_file_row lineage fields. Partial thematic overlap is documented per row in the application-fit matrix."
+}

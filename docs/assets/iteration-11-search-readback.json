@@ -1,0 +1,41 @@
+{
+  "observed_at_utc": "2026-11-30T05:04:27.972363+00:00",
+  "browser_url": "http://127.0.0.1:4173/",
+  "page_title": "OpenEnergy Intelligence Â· Field Desk",
+  "device_pixel_ratio": 1.2,
+  "searches": [
+    {
+      "label": "South Central gas storage",
+      "series_id": "NW2_EPG0_SWO_R33_BCF",
+      "visible_registry_count": 882,
+      "visible_attribute_filter": "NW2_EPG0_SWO_R33_BCF",
+      "first_row": "ENERGY_MARKET_OBSERVATION\nSouth Central total working gas\nEIA:NW2_EPG0_SWO_R33_BCF:2010-01-01 · EIA South Central weekly working-gas inventory — total, salt and nonsalt\n680fbd70-a355-48e4-b56c-6955f7d0aaf5",
+      "display_note": "Showing 250 of 882 rows. Narrow the filter to inspect more.",
+      "screenshot": "docs/assets/iteration-11-total-search.jpg",
+      "screenshot_bytes": 137851,
+      "screenshot_sha256": "2f9577429a6afede11c8bd2798679440f5bde5bdd611d5f1f274215857459315"
+    },
+    {
+      "label": "South Central salt storage",
+      "series_id": "NW2_EPG0_SSO_R33_BCF",
+      "visible_registry_count": 882,
+      "visible_attribute_filter": "NW2_EPG0_SSO_R33_BCF",
+      "first_row": "ENERGY_MARKET_OBSERVATION\nSouth Central salt working gas\nEIA:NW2_EPG0_SSO_R33_BCF:2010-01-01 · EIA South Central weekly working-gas inventory — total, salt and nonsalt\na8309fff-064f-4417-ab3a-2d6f058ace1e",
+      "display_note": "Showing 250 of 882 rows. Narrow the filter to inspect more.",
+      "screenshot": "docs/assets/iteration-11-salt-search.jpg",
+      "screenshot_bytes": 137518,
+      "screenshot_sha256": "d2b03444e0197f953276150b18a13b903cf9ff39242d69d6bcdba46864de1dbe"
+    },
+    {
+      "label": "South Central nonsalt storage",
+      "series_id": "NW2_EPG0_SNO_R33_BCF",
+      "visible_registry_count": 882,
+      "visible_attribute_filter": "NW2_EPG0_SNO_R33_BCF",
+      "first_row": "ENERGY_MARKET_OBSERVATION\nSouth Central nonsalt working gas\nEIA:NW2_EPG0_SNO_R33_BCF:2010-01-01 · EIA South Central weekly working-gas inventory — total, salt and nonsalt\n7be51fed-f291-436f-ad80-ee9207ddff33",
+      "display_note": "Showing 250 of 882 rows. Narrow the filter to inspect more.",
+      "screenshot": "docs/assets/iteration-11-nonsalt-search.jpg",
+      "screenshot_bytes": 129643,
+      "screenshot_sha256": "7b82e8e58bf678eb77581492d9e4d2c27d502cf864c03beb05ffc66a20949e90"
+    }
+  ]
+}

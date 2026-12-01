@@ -1,0 +1,70 @@
+{
+  "family": "production",
+  "dataset": "Historical Canadian Provincial Marketable Natural Gas Production",
+  "publisher": "Canada Energy Regulator",
+  "license": "Open Government Licence - Canada",
+  "license_url": "https://open.canada.ca/en/open-government-licence-canada",
+  "attribution": "Canada Energy Regulator, Historical Canadian Provincial Marketable Natural Gas Production.",
+  "catalog_record": "https://open.canada.ca/data/en/dataset/3bb59253-94d9-47e7-893d-5a794496e931",
+  "catalog_modified": "2026-11-12T20:02:28.928248",
+  "source_url": "https://www.cer-rec.gc.ca/open/energy/historical-canadian-provincial-marketable-natural-gas-production.csv",
+  "source_cache_file": "data/reference/downloads/cer_marketable_natural_gas_by_province.csv",
+  "source_sha256": "5068d8691f72c682e3328c3483bfea5179200044ff3bc1a82ab83523c687877b",
+  "source_bytes": 249972,
+  "source_last_modified": null,
+  "source_vintage_note": "Raw source bytes are preserved in the Git-ignored downloads cache; the tracked table preserves source rows and fields, is encoded as UTF-8, and adds a derived source_key column for Data Registry import.",
+  "scope": "Monthly marketable natural-gas production series by province, from 2000 to the most current available month per province.",
+  "workflow_mapping": "Adds a gas actual-series candidate for production-history-backtest; the workflow still requires user-supplied forecast bounds.",
+  "key_fields": [
+    "Date",
+    "Province"
+  ],
+  "derived_source_key": {
+    "field": "source_key",
+    "configured_key_fields": [
+      "Date",
+      "Province"
+    ],
+    "fallback_rows_without_complete_key_fields": 4478,
+    "duplicate_key_groups": 0,
+    "rows_with_duplicate_configured_key": 0,
+    "method": "published key fields are ordered as listed in key_fields; short composites remain readable, longer composites use a 64-bit SHA-256 key; duplicate composites append a row digest, and exact repeated rows append a 1-based occurrence ordinal"
+  },
+  "registry_import": {
+    "entity_type": "production_series_observation",
+    "source_key_field": "source_key",
+    "name_field": "Province",
+    "status": "artifact-only; database import has not been run"
+  },
+  "fields": [
+    "Date",
+    "Unit",
+    "Region",
+    "Value",
+    "source_key"
+  ],
+  "csv_validation": {
+    "source_fields": [
+      "Date",
+      "Unit",
+      "Region",
+      "Value"
+    ],
+    "encoding_used_for_validation": "utf-8-sig",
+    "empty_unnamed_source_columns_removed": [],
+    "nonempty_unnamed_source_columns_renamed": [],
+    "applied_to_tracked_output": false,
+    "derived_source_key_added": true,
+    "tracked_output_encoding": "UTF-8"
+  },
+  "record_count": 4478,
+  "limitations": [
+    "Province-level derived marketable gas, not well-head/raw gas or asset-level production.",
+    "Provincial source methods and reported units should be checked in the included source data dictionary before cross-province comparison."
+  ],
+  "output_file": "canada/cer/marketable_natural_gas_by_province.csv",
+  "output_bytes": 330583,
+  "output_sha256": "016d3c9acc3ce858323dcab32e271ad09b1584fb0e8030d5631eb04f66c6f0ea",
+  "retrieved_at_utc": "2026-11-30T01:24:36+00:00",
+  "source_row_count": 4478
+}

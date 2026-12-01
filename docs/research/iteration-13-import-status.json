@@ -1,0 +1,21 @@
+{
+  "schema": "openenergy-iteration13-import-status-v1",
+  "plan_revision": "iter13-plan-r3",
+  "checked_at_utc": "2026-11-30T09:19:02.933618+00:00",
+  "check_type": "pre-import local cache inspection plus live Registry GET; this audit makes no POST/import request",
+  "registry_api": "http://127.0.0.1:4173/api/v1/registry/datasets",
+  "registry_dataset_count": 71,
+  "registry_record_count": 501541,
+  "candidate_output_count": 20,
+  "candidate_output_rows": 123008,
+  "candidate_dataset_names_present": [],
+  "candidate_logical_hashes_present": [],
+  "candidate_name_matches": 0,
+  "candidate_hash_matches": 0,
+  "import_requests_issued_by_this_audit": 0,
+  "inspection_registry_imported": false,
+  "iteration13_cache_bytes": 16688442,
+  "iteration13_cache_limit_bytes": 20971520,
+  "iteration13_cache_headroom_bytes": 4283078,
+  "status": "pre-import; no candidate dataset is present in the live Registry"
+}

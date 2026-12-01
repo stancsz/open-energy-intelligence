@@ -1,0 +1,27 @@
+{
+  "dataset": "EIA-860 Annual Electric Generator Report, 2025 Texas plant extract",
+  "publisher": "U.S. Energy Information Administration",
+  "license": "U.S. federal government work; EIA content is public domain. Excludes any third-party material and logos.",
+  "attribution": "Source: U.S. Energy Information Administration, Form EIA-860, 2025.",
+  "source_page": "https://www.eia.gov/electricity/data/eia860/index.php",
+  "source_file_url": "https://www.eia.gov/electricity/data/eia860/xls/eia8602025.zip",
+  "source_file": "eia860_2025.zip",
+  "source_sha256": "2b27929d26cc1da9ad6a530da1cac6718cd8496098ee560c4d47cfffd96d08ba",
+  "source_worksheets": [
+    "2___Plant_Y2025.xlsx / Plant",
+    "3_1_Generator_Y2025.xlsx / Operable"
+  ],
+  "scope": "Texas (state code TX) plant rows. Plant rows are joined to the general Operable generator sheet on Plant Code; generator capacity mix is a reported-unit aggregate, not observed generation.",
+  "coordinate_note": "Plant latitude/longitude are retained as raw source attributes. The Plant sheet does not provide a coordinate reference datum; this extract does not create point geometry or assert WGS84.",
+  "attribution_url": "https://www.eia.gov/about/copyrights_reuse.php",
+  "counts": {
+    "all_plant_rows_in_source": 17349,
+    "texas_plant_rows": 1533,
+    "texas_generator_rows_in_operable_sheet": 2383,
+    "texas_plants_with_blank_coordinate_fields": 1
+  },
+  "record_count": 1533,
+  "generated_at_utc": "2026-11-29T23:57:49+00:00",
+  "output_file": "eia860_2025_texas_plant_registry.csv",
+  "output_sha256": "40f0712a7461ee1fde61b24339584925f0395d20c4381a9d6988d77b139dca4d"
+}

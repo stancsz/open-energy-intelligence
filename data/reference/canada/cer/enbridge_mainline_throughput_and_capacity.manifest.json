@@ -1,0 +1,98 @@
+{
+  "family": "midstream",
+  "dataset": "Pipeline Throughput and Capacity Data",
+  "publisher": "Canada Energy Regulator",
+  "license": "Open Government Licence - Canada",
+  "license_url": "https://open.canada.ca/en/open-government-licence-canada",
+  "attribution": "Canada Energy Regulator, Pipeline Throughput and Capacity Data, Enbridge Canadian Mainline.",
+  "catalog_record": "https://open.canada.ca/data/en/dataset/dc343c43-a592-4a27-8ee7-c77df56afb34",
+  "catalog_modified": "2026-11-26T15:20:51.373414",
+  "source_url": "https://www.cer-rec.gc.ca/open/energy/throughput-capacity/enbridge-mainline-throughput-and-capacity.csv",
+  "source_cache_file": "data/reference/downloads/cer_enbridge_mainline_throughput.csv",
+  "source_sha256": "207b7881930ec474b2aa2c154b973975f31369bdc7872e40fe088925c0bead25",
+  "source_bytes": 364556,
+  "source_last_modified": null,
+  "source_vintage_note": "Raw source bytes are preserved in the Git-ignored downloads cache; the tracked table preserves source rows and fields, is encoded as UTF-8, and adds a derived source_key column for Data Registry import.",
+  "scope": "Full published monthly throughput and reported capacity data for the CER-regulated Enbridge Canadian Mainline system.",
+  "workflow_mapping": "System-level reference for midstream-netback scenarios after converting to a consistent unit and selecting a matching product/key point; user costs and contract terms remain external inputs.",
+  "key_fields": [
+    "Date",
+    "Pipeline",
+    "Key Point",
+    "Direction Of Flow",
+    "Product"
+  ],
+  "derived_source_key": {
+    "field": "source_key",
+    "configured_key_fields": [
+      "Date",
+      "Pipeline",
+      "Key Point",
+      "Direction Of Flow",
+      "Product"
+    ],
+    "fallback_rows_without_complete_key_fields": 488,
+    "duplicate_key_groups": 237,
+    "rows_with_duplicate_configured_key": 474,
+    "method": "published key fields are ordered as listed in key_fields; short composites remain readable, longer composites use a 64-bit SHA-256 key; duplicate composites append a row digest, and exact repeated rows append a 1-based occurrence ordinal"
+  },
+  "registry_import": {
+    "entity_type": "pipeline_flow_observation",
+    "source_key_field": "source_key",
+    "name_field": "Pipeline",
+    "status": "artifact-only; database import has not been run"
+  },
+  "fields": [
+    "Date",
+    "Month",
+    "Year",
+    "Company",
+    "Pipeline",
+    "Key Point",
+    "Latitude",
+    "Longitude",
+    "Direction Of Flow",
+    "Trade Type",
+    "Product",
+    "Throughput (1000 m3/d)",
+    "Nameplate Capacity (1000 m3/d)",
+    "Available Capacity (1000 m3/d)",
+    "Reason For Variance",
+    "source_key"
+  ],
+  "csv_validation": {
+    "source_fields": [
+      "Date",
+      "Month",
+      "Year",
+      "Company",
+      "Pipeline",
+      "Key Point",
+      "Latitude",
+      "Longitude",
+      "Direction Of Flow",
+      "Trade Type",
+      "Product",
+      "Throughput (1000 m3/d)",
+      "Nameplate Capacity (1000 m3/d)",
+      "Available Capacity (1000 m3/d)",
+      "Reason For Variance"
+    ],
+    "encoding_used_for_validation": "utf-8-sig",
+    "empty_unnamed_source_columns_removed": [],
+    "nonempty_unnamed_source_columns_renamed": [],
+    "applied_to_tracked_output": false,
+    "derived_source_key_added": true,
+    "tracked_output_encoding": "UTF-8"
+  },
+  "record_count": 2335,
+  "limitations": [
+    "Key-point volumes and capacities use the source unit 1000 m3/d; directions, products, and reporting schemas differ between systems.",
+    "Not a live nomination, tariff, pipeline topology, contract capacity, or parcel-level service guarantee."
+  ],
+  "output_file": "canada/cer/enbridge_mainline_throughput_and_capacity.csv",
+  "output_bytes": 420339,
+  "output_sha256": "d1881eac2c1cad0630b7878a15ad271536aed78dfacb03652045838d902fcdc3",
+  "retrieved_at_utc": "2026-11-30T01:24:38+00:00",
+  "source_row_count": 2335
+}

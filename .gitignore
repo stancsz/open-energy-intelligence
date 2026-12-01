@@ -8,7 +8,10 @@ __pycache__/
 node_modules/
 dist/
 web/tsconfig.tsbuildinfo
+.ui-test-results/
 coverage/
 .DS_Store
 data/imports/
+data/reference/downloads/
+data/reference/canada/bc/well_surface_hole_applications.geojson
 *.log

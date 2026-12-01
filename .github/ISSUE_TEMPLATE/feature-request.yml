@@ -1,0 +1,34 @@
+name: Feature request
+description: Propose an energy-data workflow improvement.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: user-task
+    attributes:
+      label: User and task
+      description: Who needs to do what, and what decision or artifact should result?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Observable acceptance criteria
+      description: Describe specific inputs, expected outputs, and failure cases.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Public source or format
+      description: Add an authoritative public URL if one is involved; explain any known terms or license limits.
+    validations:
+      required: false
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Data rights, precision, or operational limits
+      description: Note what must remain unknown, approximate, private, or human-reviewed.
+    validations:
+      required: false
