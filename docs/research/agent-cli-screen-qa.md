@@ -2,7 +2,7 @@
 
 **Candidate:** `agent-first-cli-screening-r4-final`, commit `379eefb3e2f821cdddd930b8d662e1f8064816a1`, tree `92ca3ca5f502a719f6aef65ef4d3dd00e564f99f`
 **Acceptance target:** `docs/plans/agent-first-cli-screening.md` (r4)  
-**Status:** local acceptance checks passed; Spot Advisor ACCEPT recorded for commit `379eefb3e2f821cdddd930b8d662e1f8064816a1`; remote CI receipt pending.
+**Status:** local acceptance checks passed; Spot Advisor ACCEPT recorded for commit `379eefb3e2f821cdddd930b8d662e1f8064816a1`; [PR #1](https://github.com/stancsz/open-energy-intelligence/pull/1) is open. Hosted [quality-gates run 46570566233](https://github.com/stancsz/open-energy-intelligence/actions/runs/46570566233) passed backend and frontend for commit `dc6fdb01741d017dd9d853ef6b8cc433586ca7ee`; the PR workflow re-runs on later branch updates.
 
 **Spot Advisor final QA:** `ACCEPT` for commit `379eefb3e2f821cdddd930b8d662e1f8064816a1` / tree `92ca3ca5f502a719f6aef65ef4d3dd00e564f99f`, model `gpt-6-luna`, high effort; request `resp_07e6ef8573140920016b0e41d9b6c087d0bb0ef14ae249171e`, consultation `b3a0b37da6a543299afe7b1bc3cc6fe3`. An earlier response asked for exact README evidence; the final reviewed quickstart lines 21, 27, and 30. A follow-up initially named the base SHA, so the final request explicitly corrected and verified the candidate commit/tree. The Advisor runner exposes no Fast-mode setting.
 
