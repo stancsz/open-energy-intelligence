@@ -1,10 +1,10 @@
 # Agent CLI screening: final QA evidence
 
-**Candidate:** `agent-first-cli-screening-r4-final`  
+**Candidate:** `agent-first-cli-screening-r4-final`, commit `379eefb3e2f821cdddd930b8d662e1f8064816a1`, tree `92ca3ca5f502a719f6aef65ef4d3dd00e564f99f`
 **Acceptance target:** `docs/plans/agent-first-cli-screening.md` (r4)  
-**Status:** local acceptance checks passed; Spot Advisor ACCEPT recorded for candidate tree `a6640bd1a2aa524e3167c8166e0f9e61bd3fca7b`; remote CI receipt pending.
+**Status:** local acceptance checks passed; Spot Advisor ACCEPT recorded for commit `379eefb3e2f821cdddd930b8d662e1f8064816a1`; remote CI receipt pending.
 
-**Spot Advisor final QA:** `ACCEPT`, model `gpt-6-luna`, high effort; request `resp_061cafa9164880e8016b0e3b4ff22487d09bb54067e9e91389`, consultation `ba2529322bb1486e96f0491d261b95cb`. The Advisor runner exposes no Fast-mode setting.
+**Spot Advisor final QA:** `ACCEPT` for commit `379eefb3e2f821cdddd930b8d662e1f8064816a1` / tree `92ca3ca5f502a719f6aef65ef4d3dd00e564f99f`, model `gpt-6-luna`, high effort; request `resp_07e6ef8573140920016b0e41d9b6c087d0bb0ef14ae249171e`, consultation `b3a0b37da6a543299afe7b1bc3cc6fe3`. An earlier response asked for exact README evidence; the final reviewed quickstart lines 21, 27, and 30. A follow-up initially named the base SHA, so the final request explicitly corrected and verified the candidate commit/tree. The Advisor runner exposes no Fast-mode setting.
 
 **QA digest:** Codex CLI `0.154.0` / `gpt-5.6-luna` exited `0`; repo `.venv` recovered the missing system `pyproj`. Independent checks passed for 53 unique EPSG:4326 incidents, type/bbox, CSV/receipt hashes, source rights, and the centroid caveat. Gates: 136 backend tests, Vite build, audit zero. Data: 86 tracked files / 49.55 MiB (<50 MiB); disputed BC GeoJSON is absent under `.gitignore:16`; its [tracked rights sidecar](../../data/reference/canada/bc/well_surface_hole_applications.manifest.json) remains held out pending reconciliation. Human baseline unmeasured.
 
@@ -51,7 +51,7 @@ CSV, receipt, Codex transcript, prompt, exit code and independent-check JSON are
 
 The saved agent report at `data/reference/downloads/agent-cli-screen/final/codex-captured/codex-stderr.txt:1489` says no incident-to-pipeline attribution was inferred. A tracked `git grep` over README/plan/CLI/API found only cautions and source-field review candidates: [`README.md`](../../README.md) disclaims attribution, `backend/app/cli.py` says proximity is not evidence, and `backend/app/main.py` disables automatic links, requires exact source-field equality, and limits matches to reviewable candidates. No causal or automatic incident-to-pipeline attribution is claimed.
 
-The tracked README/plan savings search found only baseline-pending statements: [`README.md`](../../README.md) and [`README.zh-CN.md`](../../README.zh-CN.md) defer measurement, and the plan makes no 90% or saved-minutes claim. No quantified savings claim is made. The agent report also says it did not call Spot Advisor for the CLI-only task; host orchestration owns that separate sign-off, and final QA acceptance is pending.
+The tracked README/plan savings search found only baseline-pending statements: [`README.md`](../../README.md) and [`README.zh-CN.md`](../../README.zh-CN.md) defer measurement, and the plan makes no 90% or saved-minutes claim. No quantified savings claim is made. The agent report also says it did not call Spot Advisor for the CLI-only task; host orchestration owns that separate sign-off. The final host-level QA sign-off is recorded above for the exact candidate commit and tree.
 
 ## Next capability gate
 
