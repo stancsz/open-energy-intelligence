@@ -2,7 +2,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-OpenEnergy Intelligence is an agent-first, local-first project. Its first executable workflow lets Codex or another coding agent screen already-imported energy records, return a provenance-bearing shortlist, and independently check the saved artifact. A person can review the evidence after the agent finishes.
+An agent may finish a production backtest but still leave an analyst without a saved receipt when its host blocks file writes. OpenEnergy gives agents local CLI and MCP workflows for backtesting and asset screening, with results they can independently verify.
 
 This is an independent clean-room project inspired by public descriptions of energy data workflows. It is not affiliated with Enverus or the Texas Railroad Commission (RRC). It contains no vendor source code, private product data, restricted credentials, or redistributed regulator files. **The bundled map fixture is synthetic and must not be used for operational decisions.**
 
@@ -29,6 +29,47 @@ $env:DATABASE_URL = "postgresql://openenergy:openenergy-dev-only@127.0.0.1:15436
 
 **Expected result:** exit `0` with an `openenergy.asset-screen/v1` receipt, `record_count: 53`, and both files at the requested paths. Codex independently checks rows/keys, bbox/type and SHA, then reports source/location caveats. Zero matches succeed; errors return JSON `code` and `next_action` on stderr. See the [agent CLI contract](docs/research/agent-cli-screen-contract.md) for fields, limits and recovery actions.
 
+## Quickstart: run a production-history backtest through Codex MCP
+
+This calculation uses only the inputs in the request. It does not need Docker, a database, internet access, vendor credentials, or human approval. Install the optional MCP SDK, then register the local stdio server from the repository root:
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r backend\requirements-mcp.txt
+codex mcp add openenergy -- .\.venv\Scripts\python.exe -m backend.app.mcp_server
+```
+
+Restart Codex after adding the server. **Caller and request:** ask Codex: “Use the OpenEnergy MCP server only. List the available workflow, describe `production-history-backtest`, then run the three-month example below. Save the complete returned envelope as `data/reference/downloads/iteration15/production-history-backtest.json` if your host allows writes to that path; otherwise return the full envelope and say the receipt was not saved. Independently recompute MAE, RMSE, WAPE, bias, MAPE and interval coverage from the inputs. Report the source-reference and calibration limitations. Do not call an HTTP API or wait for human approval.”
+
+**Invocation:** call `list_workflows`, `describe_workflow` with `workflow_id: "production-history-backtest"`, then `run_workflow` with:
+
+```json
+{
+  "workflow_id": "production-history-backtest",
+  "inputs": {
+    "series_name": "Synthetic producing well backtest",
+    "product": "oil",
+    "observations": [
+      {"period":"2026-01","actual_volume":"1500","low_forecast_volume":"1400","central_forecast_volume":"1500","high_forecast_volume":"1600","actual_source_ref":"synthetic:actual-2026-01","forecast_source_ref":"synthetic:forecast-2026-01"},
+      {"period":"2026-02","actual_volume":"1400","low_forecast_volume":"1300","central_forecast_volume":"1380","high_forecast_volume":"1450","actual_source_ref":"synthetic:actual-2026-02","forecast_source_ref":"synthetic:forecast-2026-02"},
+      {"period":"2026-03","actual_volume":"1290","low_forecast_volume":"1200","central_forecast_volume":"1300","high_forecast_volume":"1400","actual_source_ref":"synthetic:actual-2026-03","forecast_source_ref":"synthetic:forecast-2026-03"}
+    ]
+  }
+}
+```
+
+**Expected result:** a complete JSON result with normalized inputs, calculated metrics, units, method, limitations, preserved source references, workflow/engine versions, and input/output SHA-256 digests. Check MAE `10`, RMSE `12.909944`, WAPE `0.72%`, bias `-0.24%`, MAPE `0.73%`, and inclusive low/high coverage `100.00%`. Recompute the metrics independently before accepting the result. Ask Codex to save the envelope as a receipt only when its host allows writes to that path; if writing is blocked, it must return the full envelope and explicitly report that no receipt was saved. Source references are caller-supplied labels, not verified documents; low/high bounds are not probability intervals. Validation errors name the offending field or period and provide a recovery hint. See the [workflow engine evidence and limitations](docs/research/workflow-engine.md#agent-mcp-execution).
+
+The agent receives and checks the result directly. A saved receipt is optional and depends on the host's file-write policy:
+
+```mermaid
+flowchart TD
+    agent["Codex agent"] -->|stdio MCP| server["OpenEnergy MCP"]
+    server --> engine["Decimal engine"]
+    engine -->|result| agent
+    agent --> verify["Independent check"]
+    agent -.->|"if host allows writes"| receipt["JSON receipt"]
+```
+
 For a human to inspect the completed sample, open [the local evidence viewer](http://127.0.0.1:4181/?demo=saskatchewan-corridor) after the agent run. It is optional and is not part of the agent task. Pipeline lines are publisher-described best-fit mapping geometry; some legacy incidents use a legal-subdivision centroid. These records do not establish incident-to-pipeline attribution.
 
 Recoverable CLI error codes:
@@ -43,7 +84,7 @@ Recoverable CLI error codes:
 
 The demo stack is isolated and remains available for review. Stop its containers with `docker compose -p oe-agent-cli-screen down`; this preserves its database volume.
 
-The product's current agent-first pivot is local, versioned production forecasting. It proceeds only after the screening task passes real-agent and independent checks; the forecast gate is deterministic replay with identical versioned output hashes. Human time saved and percent effort removed remain unmeasured until a matched manual run counts review, corrections, exceptions, and progress checks. No 90% automation claim is made without that baseline.
+The next direction after this bounded backtest is not preselected: expand to another agent-executable workflow only after the held-out checks pass and target users confirm workflow execution is valuable relative to lawful data coverage. The present synthetic evaluation does not establish user value or time/cost savings. No 90% automation claim is made without a matched manual baseline.
 
 Report bugs or data coverage gaps through [GitHub Issues](https://github.com/stancsz/open-energy-intelligence/issues). Include the version, error `code`, and reproducible steps using synthetic or shareable data.
 
@@ -76,7 +117,7 @@ To stop the services while preserving the local database, run `docker compose do
 - Filters for text, record type, county, operator, source dataset and a drawn or precisely entered WGS84 map extent; record inspection with original attributes, reliability, datum, dataset terms, source URL and file digest.
 - Filtered CSV and GeoJSON export. Export includes source dataset, rights state, original attributes and provenance fields.
 - A responsive local map that renders point records and pipeline line geometries with an illustrative Texas outline for the synthetic demo; it uses no external tile service, geocoder or telemetry.
-- An optional stdio MCP server with structured, read-only tools for area search, source-record inspection and filtered CSV/GeoJSON shortlist export. Direct HTTP remains available; the same task in two AI clients and analyst-baseline timing are pending pilot checks. See [AI tool contract](docs/research/ai-tool-contract.md).
+- An optional stdio MCP server with structured asset search/inspect/export tools and local deterministic production-history backtest discovery/execution. The backtest returns a versioned, hash-bearing receipt without a database write or human approval. See the [AI tool contract](docs/research/ai-tool-contract.md) and [Iteration 15 evaluation](docs/research/iteration-15-evaluation.md).
 - A separate non-spatial entity registry for company, project, market, land, invoice or user-defined records. It preserves each source key and all submitted fields with dataset provenance; coordinates are not required.
 - Caller-selected exact-match candidates across two registry datasets, with visible ambiguity and source provenance. Candidate generation does not create links or establish identity. Submitted cross-dataset links remain proposed until a person confirms or rejects them; no fuzzy matching is performed.
 - Sixteen clean-room workflow modules: Arps production forecast, production-history backtest, field development schedule, mineral cashflow, land portfolio triage, midstream netback, OFS activity ranking, power site screening, interconnection queue triage, power-position scenarios, capital asset valuation, invoice exception audit, mineral check-stub reconciliation, mineral owner-decimal reconciliation, JIB statement reconciliation and emissions scenarios.

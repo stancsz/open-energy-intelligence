@@ -11,19 +11,22 @@ from typing import Annotated, Any, Literal, TypedDict
 from uuid import UUID
 
 from mcp.server import MCPServer
-from pydantic import Field
+from mcp.types import ToolAnnotations
+from pydantic import Field, ValidationError
 
 from backend.app import main as api
+from backend.app.workflows.contracts import ProductionBacktestInput
+from backend.app.workflows.engine import ENGINE_VERSION, WORKFLOWS, canonical_json, digest_json, validate_and_run
 
 
 server = MCPServer(
     "OpenEnergy Intelligence",
     instructions=(
-        "Read-only tools for searching imported local energy records, including "
-        "point records and line features, inspecting "
-        "record provenance, and exporting bounded shortlists. Never infer that "
-        "missing fields are absent from the underlying world; report dataset "
-        "coverage and record-level limitations from the returned data."
+        "Tools for local energy analysis. Asset tools only read already-imported "
+        "records. The production-history-backtest tool runs a deterministic "
+        "calculation on caller-supplied inputs and does not fetch data, write to "
+        "a database, or require human approval. Preserve source and unit limits "
+        "from its result; submitted source references are not independently verified."
     ),
 )
 
@@ -74,6 +77,99 @@ class ShortlistExportOutput(TypedDict):
     truncated: bool
 
 
+class WorkflowCatalogOutput(TypedDict):
+    count: int
+    engine_version: str
+    items: list[dict[str, Any]]
+
+
+class WorkflowRunOutput(TypedDict):
+    workflow_id: str
+    workflow_version: str
+    engine_version: str
+    inputs: dict[str, Any]
+    output: dict[str, Any]
+    source_refs: list[str]
+    source_refs_verified: bool
+    input_sha256: str
+    output_sha256: str
+
+
+BACKTEST_WORKFLOW_ID = "production-history-backtest"
+SAFE_LOCAL_TOOL = ToolAnnotations(
+    read_only_hint=True,
+    destructive_hint=False,
+    idempotent_hint=True,
+    open_world_hint=False,
+)
+
+
+def _source_refs(inputs: dict[str, Any]) -> list[str]:
+    refs: list[str] = []
+    for observation in inputs["observations"]:
+        refs.extend((observation["actual_source_ref"].strip(), observation["forecast_source_ref"].strip()))
+    return refs
+
+
+@server.tool(annotations=SAFE_LOCAL_TOOL)
+def list_workflows() -> WorkflowCatalogOutput:
+    """List the agent-executable deterministic workflow currently available over MCP."""
+    definition = WORKFLOWS[BACKTEST_WORKFLOW_ID]
+    return {
+        "count": 1,
+        "engine_version": ENGINE_VERSION,
+        "items": [definition.public()],
+    }
+
+
+@server.tool(annotations=SAFE_LOCAL_TOOL)
+def describe_workflow(
+    workflow_id: Literal["production-history-backtest"],
+) -> dict[str, Any]:
+    """Return the workflow's strict input schema, example, versions, units and limitations."""
+    return WORKFLOWS[workflow_id].public()
+
+
+@server.tool(annotations=SAFE_LOCAL_TOOL)
+def run_workflow(
+    workflow_id: Literal["production-history-backtest"],
+    inputs: ProductionBacktestInput,
+) -> WorkflowRunOutput:
+    """Run the deterministic production history backtest without persisting to the API database.
+
+    The agent or its caller may save the returned envelope as a local replay receipt.
+    Source references are user-provided strings and are not fetched or verified.
+    """
+    raw_inputs = inputs.model_dump(mode="json")
+    try:
+        if len(canonical_json(raw_inputs)) > 1_000_000:
+            raise ValueError("inputs exceed the 1 MB workflow limit; reduce observations or reference lengths")
+        definition, normalized_inputs, output = validate_and_run(workflow_id, raw_inputs)
+    except ValidationError as exc:
+        details = "; ".join(
+            f"{'.'.join(str(part) for part in error['loc']) or 'inputs'}: {error['msg']}"
+            for error in exc.errors(include_url=False)
+        )
+        raise ValueError(f"workflow input validation failed: {details}. Correct the indicated field or period and retry.") from None
+    except (ValueError, ZeroDivisionError) as exc:
+        raise ValueError(str(exc)) from None
+    except OverflowError:
+        raise ValueError("inputs exceed the supported numeric range; reduce volume magnitudes and retry") from None
+
+    source_refs = _source_refs(normalized_inputs)
+    return {
+        "workflow_id": definition.workflow_id,
+        "workflow_version": definition.version,
+        "engine_version": ENGINE_VERSION,
+        "inputs": normalized_inputs,
+        "output": output,
+        "source_refs": source_refs,
+        "source_refs_verified": False,
+        "input_sha256": digest_json({"inputs": normalized_inputs, "source_refs": source_refs}),
+        "output_sha256": digest_json({"output": output}),
+    }
+
+
 def _uuid(value: str | None) -> UUID | None:
     if value is None:
         return None
@@ -83,7 +179,7 @@ def _uuid(value: str | None) -> UUID | None:
         raise ValueError("dataset_id must be a UUID") from None
 
 
-@server.tool()
+@server.tool(annotations=SAFE_LOCAL_TOOL)
 def search_assets(
     q: str | None = None,
     county: str | None = None,
@@ -117,7 +213,7 @@ def search_assets(
     )
 
 
-@server.tool()
+@server.tool(annotations=SAFE_LOCAL_TOOL)
 def inspect_asset(asset_id: str) -> AssetDetailOutput:
     """Read one imported record and its dataset provenance by local asset UUID."""
     try:
@@ -127,7 +223,7 @@ def inspect_asset(asset_id: str) -> AssetDetailOutput:
     return api.asset_detail(record_id)
 
 
-@server.tool()
+@server.tool(annotations=SAFE_LOCAL_TOOL)
 def export_shortlist(
     format: Literal["csv", "geojson"] = "csv",
     q: str | None = None,

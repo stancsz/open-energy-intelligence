@@ -1,0 +1,3 @@
+# Project follow-up
+
+- [ ] Before expanding beyond Iteration 15, ask one target analyst whether running a production-history backtest or obtaining lawful data coverage is the recurring blocker. If the analyst authorizes a representative same-task comparison, record the current workflow, a user-owned or rights-cleared input, the independently checked agent result, corrections and handoffs, and elapsed hands-on time; close this item with a dated, anonymized evidence note. This checks whether the agent-executable workflow solves a real task rather than assuming demand. It does not block the local synthetic acceptance gate.

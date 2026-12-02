@@ -55,6 +55,18 @@ The optional `POST /api/v1/workflows/jib-statement-reconciliation/import-csv` ad
 
 `input_sha256` hashes normalized workflow inputs plus the reference strings. `output_sha256` hashes the result together with the version and review-required envelope. The canonical encoding sorts object keys and disallows non-finite JSON numbers. Hashes make accidental changes detectable; they are not signatures, trusted timestamps or proof that a source is authentic.
 
+## Agent MCP execution
+
+The local stdio MCP server exposes three additional tools for one workflow only:
+
+- `list_workflows` discovers `production-history-backtest` and reports the engine version.
+- `describe_workflow` returns its strict JSON Schema, synthetic example, version, unit basis, execution mode and limitations.
+- `run_workflow` validates and runs the existing `production-history-backtest` contract and engine in-process. It does not call `POST /api/v1/workflow-runs`, open a database connection, fetch source references or wait for human review. It returns normalized inputs, output, preserved source-reference strings, workflow and engine versions, and canonical input/output SHA-256 digests. `source_refs_verified` is always `false`.
+
+The MCP caller may save the complete result envelope as a local JSON replay receipt. That explicit caller-side artifact is the only intended write for this task. The existing HTTP route remains available as the matched API baseline and continues to persist runs as `pending_review`; that API state must not be presented as the status of an MCP run. MCP validation rejects unknown fields and invalid periods/bounds with field-specific recovery detail. The tool supports this workflow only; it does not expose the other 15 registered calculations.
+
+See the [Codex MCP quickstart](../../README.md#quickstart-run-a-production-history-backtest-through-codex-mcp) and the [Iteration 15 matched evaluation](iteration-15-evaluation.md).
+
 ## Verification boundary
 
 The backend suite exercises every checked-in workflow example, principal formula cases, invalid shapes and selected exception paths. The production-history backtest and JIB reconciliation use exact Decimal arithmetic and preserve user-entered source-reference strings. The rebuilt Compose API reports the current engine version and workflow count in `implementation-status.md`. Unit basis describes submitted inputs; it does not verify source measurements or supply missing units. Backtest metrics evaluate the supplied frozen forecast; they do not establish statistical calibration, forecast accuracy on an independent holdout, customer value or financial return. The owner-decimal and JIB workflows are arithmetic only, not title or payment decisions.

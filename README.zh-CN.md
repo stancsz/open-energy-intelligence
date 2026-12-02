@@ -2,7 +2,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-OpenEnergy Intelligence 是面向 AI agent 的本地优先项目。首个可执行流程让 Codex 或其他编程 agent 筛选已导入的能源记录，返回带来源依据的短名单，并独立检查导出产物。Agent 完成后，人可以再查看证据。
+即使 agent 已完成产量回测，若主机禁止写文件，分析员仍可能拿不到保存的回执。OpenEnergy 为 agent 提供本地 CLI 和 MCP 流程来运行回测和资产筛选，并返回可独立核验的结果。
 
 这是依据公开产品描述独立实现的 clean-room 项目，与 Enverus 和德克萨斯州铁路委员会（RRC）均无关联。仓库不含供应商源代码、私有产品数据、受限凭据或重新分发的监管数据。**随附的虚构地图示例不能用于运营决策。**
 
@@ -29,6 +29,47 @@ $env:DATABASE_URL = "postgresql://openenergy:openenergy-dev-only@127.0.0.1:15436
 
 **Expected result:** 退出码 `0`，stdout 返回 `openenergy.asset-screen/v1` 回执，`record_count: 53`，并在指定路径生成两个文件。Codex 独立核对行数/来源键、范围/类型和 SHA，再汇报来源与位置警示。零条匹配也会成功；失败时 stderr 返回 JSON `code` 与 `next_action`。完整字段、上限和恢复方式见[Agent CLI 接口契约](docs/research/agent-cli-screen-contract.md)。
 
+## 快速开始：通过 Codex MCP 运行产量历史回测
+
+该计算只使用请求中提供的输入，不需要 Docker、数据库、联网、供应商凭证或人工批准。安装可选 MCP SDK 后，在仓库根目录注册本地 stdio 服务：
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r backend\requirements-mcp.txt
+codex mcp add openenergy -- .\.venv\Scripts\python.exe -m backend.app.mcp_server
+```
+
+添加后重启 Codex。**Caller and request:** 向 Codex 提出：“只使用 OpenEnergy MCP 服务。列出可用工作流，查看 `production-history-backtest` 的说明，然后运行下面的三个月示例。如果主机允许写入目标路径，就把完整结果保存为 `data/reference/downloads/iteration15/production-history-backtest.json`；否则返回完整结果并说明回执没有保存。从输入独立重算 MAE、RMSE、WAPE、偏差、MAPE 和区间覆盖率，并说明来源引用和校准方面的限制。不要调用 HTTP API，也不要等待人工批准。”
+
+**Invocation:** 依次调用 `list_workflows`、使用 `workflow_id: "production-history-backtest"` 调用 `describe_workflow`，然后用以下参数调用 `run_workflow`：
+
+```json
+{
+  "workflow_id": "production-history-backtest",
+  "inputs": {
+    "series_name": "Synthetic producing well backtest",
+    "product": "oil",
+    "observations": [
+      {"period":"2026-01","actual_volume":"1500","low_forecast_volume":"1400","central_forecast_volume":"1500","high_forecast_volume":"1600","actual_source_ref":"synthetic:actual-2026-01","forecast_source_ref":"synthetic:forecast-2026-01"},
+      {"period":"2026-02","actual_volume":"1400","low_forecast_volume":"1300","central_forecast_volume":"1380","high_forecast_volume":"1450","actual_source_ref":"synthetic:actual-2026-02","forecast_source_ref":"synthetic:forecast-2026-02"},
+      {"period":"2026-03","actual_volume":"1290","low_forecast_volume":"1200","central_forecast_volume":"1300","high_forecast_volume":"1400","actual_source_ref":"synthetic:actual-2026-03","forecast_source_ref":"synthetic:forecast-2026-03"}
+    ]
+  }
+}
+```
+
+**Expected result:** 完整 JSON 结果包含规范化输入、计算指标、单位、方法、局限、保留的来源引用、工作流/引擎版本，以及输入/输出 SHA-256。核对 MAE `10`、RMSE `12.909944`、WAPE `0.72%`、偏差 `-0.24%`、MAPE `0.73%`、包含边界的高低区间覆盖率 `100.00%`。接受结果前应独立重算。只有主机允许写入目标路径时，才要求 Codex 将结果保存为回执；若写入被阻止，Codex 应返回完整结果并明确说明没有保存回执。来源引用只是调用方填写的标签，不代表文件已核实；高低边界也不是概率区间。校验错误会指出字段或时间段并给出修复提示。见[工作流引擎证据与限制](docs/research/workflow-engine.md#agent-mcp-execution)。
+
+Agent 会直接收到并核验结果。是否保存回执取决于主机的文件写入策略：
+
+```mermaid
+flowchart TD
+    agent["Codex agent"] -->|stdio MCP| server["OpenEnergy MCP"]
+    server --> engine["Decimal 引擎"]
+    engine -->|结果| agent
+    agent --> verify["独立核验"]
+    agent -.->|"主机允许写入时"| receipt["JSON 回执"]
+```
+
 常见错误和调用方动作：
 
 | Code | 处理方式 |
@@ -41,7 +82,7 @@ $env:DATABASE_URL = "postgresql://openenergy:openenergy-dev-only@127.0.0.1:15436
 
 Codex 完成后，人可以打开[本地证据查看器](http://127.0.0.1:4181/?demo=saskatchewan-corridor)检查结果；这是可选的事后查看步骤。管线线段是发布方描述的最佳拟合地图几何，部分历史事件位置使用 legal-subdivision 质心，不能据此建立事件与管线的关系。
 
-当前下一步是本地产量预测：只有筛选流程通过真实 agent 和独立检查后才进入；预测流程要通过确定性重放和相同版本化输出摘要。人工节省时间和工作量比例要等到匹配的人工基线包含复核、纠错、异常处理和进度检查后再报告；没有基线时不作 90% 自动化声明。
+这轮回测之后的方向尚未预选：只有留出检查通过，且目标用户确认工作流执行比合法数据覆盖更有价值，才扩展到第二个 agent 工作流。当前合成数据评估不能证明用户价值、节省时间或降低成本；没有匹配的人工基线，不作 90% 自动化声明。
 
 如遇错误或数据覆盖问题，请通过 [GitHub Issues](https://github.com/stancsz/open-energy-intelligence/issues) 反馈，并附上版本、错误 `code` 和使用合成或可分享数据的复现步骤。
 
@@ -74,7 +115,7 @@ docker compose up --build
 - 支持文本、记录类型、县、运营商、来源数据集和地图 WGS84 范围筛选；可拖拽选择范围，也可输入精确坐标；查看原始属性、位置可靠性、基准面、数据集条款、来源链接和文件摘要。
 - 支持按当前筛选条件导出 CSV 和 GeoJSON，导出内容包含来源数据集、权利状态、原始属性和溯源字段。
 - 响应式本地地图可绘制点位和管线线段；合成演示会叠加手绘的德州示意轮廓。地图不连接第三方瓦片、地理编码或遥测服务。
-- 可选 stdio MCP 服务提供结构化只读工具：区域筛选、来源记录检查、带出处的 CSV/GeoJSON 短名单导出。HTTP API 保持可用；相同任务在两个 AI 客户端上的完成情况和人工基线耗时仍待试点。见 [AI 工具接口](docs/research/ai-tool-contract.md)。
+- 可选 stdio MCP 服务提供结构化资产筛选/检查/导出工具，以及本地确定性产量历史回测的发现和执行。回测返回带版本与哈希的回执，不写数据库，也不需要人工批准。见 [AI 工具接口](docs/research/ai-tool-contract.md) 和 [Iteration 15 评估](docs/research/iteration-15-evaluation.md)。
 - 单独的非空间实体登记表，可导入公司、项目、市场、土地、发票或用户自定义记录；保留来源主键、全部原始字段和数据集溯源，不要求经纬度。
 - 跨来源实体关联需先提交关系类型、方法、置信度和证据说明，再由人工确认或拒绝。系统不会自动模糊匹配实体身份。
 - 16 个独立实现的工作流：Arps 产量递减、用户产量历史回测、油田开发排期、矿权现金流、土地租约分级、中游净回值、油服活动机会排序、电力选址、并网队列分级、电力持仓情景分析、资本资产 DCF 估值、发票异常核查、矿权结算单核对、业主权益 decimal 核对、JIB 联合权益账单对账和排放情景。
